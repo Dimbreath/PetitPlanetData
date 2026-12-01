@@ -1,0 +1,3914 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213949230
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -163663128
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -163662166
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213948269
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -163662167
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -163663124
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -163663125
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -163663126
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -163663127
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -163664084
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -163662163
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -163664087
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -163664088
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213950191
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -163664089
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -163665046
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -163665047
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -163665048
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -163665049
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213951152
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -163665050
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_0011Manman_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -163664086
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 11,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -163662164
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213027631
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -162741529
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -162738641
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 7,
+      "TextidText": {
+        "A558629AC86B2EC8": -162738640
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -162741527
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213026670
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -162740568
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -162740566
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -162740565
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213025709
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -162739607
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -162741528
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -162739603
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -213024748
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -162738646
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -162738645
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -162738643
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_12Mianduoli_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 12,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -162739605
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594929233
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -594929232
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1675232040
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594928274
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594928273
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594928272
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -594928270
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -594927310
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594927312
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594927311
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1675230118
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594926352
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594926350
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -594926349
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594929234
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1675231079
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594927313
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1675233001
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594929235
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1008,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1008Rebeier_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594005713
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -594005710
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1674308519
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594004753
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594004752
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594004751
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -594004749
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1674307558
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594003792
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -594003791
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594003790
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1674306597
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594002831
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -594002828
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594005712
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -594002829
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1009,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1674309480
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -594005714
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1009Isaki_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -573685366
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_8.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -573685365
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -573685367
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -573685368
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_7.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653989135
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -573685369
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -573686326
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -573686327
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_6.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -573686328
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -573686329
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_5.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653990096
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -573686330
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -573687288
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_4.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -573687290
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_3.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653991057
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -573687291
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -573688248
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_2.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -573688250
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -573688251
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_Yunguo_1.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653992018
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -573688252
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1010,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -573687289
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -572763767
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -572763768
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -572764728
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -572764727
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -572763766
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -572764729
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653067536
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -572763770
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653066575
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -572762809
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -572762805
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -572764730
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -572762806
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653065614
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -572761848
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -572761846
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -572761845
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1653068497
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -572764731
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -572761844
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -572762808
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1011Duojielang_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1011,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -572762807
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1651221455
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -570917689
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -570915763
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1651218572
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -570914806
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -570914805
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -570914804
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -570914802
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1651219533
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -570915767
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -570915764
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -570916724
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -570916726
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1651220494
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -570916728
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -570917685
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -570917686
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -570917687
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -570917688
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -570916725
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1013Safeili_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1013,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -570915765
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569994166
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1650297934
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569994168
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569991283
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569991284
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1650295051
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569991285
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569992245
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1650296012
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569992246
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569993205
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569993206
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1650296973
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569993207
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1014,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569994167
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 8,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 9,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067756
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 7,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067758
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 8,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068718
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067760
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 9,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068717
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 7,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068719
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068720
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068721
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068722
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068723
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1649372491
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569068725
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1649371530
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067764
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -569069682
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569069684
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569069685
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1649373452
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569069686
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -569070644
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067759
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569070646
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1649374413
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -569070647
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -569069683
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067763
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569070645
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067761
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1015,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -569067762
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1015Naleina_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -567220719
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1647527371
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -567223605
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -567223604
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -567223603
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -567220718
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1647526410
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -567222644
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -567222642
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -567223602
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -567222640
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1647525449
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -567221683
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -567221681
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -567221680
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -567221679
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1647524488
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -567220722
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -567220721
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -567220720
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1017,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -567222641
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1017Hapeinuo_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1646601928
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -566298162
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -566298160
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -566297198
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1646600967
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -566297201
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -566297199
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -566299121
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -566299122
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1646602889
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -566299123
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -566300081
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -566300082
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1018Tika_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1646603850
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -566300084
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1018,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -566299120
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -565373679
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_007.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1645677446
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -565373680
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 400,
+      "Favorlevel": 8
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -565374638
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_006.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -565374639
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -565374640
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_005.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 3,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1645678407
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -565374641
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 300,
+      "Favorlevel": 6
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -565375598
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -565375599
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_004.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -565376559
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -565375601
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_003.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1645679368
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -565375602
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 200,
+      "Favorlevel": 4
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": 0
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_002.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -565376561
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -565376562
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_001.png",
+      "Isvertical": 0,
+      "Isimageleft": 1,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 1,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": -1645680329
+      },
+      "Storyindex": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -565376563
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 200002,
+      "Num": 100,
+      "Favorlevel": 2
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -565373678
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 2,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -565375600
+      },
+      "Image": null,
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    },
+    {
+      "Npcid": 1019,
+      "Storyorder": 4,
+      "TextidStorytitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storyindex": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -565373677
+      },
+      "Image": "UISprite/Load/BigPic/NpcStory/Img_NpcStory_1019Heyu_008.png",
+      "Isvertical": 0,
+      "Isimageleft": 0,
+      "Id": 0,
+      "Num": 0,
+      "Favorlevel": 0
+    }
+  ]
+}

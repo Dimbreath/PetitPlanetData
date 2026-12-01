@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cookinglevel": 1,
+      "Unlockrecipenum": 0,
+      "Unlearnedrecipeweight": 0,
+      "Learnedrecipeweight": 100
+    },
+    {
+      "Id": 2,
+      "Cookinglevel": 2,
+      "Unlockrecipenum": 0,
+      "Unlearnedrecipeweight": 5,
+      "Learnedrecipeweight": 95
+    },
+    {
+      "Id": 3,
+      "Cookinglevel": 3,
+      "Unlockrecipenum": 0,
+      "Unlearnedrecipeweight": 20,
+      "Learnedrecipeweight": 80
+    },
+    {
+      "Id": 4,
+      "Cookinglevel": 4,
+      "Unlockrecipenum": 0,
+      "Unlearnedrecipeweight": 30,
+      "Learnedrecipeweight": 70
+    },
+    {
+      "Id": 5,
+      "Cookinglevel": 5,
+      "Unlockrecipenum": 0,
+      "Unlearnedrecipeweight": 40,
+      "Learnedrecipeweight": 60
+    }
+  ]
+}

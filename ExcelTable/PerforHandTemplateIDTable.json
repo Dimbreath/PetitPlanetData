@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Templateid": 4,
+      "Totaldestructioncount": 5
+    },
+    {
+      "Templateid": 15,
+      "Totaldestructioncount": 1
+    },
+    {
+      "Templateid": 19,
+      "Totaldestructioncount": 5
+    },
+    {
+      "Templateid": 21,
+      "Totaldestructioncount": 1
+    }
+  ]
+}

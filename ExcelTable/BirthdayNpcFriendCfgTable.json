@@ -1,0 +1,145 @@
+{
+  "Rows": [
+    {
+      "Id": 11,
+      "Friendcount": 2,
+      "Whitelist": [
+        1019
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 12,
+      "Friendcount": 2,
+      "Whitelist": [
+        1018,
+        1010
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1008,
+      "Friendcount": 2,
+      "Whitelist": [
+        1013,
+        1018
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1009,
+      "Friendcount": 2,
+      "Whitelist": [
+        1011,
+        1013
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1010,
+      "Friendcount": 2,
+      "Whitelist": [
+        1009,
+        1017
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1011,
+      "Friendcount": 2,
+      "Whitelist": [
+        1009,
+        1019
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1013,
+      "Friendcount": 2,
+      "Whitelist": [
+        1018,
+        1019
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1015,
+      "Friendcount": 2,
+      "Whitelist": [
+        12
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1017,
+      "Friendcount": 2,
+      "Whitelist": [
+        1009,
+        1010
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1018,
+      "Friendcount": 2,
+      "Whitelist": [
+        1010,
+        1009
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    },
+    {
+      "Id": 1019,
+      "Friendcount": 2,
+      "Whitelist": [
+        11,
+        1011
+      ],
+      "Blacklist": [],
+      "Appendlist": [
+        16,
+        7
+      ]
+    }
+  ]
+}

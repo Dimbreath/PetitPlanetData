@@ -1,0 +1,76 @@
+{
+  "Rows": [
+    {
+      "Houseid": 102,
+      "Colorid": 1,
+      "Colorname": "Green",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Minixiaowawu_80003"
+    },
+    {
+      "Houseid": 102,
+      "Colorid": 4,
+      "Colorname": "Yellow",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Minixiaowawu_80003_Yellow"
+    },
+    {
+      "Houseid": 102,
+      "Colorid": 7,
+      "Colorname": "Black",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Minixiaowawu_80003_Black"
+    },
+    {
+      "Houseid": 103,
+      "Colorid": 2,
+      "Colorname": "Green",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Biaozhixiaofangwu_80020"
+    },
+    {
+      "Houseid": 103,
+      "Colorid": 5,
+      "Colorname": "Yellow",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Biaozhixiaofangwu_80020_Yellow"
+    },
+    {
+      "Houseid": 103,
+      "Colorid": 8,
+      "Colorname": "Black",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Biaozhixiaofangwu_80020_Black"
+    },
+    {
+      "Houseid": 104,
+      "Colorid": 3,
+      "Colorname": "Green",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Mingjingxiaofangwu_80040"
+    },
+    {
+      "Houseid": 104,
+      "Colorid": 6,
+      "Colorname": "Yellow",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Mingjingxiaofangwu_80040_Yellow"
+    },
+    {
+      "Houseid": 104,
+      "Colorid": 9,
+      "Colorname": "Black",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Mingjingxiaofangwu_80040_Black"
+    },
+    {
+      "Houseid": 105,
+      "Colorid": 10,
+      "Colorname": "Green",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wenxinxiaobieshu_80073"
+    },
+    {
+      "Houseid": 105,
+      "Colorid": 11,
+      "Colorname": "Yellow",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wenxinxiaobieshu_80073_Yellow"
+    },
+    {
+      "Houseid": 105,
+      "Colorid": 12,
+      "Colorname": "Black",
+      "Iconpath": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wenxinxiaobieshu_80073_Black"
+    }
+  ]
+}

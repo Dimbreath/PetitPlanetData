@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Regionid": 1,
+      "TextidRegionname": {
+        "A558629AC86B2EC8": 813312729
+      },
+      "Smallicon": "UISprite/Load/Social/Icon_StarFriend_WhichPlanet_01.png",
+      "Bigicon": "UISprite/Load/Social/Img_Galaxy_Hexia_L.png",
+      "Boardicon": "UISceneObj/Social/Img_Galaxy_Hexia_Sticker_ignore.png",
+      "Flowerpoolid": 1001
+    },
+    {
+      "Regionid": 2,
+      "TextidRegionname": {
+        "A558629AC86B2EC8": 813312730
+      },
+      "Smallicon": "UISprite/Load/Social/Icon_StarFriend_WhichPlanet_04.png",
+      "Bigicon": "UISprite/Load/Social/Img_Galaxy_Taffeh_L.png",
+      "Boardicon": "UISceneObj/Social/Img_Galaxy_Taffeh_Sticker_ignore.png",
+      "Flowerpoolid": 1004
+    }
+  ]
+}

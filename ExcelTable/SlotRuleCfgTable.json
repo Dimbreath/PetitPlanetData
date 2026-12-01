@@ -1,0 +1,664 @@
+{
+  "Rows": [
+    {
+      "Interactid": 5001,
+      "Slotid": 1,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 2,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 3,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 4,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 5,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 6,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 7,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 8,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 9,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 10,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 11,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 12,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 13,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 14,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 15,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 16,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 17,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 18,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 19,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 20,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 21,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 22,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 23,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 24,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 25,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 26,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 27,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 28,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 29,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5001,
+      "Slotid": 30,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 1,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 2,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 3,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 4,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 5,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 6,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 7,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 8,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 9,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 10,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 11,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 12,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 13,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 14,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 15,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 16,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 17,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 18,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 19,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 20,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 21,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 22,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 23,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 24,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 25,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 26,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 27,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 28,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 29,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5002,
+      "Slotid": 30,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 1,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 2,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 3,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 4,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 5,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 6,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 7,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 8,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 9,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 10,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 11,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 12,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 13,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 14,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 15,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 16,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 17,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 18,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 19,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 20,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 21,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 22,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 23,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 24,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 25,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 26,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 27,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 28,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 29,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5003,
+      "Slotid": 30,
+      "Slottype": "501",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 1,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 2,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 3,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 4,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 5,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 6,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 7,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 8,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 9,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 10,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 11,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 12,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 13,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 14,
+      "Slottype": "504",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 15,
+      "Slottype": "504",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 16,
+      "Slottype": "504",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 17,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 18,
+      "Slottype": "503",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 19,
+      "Slottype": "504",
+      "Slotarea": 1
+    },
+    {
+      "Interactid": 5004,
+      "Slotid": 20,
+      "Slottype": "504",
+      "Slotarea": 1
+    }
+  ]
+}

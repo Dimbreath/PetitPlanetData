@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 800511,
+      "Activityid": 80051,
+      "Componentid": 0,
+      "Chanceindex": 1,
+      "Costitemid": 200003,
+      "Costitemcount": 200
+    },
+    {
+      "Id": 800512,
+      "Activityid": 80051,
+      "Componentid": 0,
+      "Chanceindex": 2,
+      "Costitemid": 200003,
+      "Costitemcount": 300
+    },
+    {
+      "Id": 800513,
+      "Activityid": 80051,
+      "Componentid": 0,
+      "Chanceindex": 3,
+      "Costitemid": 200003,
+      "Costitemcount": 400
+    }
+  ]
+}

@@ -1,0 +1,1817 @@
+{
+  "Rows": [
+    {
+      "Id": 101,
+      "Groupid": 1,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239908
+      },
+      "Houseid": 0,
+      "Housetype": 1,
+      "Showtype": 2,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": -260497356
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906375151
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Caodingxiaopeng_80004",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 3011 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 3011 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144195
+      }
+    },
+    {
+      "Id": 102,
+      "Groupid": 1,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239907
+      },
+      "Houseid": 1,
+      "Housetype": 1,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 1,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_01_Day",
+      "Indoorplanpathnight": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_01_Night",
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906375152
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Minixiaowawu_80003",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 10002,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274037390
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144194
+      }
+    },
+    {
+      "Id": 103,
+      "Groupid": 1,
+      "Rank": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239906
+      },
+      "Houseid": 2,
+      "Housetype": 1,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 1,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "7*4",
+      "Descindoor": "10*10",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_02_Day",
+      "Indoorplanpathnight": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_02_Night",
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906375153
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Biaozhixiaofangwu_80020",
+      "Releasecondition": null,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 350, \"curTrackerProgressExtension\": { \"trackerId\": 2004 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 168334211
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10018,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274037391
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144193
+      }
+    },
+    {
+      "Id": 104,
+      "Groupid": 1,
+      "Rank": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239905
+      },
+      "Houseid": 1000,
+      "Housetype": 1,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 1,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "7*4",
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": -27133467
+      },
+      "Indoorplanpathday": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_03_Day",
+      "Indoorplanpathnight": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_03_Night",
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906375154
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Mingjingxiaofangwu_80040",
+      "Releasecondition": null,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 600, \"curTrackerProgressExtension\": { \"trackerId\": 2004 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 168334212
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10019,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274037392
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144192
+      }
+    },
+    {
+      "Id": 105,
+      "Groupid": 1,
+      "Rank": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239904
+      },
+      "Houseid": 1001,
+      "Housetype": 1,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 1,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "7*4",
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": -27133466
+      },
+      "Indoorplanpathday": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_04_Day",
+      "Indoorplanpathnight": "UISprite/Load/MitaiIndoorPlan/Img_MitaiIndoorPlan_PlayerHouse_04_Night",
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906375155
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wenxinxiaobieshu_80073",
+      "Releasecondition": null,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1000, \"curTrackerProgressExtension\": { \"trackerId\": 2004 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 168334213
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10019,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274037393
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144191
+      }
+    },
+    {
+      "Id": 106,
+      "Groupid": 1,
+      "Rank": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -957239903
+      },
+      "Houseid": 1002,
+      "Housetype": 1,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1006,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wanjiaxiaowu_80073_Level5_Green",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4151 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992144190
+      }
+    },
+    {
+      "Id": 201,
+      "Groupid": 2,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957238947
+      },
+      "Houseid": 3,
+      "Housetype": 3,
+      "Showtype": 2,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "7*8",
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": -260496395
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Shengtaiwu_80008",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4151 } } } ] } }",
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992143234
+      }
+    },
+    {
+      "Id": 202,
+      "Groupid": 2,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957238946
+      },
+      "Houseid": 4,
+      "Housetype": 3,
+      "Showtype": 0,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "7*8",
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": -260496394
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wanxiangguan_80007",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 9006 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4151 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992143233
+      }
+    },
+    {
+      "Id": 203,
+      "Groupid": 2,
+      "Rank": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -957238945
+      },
+      "Houseid": 4,
+      "Housetype": 3,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1006,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wanxiangguan_80007",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 10009,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992143232
+      }
+    },
+    {
+      "Id": 204,
+      "Groupid": 2,
+      "Rank": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -957238944
+      },
+      "Houseid": 4,
+      "Housetype": 3,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1006,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Wanxiangguan_80007",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 10010,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992143231
+      }
+    },
+    {
+      "Id": 301,
+      "Groupid": 3,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957237986
+      },
+      "Houseid": 8,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2027002 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2027002 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274039311
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992142273
+      }
+    },
+    {
+      "Id": 302,
+      "Groupid": 3,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957237985
+      },
+      "Houseid": 9,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1018,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -1805551302
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906377074
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Zhuguofengnianxiaowu_80022",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10014,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992142272
+      }
+    },
+    {
+      "Id": 501,
+      "Groupid": 5,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957236064
+      },
+      "Houseid": 14,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1009, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1009, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274041233
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992140351
+      }
+    },
+    {
+      "Id": 502,
+      "Groupid": 5,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957236063
+      },
+      "Houseid": 15,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1008,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -1805549380
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906378996
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Chongmingziranxiaowu_80024",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10004,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992140350
+      }
+    },
+    {
+      "Id": 601,
+      "Groupid": 6,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957235103
+      },
+      "Houseid": 17,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1011, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1011, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274042194
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992139390
+      }
+    },
+    {
+      "Id": 602,
+      "Groupid": 6,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957235102
+      },
+      "Houseid": 18,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1014,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -1805548419
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906379957
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_gaoyuanyazhouxiaowu_80025",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10010,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992139389
+      }
+    },
+    {
+      "Id": 701,
+      "Groupid": 7,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957234142
+      },
+      "Houseid": 20,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 12, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 12, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274043155
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992138429
+      }
+    },
+    {
+      "Id": 702,
+      "Groupid": 7,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957234141
+      },
+      "Houseid": 21,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1016,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -1805547458
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906380918
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Maorongxiaoxixiaowu_80027",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10012,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992138428
+      }
+    },
+    {
+      "Id": 801,
+      "Groupid": 8,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957233181
+      },
+      "Houseid": 23,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1005, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1005, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 1274044116
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992137468
+      }
+    },
+    {
+      "Id": 802,
+      "Groupid": 8,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -957233180
+      },
+      "Houseid": 24,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 1008,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -1805546497
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 906381879
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Weiguangxiaobieshu_80017",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10016,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992137467
+      }
+    },
+    {
+      "Id": 901,
+      "Groupid": 9,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -957232220
+      },
+      "Houseid": 26,
+      "Housetype": 3,
+      "Showtype": 2,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Shop_80039",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4138 } } } ] } }",
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -992136507
+      }
+    },
+    {
+      "Id": 1001,
+      "Groupid": 10,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333942
+      },
+      "Houseid": 28,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1013, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1013, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453413
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698955
+      }
+    },
+    {
+      "Id": 1002,
+      "Groupid": 10,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333943
+      },
+      "Houseid": 29,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10024,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575108
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141372
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Yuanyeluorixiaowu_80045",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10025,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698954
+      }
+    },
+    {
+      "Id": 1003,
+      "Groupid": 12,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333944
+      },
+      "Houseid": 31,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1017, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1017, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453415
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698953
+      }
+    },
+    {
+      "Id": 1004,
+      "Groupid": 12,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333945
+      },
+      "Houseid": 32,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10026,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575106
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141370
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Xingbogangwanxiaowu_80054",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10027,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698952
+      }
+    },
+    {
+      "Id": 1005,
+      "Groupid": 13,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333946
+      },
+      "Houseid": 34,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1015, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1015, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453417
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698951
+      }
+    },
+    {
+      "Id": 1006,
+      "Groupid": 13,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333947
+      },
+      "Houseid": 35,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10028,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575104
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141368
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Weiguangxiaobieshu_80017",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10029,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698950
+      }
+    },
+    {
+      "Id": 1007,
+      "Groupid": 14,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333948
+      },
+      "Houseid": 37,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1008, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1008, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453419
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698949
+      }
+    },
+    {
+      "Id": 1008,
+      "Groupid": 14,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333949
+      },
+      "Houseid": 38,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10030,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575102
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141366
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Yingshikuagnyexiaowu_80058",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10031,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698948
+      }
+    },
+    {
+      "Id": 1009,
+      "Groupid": 16,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333950
+      },
+      "Houseid": 43,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1019, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1019, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453421
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698947
+      }
+    },
+    {
+      "Id": 1010,
+      "Groupid": 16,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333972
+      },
+      "Houseid": 44,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10032,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575079
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141343
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Songjiansishixiaowu_80068",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10033,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698925
+      }
+    },
+    {
+      "Id": 1011,
+      "Groupid": 17,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333973
+      },
+      "Houseid": 46,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 11, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 11, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453444
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698924
+      }
+    },
+    {
+      "Id": 1012,
+      "Groupid": 17,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333974
+      },
+      "Houseid": 47,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10034,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575077
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141341
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Taosuixiashexiaowu_80070",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10035,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698923
+      }
+    },
+    {
+      "Id": 1013,
+      "Groupid": 18,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333975
+      },
+      "Houseid": 49,
+      "Housetype": 2,
+      "Showtype": 2,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": "5*4",
+      "Descindoor": "6*6",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Juminxiaowu_80021",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1018, \"level\": 3 } } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1018, \"level\": 3 } } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 840453446
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698922
+      }
+    },
+    {
+      "Id": 1014,
+      "Groupid": 18,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390333976
+      },
+      "Houseid": 50,
+      "Housetype": 2,
+      "Showtype": 0,
+      "Autoorder": 0,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 10036,
+      "Descoutdoor": "5*4",
+      "Descindoor": "8*8",
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": -137575075
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": -1967141339
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Guoyuanxinyaxiaowu_80072",
+      "Releasecondition": null,
+      "Unlockcondition": null,
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": "{}",
+      "Ordercostmaterialpoolid": 10037,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691698921
+      }
+    },
+    {
+      "Id": 1102,
+      "Groupid": 11,
+      "Rank": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 390334904
+      },
+      "Houseid": 40,
+      "Housetype": 3,
+      "Showtype": 2,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 0,
+      "Locatingtool": 1,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Station_80005",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4192} } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4192} } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691697993
+      }
+    },
+    {
+      "Id": 1103,
+      "Groupid": 11,
+      "Rank": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 390334905
+      },
+      "Houseid": 41,
+      "Housetype": 3,
+      "Showtype": 2,
+      "Autoorder": 1,
+      "Showbuildbox": 0,
+      "Showbouquet": 0,
+      "Hidewhenunrelease": 0,
+      "Materialpoolid": 0,
+      "Descoutdoor": null,
+      "Descindoor": null,
+      "TextidDescindoortext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Indoorplanpathday": null,
+      "Indoorplanpathnight": null,
+      "TextidDescother": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidDescblueprint": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSlogan": {
+        "A558629AC86B2EC8": 0
+      },
+      "Constructtime": 1,
+      "Locatingtool": 0,
+      "Iconasset": "UISprite/Load/MitaiHouse/Img_MitaiHouse_Station_80005",
+      "Releasecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 6021} } } ] } }",
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 6021} } } ] } }",
+      "TextidUnlockconddes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Finisheffect": null,
+      "Ordercostmaterialpoolid": 0,
+      "TextidUnlocktips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descstash": null,
+      "TextidReleaseconditiontips": {
+        "A558629AC86B2EC8": -691697992
+      }
+    }
+  ]
+}

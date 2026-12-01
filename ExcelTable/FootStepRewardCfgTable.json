@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Distance": 1000,
+      "Randompool": 4
+    },
+    {
+      "Distance": 4000,
+      "Randompool": 10025
+    },
+    {
+      "Distance": 6000,
+      "Randompool": 10026
+    },
+    {
+      "Distance": 9000,
+      "Randompool": 10027
+    },
+    {
+      "Distance": 15000,
+      "Randompool": 10028
+    },
+    {
+      "Distance": 999999,
+      "Randompool": 10029
+    }
+  ]
+}

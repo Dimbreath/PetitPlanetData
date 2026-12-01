@@ -1,0 +1,100 @@
+{
+  "Rows": [
+    {
+      "Id": 100101,
+      "Reverttask": 1000001,
+      "Begintask": 1000002,
+      "Endtask": 1000086,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718643402
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951869695
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1001.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1001.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000002,1000003,1000004,1000005,1000007,1000008,1000009,1000097,1000098,1000099,1000010,1000011,1000012,1000013,1000185,1000186,1000187,1000188,1000189,1000101,1000102,1000014,1000015,1000016,1000193,1000194,1000195,1000086"
+    },
+    {
+      "Id": 100102,
+      "Reverttask": 1000017,
+      "Begintask": 1000017,
+      "Endtask": 1000087,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718643401
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951869694
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1002.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1002.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000017,1000018,1000019,1000095,1000020,1000021,1000088,1000022,1000023,1000103,1000104,1000105,1000106,1000107,1000108,1000109,1000024,1000025,1000026,1000040,1000111,1000114,1000036,1000115,1000087"
+    },
+    {
+      "Id": 100103,
+      "Reverttask": 1000028,
+      "Begintask": 1000028,
+      "Endtask": 1000090,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718643400
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951869693
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1003.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1003.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000028,1000030,1000031,1000121,1000122,1000123,1000124,1000125,1000162,1000032,1000034,1000033,1000035,1000180,1000181,1000196,1000197,1000198,1000039,1000029,1000127,1000128,1000129,1000090"
+    },
+    {
+      "Id": 100201,
+      "Reverttask": 1000038,
+      "Begintask": 1000038,
+      "Endtask": 1000054,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718642441
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951868734
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1004.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1004.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000038,1000041,1000042,1000043,1000130,1000044,1000045,1000046,1000047,1000048,1000049,1000051,1000182,1000183,1000052,1000053,1000131,1000132,1000133,1000054"
+    },
+    {
+      "Id": 100202,
+      "Reverttask": 1000055,
+      "Begintask": 1000055,
+      "Endtask": 1000199,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718642440
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951868733
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1005.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1005.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000055,1000056,1000057,1000058,1000202,1000203,1000204,1000137,1000138,1000139,1000059,1000141,1000144,1000060,1000145,1000146,1000061,1000062,1000063,1000064,1000065,1000150,1000151,1000152,1000094,1000199"
+    },
+    {
+      "Id": 100203,
+      "Reverttask": 1000066,
+      "Begintask": 1000066,
+      "Endtask": 1000082,
+      "TextidTasktitle": {
+        "A558629AC86B2EC8": -718642439
+      },
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -1951868732
+      },
+      "Listbanner": "UISprite/Load/BattlePasss/Img_Bp_Plot_S1_ChapterCard_1006.png",
+      "Banner": "UISprite/Load/BigPic/BattlePass/Img_Bp_Plot_S1_Photo_1006.png",
+      "Reward": 1,
+      "Taskgrouplist": "1000066,1000067,1000068,1000069,1000070,1000071,1000072,1000200,1000073,1000074,1000075,1000076,1000077,1000078,1000079,1000154,1000201,1000157,1000080,1000081,1000082"
+    }
+  ]
+}

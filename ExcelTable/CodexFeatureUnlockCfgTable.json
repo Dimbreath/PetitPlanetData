@@ -1,0 +1,130 @@
+{
+  "Rows": [
+    {
+      "Subtype": 101,
+      "Subtypename": "鱼",
+      "Level": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510962778
+      },
+      "Num": 0,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647267588
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_001",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_01"
+    },
+    {
+      "Subtype": 101,
+      "Subtypename": "鱼",
+      "Level": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510962779
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647267587
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_001",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_02"
+    },
+    {
+      "Subtype": 101,
+      "Subtypename": "鱼",
+      "Level": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510962780
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647267586
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_001",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_03"
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Level": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510963739
+      },
+      "Num": 0,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647266627
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_002",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_01"
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Level": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510963740
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647266626
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_002",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_02"
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Level": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510963741
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647266625
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_002",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_03"
+    },
+    {
+      "Subtype": 103,
+      "Subtypename": "海岸生物",
+      "Level": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510964700
+      },
+      "Num": 0,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647265666
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_003",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_01"
+    },
+    {
+      "Subtype": 103,
+      "Subtypename": "海岸生物",
+      "Level": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510964701
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647265665
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_003",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_02"
+    },
+    {
+      "Subtype": 103,
+      "Subtypename": "海岸生物",
+      "Level": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 1510964702
+      },
+      "Num": 999,
+      "TextidFeaturedescribe": {
+        "A558629AC86B2EC8": -1647265664
+      },
+      "Typeicon": "UISprite/Load/TabIcon/Tab_Icon_Creature_003",
+      "Badgeicon": "UISprite/Load/Codex/Img_Codex_Badge_03"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Earliestsunrisehour": 5,
+      "Latestsunsethour": 23,
+      "Mindaylengthhour": 6,
+      "Maxdaylengthhour": 18
+    }
+  ]
+}

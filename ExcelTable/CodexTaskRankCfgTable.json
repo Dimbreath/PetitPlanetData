@@ -1,0 +1,25 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 2040347924
+      },
+      "Icon": "UISprite/Load/Codex/Img_Codex_Rank_4_B"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 2040347925
+      },
+      "Icon": "UISprite/Load/Codex/Img_Codex_Rank_1_B"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 2040347926
+      },
+      "Icon": "UISprite/Load/Codex/Img_Codex_Rank_2_B"
+    }
+  ]
+}

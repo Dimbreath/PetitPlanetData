@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "RecType": "E_SOCIAL_REC_FETCH_EXCLUDE_FRIENDS",
+      "Enableswitch": 0,
+      "Conditionparam": 0
+    },
+    {
+      "Id": 2,
+      "RecType": "E_SOCIAL_REC_FETCH_EXCLUDE_OFFLINEPLAYER",
+      "Enableswitch": 1,
+      "Conditionparam": 0
+    },
+    {
+      "Id": 3,
+      "RecType": "E_SOCIAL_REC_FETCH_EXCLUDE_CLOSE_DOOR_PLAYER",
+      "Enableswitch": 1,
+      "Conditionparam": 0
+    },
+    {
+      "Id": 4,
+      "RecType": "E_SOCIAL_REC_BLACKLIST_COUNT",
+      "Enableswitch": 5,
+      "Conditionparam": 5
+    }
+  ]
+}

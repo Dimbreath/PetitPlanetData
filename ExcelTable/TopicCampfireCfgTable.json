@@ -1,0 +1,58 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "闲聊",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Talk.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Talk_b.png"
+    },
+    {
+      "Id": 2,
+      "Name": "运动",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Sports.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Sports_b.png"
+    },
+    {
+      "Id": 3,
+      "Name": "电影",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Movie.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Movie_b.png"
+    },
+    {
+      "Id": 4,
+      "Name": "音乐",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Music.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Music_b.png"
+    },
+    {
+      "Id": 5,
+      "Name": "感情",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Emotion.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Emotion_b.png"
+    },
+    {
+      "Id": 6,
+      "Name": "烹饪",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Cooking.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Cooking_b.png"
+    },
+    {
+      "Id": 7,
+      "Name": "钓鱼",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Fishing.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Fishing_b.png"
+    },
+    {
+      "Id": 8,
+      "Name": "种植",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Plant.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Plant_b.png"
+    },
+    {
+      "Id": 9,
+      "Name": "服装",
+      "Iconpath": "UISprite/Load/SocialLayerIcon/LayoutIcon_Social_Clothing.png",
+      "Bubbleiconpath": "Entity/Item/Texture/LayoutIcon_Social_Clothing_b.png"
+    }
+  ]
+}

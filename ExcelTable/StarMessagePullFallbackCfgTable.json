@@ -1,0 +1,235 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993932
+      },
+      "Activityscore": 0,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 2,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993931
+      },
+      "Activityscore": 0,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 3,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993930
+      },
+      "Activityscore": 0,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 4,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993929
+      },
+      "Activityscore": 0,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 5,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993928
+      },
+      "Activityscore": 10,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 6,
+      "Messagetypeid": 1,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993927
+      },
+      "Activityscore": 10,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 7,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993926
+      },
+      "Activityscore": 10,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 8,
+      "Messagetypeid": 1,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993925
+      },
+      "Activityscore": 20,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 9,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -145993924
+      },
+      "Activityscore": 20,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 10,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844548
+      },
+      "Activityscore": 20,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 11,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844547
+      },
+      "Activityscore": 30,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 12,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844546
+      },
+      "Activityscore": 30,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 13,
+      "Messagetypeid": 1,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844545
+      },
+      "Activityscore": 40,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 14,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844544
+      },
+      "Activityscore": 40,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 15,
+      "Messagetypeid": 2,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844543
+      },
+      "Activityscore": 40,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 16,
+      "Messagetypeid": 1,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844542
+      },
+      "Activityscore": 50,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 17,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844541
+      },
+      "Activityscore": 50,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 18,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844540
+      },
+      "Activityscore": 50,
+      "Sendertitleidlist": [
+        3
+      ]
+    },
+    {
+      "Id": 19,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844539
+      },
+      "Activityscore": 60,
+      "Sendertitleidlist": [
+        1
+      ]
+    },
+    {
+      "Id": 20,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844517
+      },
+      "Activityscore": 60,
+      "Sendertitleidlist": [
+        2
+      ]
+    },
+    {
+      "Id": 21,
+      "Messagetypeid": 3,
+      "TextidContent": {
+        "A558629AC86B2EC8": -230844516
+      },
+      "Activityscore": 80,
+      "Sendertitleidlist": [
+        3
+      ]
+    }
+  ]
+}

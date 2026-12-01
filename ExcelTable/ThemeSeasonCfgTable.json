@@ -1,0 +1,61 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Activityid": 40001,
+      "Chapterid": 1000,
+      "Instantreward": "200010:300;200008:30;70301:1",
+      "Dailyreward": "200008:1",
+      "Seasonnpclist": "12,1008,1019",
+      "Icon": "UISprite/Load/MainPageIcon/HUD_Bp_S1.png",
+      "Iconphone": "UISprite/Load/MobileApp/Icon_MobileApp_Bp_S1.png",
+      "Iconentry": "UISprite/Load/Season/HUD_S1.png",
+      "TextidTitle": {
+        "A558629AC86B2EC8": -615110205
+      },
+      "TextidName": {
+        "A558629AC86B2EC8": 77873828
+      },
+      "TextidDesc": {
+        "A558629AC86B2EC8": -204546774
+      },
+      "Scene": 101,
+      "Sceneentryprefab": null,
+      "Ui": null,
+      "Npcsicon": null,
+      "Token1": 200008,
+      "Token2": 200009,
+      "Introductionid": 2,
+      "TextidBpdesc": {
+        "A558629AC86B2EC8": -1740912328
+      },
+      "Storycardprefab": null,
+      "Storylist": "1001,1002",
+      "Sceneitem": "200301:1",
+      "Starttime": "2026-06-10 06:00:00",
+      "Endtime": "2026-06-30 05:59:59",
+      "Giftcommonbpitemid": 200201,
+      "Giftluxurybpitemid": 200202,
+      "TextidCommonbpname": {
+        "A558629AC86B2EC8": 32724061
+      },
+      "TextidLuxurybpname": {
+        "A558629AC86B2EC8": -1050256513
+      },
+      "TextidDoublecommonbpname": {
+        "A558629AC86B2EC8": 220681518
+      },
+      "TextidDoubleluxurybpname": {
+        "A558629AC86B2EC8": -862299056
+      },
+      "Seasongatemusicguid": 2704427995,
+      "Icondailymission": "UISprite/Load/Season/Icon_S1.png",
+      "Paypv": 11045,
+      "Seasonpv": 11044,
+      "TextidCodexseasonname": {
+        "A558629AC86B2EC8": -1820931516
+      },
+      "Bpshowsort": "61381:4;2225:5;61385:6"
+    }
+  ]
+}

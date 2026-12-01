@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 1010,
+      "Spability": "NPC_SPECIAL_ACTIVITY_TYPE_WATERING",
+      "Recordcap": 3,
+      "Deleteperiod": 3
+    },
+    {
+      "Id": 2,
+      "Npcid": 1010,
+      "Spability": "NPC_SPECIAL_ACTIVITY_TYPE_PLANTING",
+      "Recordcap": 3,
+      "Deleteperiod": 3
+    }
+  ]
+}

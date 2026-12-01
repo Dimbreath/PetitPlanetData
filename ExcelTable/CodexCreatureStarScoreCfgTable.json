@@ -1,0 +1,256 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tag": "鱼",
+      "Rank": 0,
+      "Starlevel": 1,
+      "Score": 5
+    },
+    {
+      "Id": 2,
+      "Tag": "鱼",
+      "Rank": 0,
+      "Starlevel": 2,
+      "Score": 8
+    },
+    {
+      "Id": 3,
+      "Tag": "鱼",
+      "Rank": 0,
+      "Starlevel": 3,
+      "Score": 10
+    },
+    {
+      "Id": 4,
+      "Tag": "鱼",
+      "Rank": 1,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 5,
+      "Tag": "鱼",
+      "Rank": 1,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 6,
+      "Tag": "鱼",
+      "Rank": 1,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 7,
+      "Tag": "鱼",
+      "Rank": 2,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 8,
+      "Tag": "鱼",
+      "Rank": 2,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 9,
+      "Tag": "鱼",
+      "Rank": 2,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 10,
+      "Tag": "鱼",
+      "Rank": 3,
+      "Starlevel": 1,
+      "Score": 30
+    },
+    {
+      "Id": 11,
+      "Tag": "鱼",
+      "Rank": 3,
+      "Starlevel": 2,
+      "Score": 48
+    },
+    {
+      "Id": 12,
+      "Tag": "鱼",
+      "Rank": 3,
+      "Starlevel": 3,
+      "Score": 60
+    },
+    {
+      "Id": 13,
+      "Tag": "昆虫",
+      "Rank": 0,
+      "Starlevel": 1,
+      "Score": 5
+    },
+    {
+      "Id": 14,
+      "Tag": "昆虫",
+      "Rank": 0,
+      "Starlevel": 2,
+      "Score": 8
+    },
+    {
+      "Id": 15,
+      "Tag": "昆虫",
+      "Rank": 0,
+      "Starlevel": 3,
+      "Score": 10
+    },
+    {
+      "Id": 16,
+      "Tag": "昆虫",
+      "Rank": 1,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 17,
+      "Tag": "昆虫",
+      "Rank": 1,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 18,
+      "Tag": "昆虫",
+      "Rank": 1,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 19,
+      "Tag": "昆虫",
+      "Rank": 2,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 20,
+      "Tag": "昆虫",
+      "Rank": 2,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 21,
+      "Tag": "昆虫",
+      "Rank": 2,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 22,
+      "Tag": "昆虫",
+      "Rank": 3,
+      "Starlevel": 1,
+      "Score": 30
+    },
+    {
+      "Id": 23,
+      "Tag": "昆虫",
+      "Rank": 3,
+      "Starlevel": 2,
+      "Score": 48
+    },
+    {
+      "Id": 24,
+      "Tag": "昆虫",
+      "Rank": 3,
+      "Starlevel": 3,
+      "Score": 60
+    },
+    {
+      "Id": 25,
+      "Tag": "赶海生物",
+      "Rank": 0,
+      "Starlevel": 1,
+      "Score": 5
+    },
+    {
+      "Id": 26,
+      "Tag": "赶海生物",
+      "Rank": 0,
+      "Starlevel": 2,
+      "Score": 8
+    },
+    {
+      "Id": 27,
+      "Tag": "赶海生物",
+      "Rank": 0,
+      "Starlevel": 3,
+      "Score": 10
+    },
+    {
+      "Id": 28,
+      "Tag": "赶海生物",
+      "Rank": 1,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 29,
+      "Tag": "赶海生物",
+      "Rank": 1,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 30,
+      "Tag": "赶海生物",
+      "Rank": 1,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 31,
+      "Tag": "赶海生物",
+      "Rank": 2,
+      "Starlevel": 1,
+      "Score": 10
+    },
+    {
+      "Id": 32,
+      "Tag": "赶海生物",
+      "Rank": 2,
+      "Starlevel": 2,
+      "Score": 16
+    },
+    {
+      "Id": 33,
+      "Tag": "赶海生物",
+      "Rank": 2,
+      "Starlevel": 3,
+      "Score": 20
+    },
+    {
+      "Id": 34,
+      "Tag": "赶海生物",
+      "Rank": 3,
+      "Starlevel": 1,
+      "Score": 30
+    },
+    {
+      "Id": 35,
+      "Tag": "赶海生物",
+      "Rank": 3,
+      "Starlevel": 2,
+      "Score": 48
+    },
+    {
+      "Id": 36,
+      "Tag": "赶海生物",
+      "Rank": 3,
+      "Starlevel": 3,
+      "Score": 60
+    }
+  ]
+}

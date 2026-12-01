@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Interid": 1,
+      "Intername": "浇水",
+      "Weight": 80,
+      "Intericon": "UISprite/Load/Item/20014_Item_1tool_sashuitong_s",
+      "Desc": "需要浇水，优先级最高"
+    },
+    {
+      "Interid": 2,
+      "Intername": "除虫",
+      "Weight": 10,
+      "Intericon": "UISprite/Load/Item/44083_Cre_4insect_daheisaijingui_s",
+      "Desc": "需要除虫"
+    },
+    {
+      "Interid": 3,
+      "Intername": "NPC浇水",
+      "Weight": 90,
+      "Intericon": null,
+      "Desc": "NPC帮忙浇过水"
+    },
+    {
+      "Interid": 4,
+      "Intername": "好友浇水",
+      "Weight": 100,
+      "Intericon": null,
+      "Desc": "好友帮忙浇过水"
+    },
+    {
+      "Interid": 5,
+      "Intername": "施肥",
+      "Weight": 0,
+      "Intericon": "UISprite/Load/Item/20080_Item_1Tool_fertilizerbag_Prolific_s",
+      "Desc": "需要施肥，优先级最低"
+    }
+  ]
+}

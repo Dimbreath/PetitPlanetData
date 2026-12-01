@@ -1,0 +1,277 @@
+{
+  "Rows": [
+    {
+      "Npcid": 0,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -862772548
+      }
+    },
+    {
+      "Npcid": 0,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -862772547
+      }
+    },
+    {
+      "Npcid": 0,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -862772546
+      }
+    },
+    {
+      "Npcid": 11,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976158152
+      }
+    },
+    {
+      "Npcid": 11,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976158151
+      }
+    },
+    {
+      "Npcid": 11,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976158150
+      }
+    },
+    {
+      "Npcid": 12,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976157191
+      }
+    },
+    {
+      "Npcid": 12,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976157190
+      }
+    },
+    {
+      "Npcid": 12,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -976157189
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787430404
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787430403
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787430402
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787427521
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787427520
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787427519
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787426560
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787426559
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787426558
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787405418
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787405417
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787405416
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787404457
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787404456
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787404455
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787402535
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787402534
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787402533
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787400613
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787400612
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787400611
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787398691
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787398690
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787398689
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787397730
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787397729
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787397728
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Order": 1,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787396769
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Order": 2,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787396768
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Order": 3,
+      "TextidPlayernickname": {
+        "A558629AC86B2EC8": -1787396767
+      }
+    }
+  ]
+}

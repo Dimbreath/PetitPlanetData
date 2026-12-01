@@ -1,0 +1,238 @@
+{
+  "Rows": [
+    {
+      "Id": 1545,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1572,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1682,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1708,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1777,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1788,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1799,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1812,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1865,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1909,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1910,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1911,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1912,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1962,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 1972,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 2053,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 2104,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 2112,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 2141,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 2169,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2170,
+      "Type": 9,
+      "Initpositionoffsety": -0.005,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2214,
+      "Type": 9,
+      "Initpositionoffsety": -0.02,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2215,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 2255,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 2279,
+      "Type": 9,
+      "Initpositionoffsety": -0.02,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2281,
+      "Type": 9,
+      "Initpositionoffsety": -0.005,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2282,
+      "Type": 9,
+      "Initpositionoffsety": -0.1,
+      "Transformtype": 3
+    },
+    {
+      "Id": 2475,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 50284,
+      "Type": 70,
+      "Initpositionoffsety": 0,
+      "Transformtype": 1
+    },
+    {
+      "Id": 80005,
+      "Type": 35,
+      "Initpositionoffsety": 0,
+      "Transformtype": 3
+    },
+    {
+      "Id": 80036,
+      "Type": 29,
+      "Initpositionoffsety": 0,
+      "Transformtype": 5
+    },
+    {
+      "Id": 80066,
+      "Type": 35,
+      "Initpositionoffsety": 0,
+      "Transformtype": 3
+    },
+    {
+      "Id": 140007,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 140009,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 140011,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 140013,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 140015,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 145000,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    },
+    {
+      "Id": 145002,
+      "Type": 9,
+      "Initpositionoffsety": 0,
+      "Transformtype": 2
+    }
+  ]
+}

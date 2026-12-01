@@ -1,0 +1,29 @@
+{
+  "Rows": [
+    {
+      "Affairdesigntype": 1,
+      "Npcdaymax": 2,
+      "Affaircountmax": "1:1;5:2"
+    },
+    {
+      "Affairdesigntype": 2,
+      "Npcdaymax": 2,
+      "Affaircountmax": "1:2;5:3"
+    },
+    {
+      "Affairdesigntype": 3,
+      "Npcdaymax": 1,
+      "Affaircountmax": "1:1"
+    },
+    {
+      "Affairdesigntype": 4,
+      "Npcdaymax": 3,
+      "Affaircountmax": "1:1"
+    },
+    {
+      "Affairdesigntype": 5,
+      "Npcdaymax": 999,
+      "Affaircountmax": "1:99"
+    }
+  ]
+}

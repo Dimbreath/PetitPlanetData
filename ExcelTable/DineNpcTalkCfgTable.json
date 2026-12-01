@@ -1,0 +1,53 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Conditionsmemory": 0,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9144,
+      "Captiontime": 2
+    },
+    {
+      "Id": 2,
+      "Conditionsmemory": 0,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9145,
+      "Captiontime": 2
+    },
+    {
+      "Id": 2,
+      "Conditionsmemory": 1,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9131,
+      "Captiontime": 2
+    },
+    {
+      "Id": 2,
+      "Conditionsmemory": 2,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9132,
+      "Captiontime": 2
+    },
+    {
+      "Id": 3,
+      "Conditionsmemory": 0,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9147,
+      "Captiontime": 2
+    },
+    {
+      "Id": 3,
+      "Conditionsmemory": 1,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9131,
+      "Captiontime": 2
+    },
+    {
+      "Id": 3,
+      "Conditionsmemory": 2,
+      "Animation": "ReactionExtra_Laugh",
+      "Captionid": 9132,
+      "Captiontime": 2
+    }
+  ]
+}

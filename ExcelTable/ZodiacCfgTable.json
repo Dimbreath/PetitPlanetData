@@ -1,0 +1,74 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Zodiacname": "温暖的+温暖的",
+      "Impression1": 4,
+      "Impression2": 4,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionWarm"
+    },
+    {
+      "Id": 2,
+      "Zodiacname": "热情的+热情的",
+      "Impression1": 2,
+      "Impression2": 2,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionPassionate"
+    },
+    {
+      "Id": 3,
+      "Zodiacname": "安心的+安心的",
+      "Impression1": 3,
+      "Impression2": 3,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionReassuring"
+    },
+    {
+      "Id": 4,
+      "Zodiacname": "甜甜的+甜甜的",
+      "Impression1": 1,
+      "Impression2": 1,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionSweet"
+    },
+    {
+      "Id": 5,
+      "Zodiacname": "温暖的+热情的",
+      "Impression1": 2,
+      "Impression2": 4,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionWarmPassionate"
+    },
+    {
+      "Id": 6,
+      "Zodiacname": "温暖的+安心的",
+      "Impression1": 3,
+      "Impression2": 4,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionWarmReassuring"
+    },
+    {
+      "Id": 7,
+      "Zodiacname": "温暖的+甜甜的",
+      "Impression1": 1,
+      "Impression2": 4,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionWarmSweet"
+    },
+    {
+      "Id": 8,
+      "Zodiacname": "热情的+安心的",
+      "Impression1": 2,
+      "Impression2": 3,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionPassionateReassuring"
+    },
+    {
+      "Id": 9,
+      "Zodiacname": "热情的+甜甜的",
+      "Impression1": 1,
+      "Impression2": 2,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionPassionateSweet"
+    },
+    {
+      "Id": 10,
+      "Zodiacname": "安心的+甜甜的",
+      "Impression1": 1,
+      "Impression2": 3,
+      "Zodiacprefab": "Effects/Scene/Eff_Scn_GalacticBazaar_impressionReassuringSweet"
+    }
+  ]
+}

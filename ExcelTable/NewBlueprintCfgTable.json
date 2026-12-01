@@ -1,0 +1,396 @@
+{
+  "Rows": [
+    {
+      "Id": 1005,
+      "Sortid": 23,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196010
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_005.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_005.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_005.png",
+      "Showitemrotate": 90,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1008,
+      "Sortid": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196013
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_008.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_008.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_008.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1009,
+      "Sortid": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196014
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_009.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_009.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_009.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1010,
+      "Sortid": 26,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196036
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_010.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_010.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_010.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1020,
+      "Sortid": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196067
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_020.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_020.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_020.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1021,
+      "Sortid": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196068
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_021.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_021.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_021.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1022,
+      "Sortid": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196069
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_022.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_022.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_022.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1023,
+      "Sortid": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196070
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_023.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_023.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_023.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1025,
+      "Sortid": 19,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196072
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_025.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_025.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_025.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1028,
+      "Sortid": 21,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196075
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_028.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_028.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_028.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1029,
+      "Sortid": 30,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196076
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_029.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_029.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_029.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1030,
+      "Sortid": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196098
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_030.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_030.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_030.png",
+      "Showitemrotate": 270,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1031,
+      "Sortid": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196099
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_031.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_031.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_031.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1032,
+      "Sortid": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196100
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_032.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_032.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_032.png",
+      "Showitemrotate": 90,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1036,
+      "Sortid": 25,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196104
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_036.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_036.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_036.png",
+      "Showitemrotate": 270,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1038,
+      "Sortid": 24,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196106
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_038.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_038.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_038.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1039,
+      "Sortid": 12,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196107
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_039.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_039.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_039.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1040,
+      "Sortid": 31,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196129
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_040.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1041,
+      "Sortid": 16,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196130
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_041.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_041.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_041.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1042,
+      "Sortid": 13,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196131
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_042.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_042.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_042.png",
+      "Showitemrotate": 90,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1043,
+      "Sortid": 14,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196132
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_043.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_043.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_043.png",
+      "Showitemrotate": 90,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1044,
+      "Sortid": 15,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196133
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_044.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_044.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_044.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1047,
+      "Sortid": 28,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196136
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_047.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_047.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_047.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1048,
+      "Sortid": 10,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196137
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_048.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_048.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_048.png",
+      "Showitemrotate": 90,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1049,
+      "Sortid": 11,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196138
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_049.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_049.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_049.png",
+      "Showitemrotate": 180,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1050,
+      "Sortid": 17,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196160
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_050.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_050.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_050.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1055,
+      "Sortid": 29,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196165
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_055.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_055.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_055.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    },
+    {
+      "Id": 1056,
+      "Sortid": 18,
+      "TextidName": {
+        "A558629AC86B2EC8": 311196166
+      },
+      "Unlocktrackerid": 0,
+      "Jsondata": "Data/Json/Blueprint/Export/blueprint_056.json",
+      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_056.png",
+      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_056.png",
+      "Showitemrotate": 0,
+      "Cameradummypos": null,
+      "Cameralookatpos": null
+    }
+  ]
+}

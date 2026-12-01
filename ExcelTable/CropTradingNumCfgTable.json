@@ -1,0 +1,112 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MARKET_CAPACITY",
+      "Value": 2000,
+      "Value2": null
+    },
+    {
+      "Id": 2,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MARKET_BATCH_NUM",
+      "Value": 3,
+      "Value2": null
+    },
+    {
+      "Id": 3,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MARKET_COMPUTE_CONST",
+      "Value": 0.6,
+      "Value2": null
+    },
+    {
+      "Id": 4,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_PLAYER_PERIOD_DAYS",
+      "Value": 1,
+      "Value2": null
+    },
+    {
+      "Id": 5,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_DAILY_LEAVE_MESSAGE_LIMIT",
+      "Value": 3,
+      "Value2": null
+    },
+    {
+      "Id": 6,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_DAILY_CROP_SITUATION_TIME",
+      "Value": 0,
+      "Value2": "12:00:00,20:00:00"
+    },
+    {
+      "Id": 7,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_RANDOM_RATIO_LIMIT",
+      "Value": 0,
+      "Value2": "20.0, 40.0"
+    },
+    {
+      "Id": 8,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_DAILY_PRICE_RESET_TIME",
+      "Value": 0,
+      "Value2": "12:00:00,20:00:00"
+    },
+    {
+      "Id": 9,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_PRICE_RED_UP",
+      "Value": 0,
+      "Value2": "CN,HK,JP"
+    },
+    {
+      "Id": 10,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_PRICE_RED_DOWN",
+      "Value": 0,
+      "Value2": "EU,SG,US"
+    },
+    {
+      "Id": 11,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_NON_UP_PRICE_DISCOUNT",
+      "Value": 50,
+      "Value2": null
+    },
+    {
+      "Id": 12,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_PROFIT_RANK_THRESHOLD",
+      "Value": 200,
+      "Value2": null
+    },
+    {
+      "Id": 13,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_RANDOM_PLAYER_COUNT",
+      "Value": 15,
+      "Value2": null
+    },
+    {
+      "Id": 14,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_RANDOM_REFRESH_SECONDS",
+      "Value": 3600,
+      "Value2": null
+    },
+    {
+      "Id": 15,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MESSAGE_BOARD_MARKET_COUNT",
+      "Value": 5,
+      "Value2": null
+    },
+    {
+      "Id": 16,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_CROP_FRUIT_TAG",
+      "Value": 0,
+      "Value2": "作物果实"
+    },
+    {
+      "Id": 17,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MESSAGE_BOARD_LIKE_COUNT",
+      "Value": 2,
+      "Value2": null
+    },
+    {
+      "Id": 18,
+      "Croptradingtype": "CROP_MARKET_CONST_TYPE_MESSAGE_BOARD_RECENT_COUNT",
+      "Value": 18,
+      "Value2": null
+    }
+  ]
+}

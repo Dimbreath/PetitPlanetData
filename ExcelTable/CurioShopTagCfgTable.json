@@ -1,0 +1,100 @@
+{
+  "Rows": [
+    {
+      "Tagid": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448906
+      },
+      "Type": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_001.png",
+      "Index": 99999,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": -322942883
+      },
+      "Jump": [
+        5
+      ]
+    },
+    {
+      "Tagid": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448905
+      },
+      "Type": 2,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_005.png",
+      "Index": 5,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jump": []
+    },
+    {
+      "Tagid": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448904
+      },
+      "Type": 3,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_002.png",
+      "Index": 3,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jump": []
+    },
+    {
+      "Tagid": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448903
+      },
+      "Type": 4,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_003.png",
+      "Index": 1,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jump": []
+    },
+    {
+      "Tagid": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448902
+      },
+      "Type": 5,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_004.png",
+      "Index": 4,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": -322942879
+      },
+      "Jump": []
+    },
+    {
+      "Tagid": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448901
+      },
+      "Type": 6,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_006.png",
+      "Index": 2,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jump": []
+    },
+    {
+      "Tagid": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -902448900
+      },
+      "Type": 7,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_CurioEmporium_007.png",
+      "Index": 6,
+      "TextidAdvdesc": {
+        "A558629AC86B2EC8": -322942877
+      },
+      "Jump": [
+        3,
+        160009
+      ]
+    }
+  ]
+}

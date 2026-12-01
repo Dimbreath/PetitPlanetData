@@ -1,0 +1,404 @@
+{
+  "Rows": [
+    {
+      "Id": 2,
+      "Name": "奇普",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "60283;1160047;1160201;1160200",
+      "Characteroutfitsid": "60281;60282",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 3,
+      "Name": "格连",
+      "Defaultoutfitsid": "60391;60392;1161479",
+      "Protectoutfitsid": "78005;1160201;1160200",
+      "Characteroutfitsid": "60395",
+      "Originoutfitsid": "60391;60392"
+    },
+    {
+      "Id": 5,
+      "Name": "艾莎莎尼",
+      "Defaultoutfitsid": "60389;60390;1161479",
+      "Protectoutfitsid": "78019;78017;1160201;1160200",
+      "Characteroutfitsid": "78018",
+      "Originoutfitsid": "60389;60390"
+    },
+    {
+      "Id": 6,
+      "Name": "娜洛分身",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "60288;60290;1160047;1160201;1160200",
+      "Characteroutfitsid": "60287;60289",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 7,
+      "Name": "墨尔斯",
+      "Defaultoutfitsid": "1161479",
+      "Protectoutfitsid": "78058;78059;78060;1160201;1160200",
+      "Characteroutfitsid": "78057",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 11,
+      "Name": "蛮蛮",
+      "Defaultoutfitsid": "78063",
+      "Protectoutfitsid": "78062;1160201;1160200;1160047",
+      "Characteroutfitsid": "78061",
+      "Originoutfitsid": "78063"
+    },
+    {
+      "Id": 12,
+      "Name": "绵朵莉",
+      "Defaultoutfitsid": "78011",
+      "Protectoutfitsid": "78013;1160201;1160200;1160047",
+      "Characteroutfitsid": "78012",
+      "Originoutfitsid": "78011"
+    },
+    {
+      "Id": 14,
+      "Name": "娜洛",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "60288;60290;1160047;1160201;1160200",
+      "Characteroutfitsid": "60287;60289",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 16,
+      "Name": "鹊可",
+      "Defaultoutfitsid": "1161479",
+      "Protectoutfitsid": "78040;78042;1160201;1160200",
+      "Characteroutfitsid": "78041",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1007,
+      "Name": "莫白",
+      "Defaultoutfitsid": "60393;78001;78002;1161479",
+      "Protectoutfitsid": "60394;78003",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": "60393"
+    },
+    {
+      "Id": 1008,
+      "Name": "热贝尔",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78065;1160201;1160200;1160047",
+      "Characteroutfitsid": "78064",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1009,
+      "Name": "伊佐奇",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "60297;1160047;1160201;1160200",
+      "Characteroutfitsid": "60295;60296",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1010,
+      "Name": "云果",
+      "Defaultoutfitsid": "60292",
+      "Protectoutfitsid": "60293;60294;1160201;1160200;1160047",
+      "Characteroutfitsid": "60291",
+      "Originoutfitsid": "60292"
+    },
+    {
+      "Id": 1011,
+      "Name": "多杰朗",
+      "Defaultoutfitsid": "78004",
+      "Protectoutfitsid": "60399;1160047",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": "78004"
+    },
+    {
+      "Id": 1013,
+      "Name": "萨飞里",
+      "Defaultoutfitsid": "78031;78032",
+      "Protectoutfitsid": "78030;1160201;1160200;1160047",
+      "Characteroutfitsid": "78028",
+      "Originoutfitsid": "78031;78032"
+    },
+    {
+      "Id": 1014,
+      "Name": "图塔",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "1160515;60305;1160047;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1015,
+      "Name": "纳蕾娜",
+      "Defaultoutfitsid": "78033",
+      "Protectoutfitsid": "78035;1160201;1160200;1160047",
+      "Characteroutfitsid": "78034",
+      "Originoutfitsid": "78033"
+    },
+    {
+      "Id": 1016,
+      "Name": "卡逻",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "60303;1160047;1160201;1160200",
+      "Characteroutfitsid": "60301;60302",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1017,
+      "Name": "哈佩诺",
+      "Defaultoutfitsid": "78046;78044",
+      "Protectoutfitsid": "78045;1160201;1160200;1160047",
+      "Characteroutfitsid": "78043",
+      "Originoutfitsid": "78044"
+    },
+    {
+      "Id": 1018,
+      "Name": "缇卡",
+      "Defaultoutfitsid": "78066;78069",
+      "Protectoutfitsid": "78068;1160201;1160200;1160047",
+      "Characteroutfitsid": "78067",
+      "Originoutfitsid": "78066;78069"
+    },
+    {
+      "Id": 1019,
+      "Name": "鹤玉",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78071;1160201;1160200;1160047",
+      "Characteroutfitsid": "78070",
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 1020,
+      "Name": "亚菈",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78082;78083;78084;1160201;1160200;1160047",
+      "Characteroutfitsid": "78082",
+      "Originoutfitsid": "78084"
+    },
+    {
+      "Id": 60001,
+      "Name": "卡西尼",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60002,
+      "Name": "老奶奶",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60003,
+      "Name": "小帅",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60004,
+      "Name": "小美",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60005,
+      "Name": "米尼",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60006,
+      "Name": "麦克斯",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60007,
+      "Name": "安曼",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 60008,
+      "Name": "本杰明",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78001,
+      "Name": "阿莱",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78007;78008;78009;78010;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78002,
+      "Name": "西薇",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78020;78021;78022;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78004,
+      "Name": "谷多曼",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78006,
+      "Name": "菲乐",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78053;78054;78055;78056;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78007,
+      "Name": "凯特",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78108;78094;78095;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78009,
+      "Name": "凯瑟",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78093;78094;78095;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78010,
+      "Name": "麦伦",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78077;78078;78079;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78011,
+      "Name": "米铎",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78073;78074;78075;78076;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78012,
+      "Name": "麦威",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78100;78101;78102;78103;1160047;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 78013,
+      "Name": "凯莉",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78111;78112;78113;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 79005,
+      "Name": "米勒",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78047;78048;78049;1160047;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80001,
+      "Name": "阿莱",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78007;78008;78009;78010;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80002,
+      "Name": "西薇",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78020;78021;78022;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80003,
+      "Name": "谷多曼",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80006,
+      "Name": "菲乐",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78053;78054;78055;78056;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80007,
+      "Name": "同步测试NPC",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78023;78024;78025;78025;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80008,
+      "Name": "瑞芙",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78050;78051;78052;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80010,
+      "Name": "岁岁",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78086;78087;78096;78098;78099;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80011,
+      "Name": "希希",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78085;78086;78088;78096;78097;1160201;1160200",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    },
+    {
+      "Id": 80012,
+      "Name": "妮妙",
+      "Defaultoutfitsid": null,
+      "Protectoutfitsid": "78104;78105;78106",
+      "Characteroutfitsid": null,
+      "Originoutfitsid": null
+    }
+  ]
+}

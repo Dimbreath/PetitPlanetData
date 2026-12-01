@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 1010,
+      "Datatype": "NPC_SPECIAL_ENTITY_DATA_TYPE_NEW_PLANT",
+      "Blueprintid": 3001,
+      "Entityid": 1978,
+      "Recordentityid": 1979,
+      "Recordcap": 3,
+      "Deleteperiod": 3
+    },
+    {
+      "Id": 2,
+      "Npcid": 1010,
+      "Datatype": "NPC_SPECIAL_ENTITY_DATA_TYPE_HARVESTABLE",
+      "Blueprintid": 3001,
+      "Entityid": 1978,
+      "Recordentityid": 1979,
+      "Recordcap": 3,
+      "Deleteperiod": 3
+    },
+    {
+      "Id": 3,
+      "Npcid": 1010,
+      "Datatype": "NPC_SPECIAL_ENTITY_DATA_TYPE_GIANT",
+      "Blueprintid": 3001,
+      "Entityid": 1978,
+      "Recordentityid": 1979,
+      "Recordcap": 3,
+      "Deleteperiod": 3
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "Rows": [
+    {
+      "Id": 10017,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992223
+      },
+      "Temp": 0,
+      "Sugerratio": 0
+    },
+    {
+      "Id": 10018,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992222
+      },
+      "Temp": 0,
+      "Sugerratio": 0
+    },
+    {
+      "Id": 10019,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992221
+      },
+      "Temp": 0,
+      "Sugerratio": 0
+    },
+    {
+      "Id": 10020,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992199
+      },
+      "Temp": 0,
+      "Sugerratio": 0
+    },
+    {
+      "Id": 10021,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992198
+      },
+      "Temp": 1,
+      "Sugerratio": -1
+    },
+    {
+      "Id": 10022,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992197
+      },
+      "Temp": 1,
+      "Sugerratio": -1
+    },
+    {
+      "Id": 10023,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992196
+      },
+      "Temp": 1,
+      "Sugerratio": -1
+    },
+    {
+      "Id": 10024,
+      "TextidName": {
+        "A558629AC86B2EC8": -890992195
+      },
+      "Temp": 1,
+      "Sugerratio": -1
+    }
+  ]
+}

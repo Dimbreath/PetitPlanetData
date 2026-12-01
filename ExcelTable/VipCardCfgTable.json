@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Dailyrewarditemid": 200010,
+      "Dailyrewarditemcount": 40,
+      "Maxretroactivedays": 2,
+      "Cardgrantdays": 30,
+      "Maxcarddays": 180,
+      "Gachat0num": "17.2",
+      "Gachat0numprice": "0.18",
+      "Gachat1num": "23.0",
+      "Gachat1numprice": "0.13",
+      "Tintnum": "1.0",
+      "Tintnumprice": "2.99"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Emotionid": 0,
+      "Emotionname": "无感",
+      "Favor": 0,
+      "Priority": 99,
+      "Weight": 100
+    },
+    {
+      "Emotionid": 1,
+      "Emotionname": "超爱",
+      "Favor": 2,
+      "Priority": 1,
+      "Weight": 300
+    },
+    {
+      "Emotionid": 2,
+      "Emotionname": "喜欢",
+      "Favor": 1,
+      "Priority": 3,
+      "Weight": 200
+    },
+    {
+      "Emotionid": 3,
+      "Emotionname": "接受",
+      "Favor": 0,
+      "Priority": 4,
+      "Weight": 100
+    },
+    {
+      "Emotionid": 4,
+      "Emotionname": "拒收",
+      "Favor": -1,
+      "Priority": 2,
+      "Weight": 50
+    },
+    {
+      "Emotionid": 999,
+      "Emotionname": "留空",
+      "Favor": -1,
+      "Priority": 999,
+      "Weight": 150
+    }
+  ]
+}

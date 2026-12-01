@@ -1,0 +1,1054 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225714
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1636,1;1,1752,1",
+      "Extraconditions": "1,1636,1752",
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1001.json"
+    },
+    {
+      "Id": 1002,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225715
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,花株,6",
+      "Extraconditions": "1,花株,花株,花株,花株,花株,花株",
+      "Spawncreature": "44103,2,0,16",
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1002.json"
+    },
+    {
+      "Id": 1003,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225716
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        10,
+        10
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1837,1;1,座椅,1;1,树,2;1,盆栽,2",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1003.json"
+    },
+    {
+      "Id": 1004,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225717
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1843,1;1,作物果实,2",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1004.json"
+    },
+    {
+      "Id": 1005,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225718
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1515,1;2,置物桌,奇特果实,1;1,1590,1;1,1844,1;1,座椅,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1005.json"
+    },
+    {
+      "Id": 1006,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225719
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        10,
+        10
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,2,2*2;1,座椅,4,2*2;2,置物桌,食物,2;1,1835,1;1,1851,1;1,栅栏,4;1,盆栽,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1006.json"
+    },
+    {
+      "Id": 1007,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225720
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,2098,1;1,2094,1;1,座椅,3;1,2099,1;1,2096,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1007.json"
+    },
+    {
+      "Id": 1008,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225721
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        12,
+        12
+      ],
+      "Star": 3,
+      "Siteselection": 4,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,2175,1;1,2529,1;1,2530,1;1,2531,1;1,2532,1;1,1525,5;1,盆栽,2",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1008.json"
+    },
+    {
+      "Id": 1009,
+      "TextidName": {
+        "A558629AC86B2EC8": 498225722
+      },
+      "Unlocktrackerid": 6230,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1688,1;1,生日蛋糕,1;1,1546,1;1,2451,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_1009.json"
+    },
+    {
+      "Id": 2001,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255505
+      },
+      "Unlocktrackerid": 6229,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 1,
+      "Siteselection": 2,
+      "Waterwidth": 2,
+      "Waterdirection": 2,
+      "Cancontainterraintrans": true,
+      "Repairitems": "1,灌木,4",
+      "Extraconditions": "2,灌木,水域",
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2001.json"
+    },
+    {
+      "Id": 2002,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255506
+      },
+      "Unlocktrackerid": 6209,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,树,1;1,灌木,3",
+      "Extraconditions": "1,灌木,树",
+      "Spawncreature": "44096,1,0,16",
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2002.json"
+    },
+    {
+      "Id": 2003,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255507
+      },
+      "Unlocktrackerid": 6209,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 1,
+      "Siteselection": 2,
+      "Waterwidth": 2,
+      "Waterdirection": 2,
+      "Cancontainterraintrans": true,
+      "Repairitems": "1,花株,2;1,灌木,2",
+      "Extraconditions": "2,花株,水域",
+      "Spawncreature": "44094,1,0,16",
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2003.json"
+    },
+    {
+      "Id": 2004,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255508
+      },
+      "Unlocktrackerid": 6210,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 2,
+      "Waterwidth": 2,
+      "Waterdirection": 2,
+      "Cancontainterraintrans": true,
+      "Repairitems": "1,树,1;1,置物桌,1;1,2180,1;1,烧烤,1",
+      "Extraconditions": null,
+      "Spawncreature": "41069,1,1,18",
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2004.json"
+    },
+    {
+      "Id": 2005,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255509
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,白色&花株,1;1,紫色&花株,1;1,红色&花株,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2005.json"
+    },
+    {
+      "Id": 2006,
+      "TextidName": {
+        "A558629AC86B2EC8": 498255510
+      },
+      "Unlocktrackerid": 6210,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 3,
+      "Siteselection": 4,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1835,1;1,1489,1;1,置物桌,1;1,照明家具,1",
+      "Extraconditions": null,
+      "Spawncreature": "43018,1,3,15",
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_2006.json"
+    },
+    {
+      "Id": 3001,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285296
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,作物株膳食分类,4;1,1411,1;1,置物桌,1;1,1844,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1010,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3001.json"
+    },
+    {
+      "Id": 3002,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285297
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,树,1;1,水果,1;1,置物桌,1;1,座椅,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1009,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3002.json"
+    },
+    {
+      "Id": 3003,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285298
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 2,
+      "Waterwidth": 2,
+      "Waterdirection": 2,
+      "Cancontainterraintrans": true,
+      "Repairitems": "1,1835,1;1,游乐装饰,1;1,座椅,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1013,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3003.json"
+    },
+    {
+      "Id": 3004,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285299
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 4,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1489,1;1,置物桌,1;1,炖菜,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1011,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3004.json"
+    },
+    {
+      "Id": 3005,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285300
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,花株,6;1,座椅,1;1,照明家具,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1017,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3005.json"
+    },
+    {
+      "Id": 3006,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285301
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,50333,1;1,置物桌,1;1,甜点,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 11,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3006.json"
+    },
+    {
+      "Id": 3007,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285302
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,树,1;1,置物桌,1;1,蔬菜株,4",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1018,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3007.json"
+    },
+    {
+      "Id": 3008,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285303
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 2,
+      "Waterwidth": 2,
+      "Waterdirection": 2,
+      "Cancontainterraintrans": true,
+      "Repairitems": "1,树,1;1,灌木,4;1,1280,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1019,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3008.json"
+    },
+    {
+      "Id": 3009,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285304
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,花株,6;1,座椅,1;1,玩偶,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 12,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3009.json"
+    },
+    {
+      "Id": 3010,
+      "TextidName": {
+        "A558629AC86B2EC8": 498285326
+      },
+      "Unlocktrackerid": 0,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1619,1;1,照明家具,1;1,树,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 1008,
+      "Npcfavor": 3,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_3010.json"
+    },
+    {
+      "Id": 5001,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344878
+      },
+      "Unlocktrackerid": 6228,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,1,2*2;1,座椅,1,2*2",
+      "Extraconditions": "1,置物桌,座椅",
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5001.json"
+    },
+    {
+      "Id": 5002,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344879
+      },
+      "Unlocktrackerid": 6208,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,1,4*4;2,置物桌,盆栽,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5002.json"
+    },
+    {
+      "Id": 5003,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344880
+      },
+      "Unlocktrackerid": 6208,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,栅栏,4",
+      "Extraconditions": "1,栅栏,栅栏,栅栏,栅栏",
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5003.json"
+    },
+    {
+      "Id": 5004,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344881
+      },
+      "Unlocktrackerid": 6210,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,1,4*2;1,座椅,2;2,置物桌,饮品,2",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5004.json"
+    },
+    {
+      "Id": 5005,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344882
+      },
+      "Unlocktrackerid": 6210,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 1,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1399,1;1,1435,1;1,1391,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10052,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5005.json"
+    },
+    {
+      "Id": 5008,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344885
+      },
+      "Unlocktrackerid": 6211,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1888,1;1,1889,1;1,1890,1",
+      "Extraconditions": "1,1888,1889,1890",
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5008.json"
+    },
+    {
+      "Id": 5009,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344886
+      },
+      "Unlocktrackerid": 6212,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1965,1;1,1966,1;1,1970,1;1,1973,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5009.json"
+    },
+    {
+      "Id": 5010,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344908
+      },
+      "Unlocktrackerid": 6212,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1807,1;1,1809,1;1,1810,1;1,1811,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5010.json"
+    },
+    {
+      "Id": 5011,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344909
+      },
+      "Unlocktrackerid": 6211,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1879,1;1,1880,1;1,2192,2;1,花株,4",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5011.json"
+    },
+    {
+      "Id": 5012,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344910
+      },
+      "Unlocktrackerid": 6211,
+      "Defaultunlock": false,
+      "Range": [
+        4,
+        4
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,浴缸,1;1,1568,1;1,置物架,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5012.json"
+    },
+    {
+      "Id": 5013,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344911
+      },
+      "Unlocktrackerid": 6212,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,1;1,座椅,1;2,置物桌,电脑,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5013.json"
+    },
+    {
+      "Id": 5016,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344914
+      },
+      "Unlocktrackerid": 6213,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,置物桌,1;1,1165,1;1,1452,1;1,1453,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5016.json"
+    },
+    {
+      "Id": 5017,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344915
+      },
+      "Unlocktrackerid": 6213,
+      "Defaultunlock": false,
+      "Range": [
+        10,
+        10
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1435,1;1,1828,1;1,1830,1;1,1948,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5017.json"
+    },
+    {
+      "Id": 5018,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344916
+      },
+      "Unlocktrackerid": 6214,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 2,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,1840,1;1,1839,1;1,1848,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10053,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5018.json"
+    },
+    {
+      "Id": 5019,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344917
+      },
+      "Unlocktrackerid": 6213,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,2353,2;1,2354,1;1,2355,1;1,2361,1;1,2362,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5019.json"
+    },
+    {
+      "Id": 5020,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344939
+      },
+      "Unlocktrackerid": 6214,
+      "Defaultunlock": false,
+      "Range": [
+        6,
+        6
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,2474,1;1,2477,1;1,1509,1;1,1292,1",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5020.json"
+    },
+    {
+      "Id": 5021,
+      "TextidName": {
+        "A558629AC86B2EC8": 498344940
+      },
+      "Unlocktrackerid": 6214,
+      "Defaultunlock": false,
+      "Range": [
+        8,
+        8
+      ],
+      "Star": 3,
+      "Siteselection": 1,
+      "Waterwidth": 0,
+      "Waterdirection": 0,
+      "Cancontainterraintrans": false,
+      "Repairitems": "1,2375,1;1,2376,1;1,2379,1;1,2380,1;1,2381,1;1,2382,1;",
+      "Extraconditions": null,
+      "Spawncreature": null,
+      "Rewardpoolid": 10054,
+      "Relatednpcid": 0,
+      "Npcfavor": 0,
+      "Relatedtag": [],
+      "Showitemeditordata": "Data/Json/Blueprint/Preview/append_entity_99999_habitat_5021.json"
+    }
+  ]
+}

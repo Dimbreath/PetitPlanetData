@@ -1,0 +1,839 @@
+{
+  "Rows": [
+    {
+      "Id": 0,
+      "Entityid": 50107,
+      "Weight": 1
+    },
+    {
+      "Id": 0,
+      "Entityid": 50108,
+      "Weight": 1
+    },
+    {
+      "Id": 0,
+      "Entityid": 50109,
+      "Weight": 1
+    },
+    {
+      "Id": 0,
+      "Entityid": 50110,
+      "Weight": 1
+    },
+    {
+      "Id": 1,
+      "Entityid": 39000,
+      "Weight": 1
+    },
+    {
+      "Id": 1,
+      "Entityid": 39001,
+      "Weight": 1
+    },
+    {
+      "Id": 2,
+      "Entityid": 50193,
+      "Weight": 4
+    },
+    {
+      "Id": 3,
+      "Entityid": 50193,
+      "Weight": 1
+    },
+    {
+      "Id": 4,
+      "Entityid": 50231,
+      "Weight": 1
+    },
+    {
+      "Id": 4,
+      "Entityid": 50232,
+      "Weight": 15
+    },
+    {
+      "Id": 4,
+      "Entityid": 50234,
+      "Weight": 1
+    },
+    {
+      "Id": 4,
+      "Entityid": 50235,
+      "Weight": 8
+    },
+    {
+      "Id": 4,
+      "Entityid": 50235,
+      "Weight": 8
+    },
+    {
+      "Id": 4,
+      "Entityid": 50273,
+      "Weight": 1
+    },
+    {
+      "Id": 4,
+      "Entityid": 50274,
+      "Weight": 8
+    },
+    {
+      "Id": 4,
+      "Entityid": 50275,
+      "Weight": 8
+    },
+    {
+      "Id": 5,
+      "Entityid": 50206,
+      "Weight": 1
+    },
+    {
+      "Id": 5,
+      "Entityid": 50208,
+      "Weight": 1
+    },
+    {
+      "Id": 5,
+      "Entityid": 50210,
+      "Weight": 1
+    },
+    {
+      "Id": 5,
+      "Entityid": 50212,
+      "Weight": 1
+    },
+    {
+      "Id": 11,
+      "Entityid": 41001,
+      "Weight": 3
+    },
+    {
+      "Id": 11,
+      "Entityid": 41010,
+      "Weight": 19
+    },
+    {
+      "Id": 11,
+      "Entityid": 41012,
+      "Weight": 35
+    },
+    {
+      "Id": 11,
+      "Entityid": 41020,
+      "Weight": 35
+    },
+    {
+      "Id": 11,
+      "Entityid": 41021,
+      "Weight": 3
+    },
+    {
+      "Id": 11,
+      "Entityid": 41022,
+      "Weight": 3
+    },
+    {
+      "Id": 11,
+      "Entityid": 41023,
+      "Weight": 2
+    },
+    {
+      "Id": 12,
+      "Entityid": 44055,
+      "Weight": 28
+    },
+    {
+      "Id": 12,
+      "Entityid": 44057,
+      "Weight": 3
+    },
+    {
+      "Id": 12,
+      "Entityid": 44065,
+      "Weight": 29
+    },
+    {
+      "Id": 12,
+      "Entityid": 44066,
+      "Weight": 10
+    },
+    {
+      "Id": 12,
+      "Entityid": 44079,
+      "Weight": 25
+    },
+    {
+      "Id": 12,
+      "Entityid": 44081,
+      "Weight": 3
+    },
+    {
+      "Id": 12,
+      "Entityid": 44082,
+      "Weight": 2
+    },
+    {
+      "Id": 13,
+      "Entityid": 44055,
+      "Weight": 28
+    },
+    {
+      "Id": 13,
+      "Entityid": 44057,
+      "Weight": 3
+    },
+    {
+      "Id": 13,
+      "Entityid": 44065,
+      "Weight": 29
+    },
+    {
+      "Id": 13,
+      "Entityid": 44066,
+      "Weight": 10
+    },
+    {
+      "Id": 13,
+      "Entityid": 44079,
+      "Weight": 25
+    },
+    {
+      "Id": 13,
+      "Entityid": 44081,
+      "Weight": 3
+    },
+    {
+      "Id": 13,
+      "Entityid": 44082,
+      "Weight": 2
+    },
+    {
+      "Id": 17,
+      "Entityid": 41254,
+      "Weight": 35
+    },
+    {
+      "Id": 17,
+      "Entityid": 41256,
+      "Weight": 19
+    },
+    {
+      "Id": 17,
+      "Entityid": 41271,
+      "Weight": 35
+    },
+    {
+      "Id": 17,
+      "Entityid": 41272,
+      "Weight": 3
+    },
+    {
+      "Id": 17,
+      "Entityid": 41273,
+      "Weight": 3
+    },
+    {
+      "Id": 17,
+      "Entityid": 41274,
+      "Weight": 3
+    },
+    {
+      "Id": 17,
+      "Entityid": 41275,
+      "Weight": 2
+    },
+    {
+      "Id": 100,
+      "Entityid": 10086,
+      "Weight": 1
+    },
+    {
+      "Id": 100,
+      "Entityid": 50108,
+      "Weight": 0
+    },
+    {
+      "Id": 101,
+      "Entityid": 10087,
+      "Weight": 1
+    },
+    {
+      "Id": 101,
+      "Entityid": 50108,
+      "Weight": 0
+    },
+    {
+      "Id": 102,
+      "Entityid": 10088,
+      "Weight": 1
+    },
+    {
+      "Id": 102,
+      "Entityid": 50108,
+      "Weight": 0
+    },
+    {
+      "Id": 103,
+      "Entityid": 10089,
+      "Weight": 1
+    },
+    {
+      "Id": 103,
+      "Entityid": 50108,
+      "Weight": 0
+    },
+    {
+      "Id": 200,
+      "Entityid": 15558,
+      "Weight": 3
+    },
+    {
+      "Id": 200,
+      "Entityid": 50108,
+      "Weight": 7
+    },
+    {
+      "Id": 201,
+      "Entityid": 15559,
+      "Weight": 8
+    },
+    {
+      "Id": 201,
+      "Entityid": 50108,
+      "Weight": 2
+    },
+    {
+      "Id": 202,
+      "Entityid": 15560,
+      "Weight": 1
+    },
+    {
+      "Id": 202,
+      "Entityid": 50108,
+      "Weight": 1
+    },
+    {
+      "Id": 203,
+      "Entityid": 15560,
+      "Weight": 1
+    },
+    {
+      "Id": 203,
+      "Entityid": 50108,
+      "Weight": 1
+    },
+    {
+      "Id": 1000,
+      "Entityid": 50206,
+      "Weight": 1
+    },
+    {
+      "Id": 1001,
+      "Entityid": 50210,
+      "Weight": 1
+    },
+    {
+      "Id": 1002,
+      "Entityid": 50214,
+      "Weight": 1
+    },
+    {
+      "Id": 1010,
+      "Entityid": 50216,
+      "Weight": 1
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50107,
+      "Weight": 15
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50108,
+      "Weight": 15
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50109,
+      "Weight": 15
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50110,
+      "Weight": 15
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50141,
+      "Weight": 0
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50142,
+      "Weight": 0
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50143,
+      "Weight": 0
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50156,
+      "Weight": 5
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50157,
+      "Weight": 85
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50158,
+      "Weight": 3
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50159,
+      "Weight": 5
+    },
+    {
+      "Id": 1011,
+      "Entityid": 50160,
+      "Weight": 2
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41001,
+      "Weight": 3
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41002,
+      "Weight": 26
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41005,
+      "Weight": 7
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41009,
+      "Weight": 7
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41012,
+      "Weight": 27
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41020,
+      "Weight": 25
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41022,
+      "Weight": 3
+    },
+    {
+      "Id": 1100,
+      "Entityid": 41023,
+      "Weight": 2
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41001,
+      "Weight": 10
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41002,
+      "Weight": 15
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41004,
+      "Weight": 13
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41009,
+      "Weight": 12
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41019,
+      "Weight": 10
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41020,
+      "Weight": 15
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41021,
+      "Weight": 10
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41022,
+      "Weight": 10
+    },
+    {
+      "Id": 1101,
+      "Entityid": 41023,
+      "Weight": 5
+    },
+    {
+      "Id": 1102,
+      "Entityid": 41001,
+      "Weight": 25
+    },
+    {
+      "Id": 1102,
+      "Entityid": 41008,
+      "Weight": 10
+    },
+    {
+      "Id": 1102,
+      "Entityid": 41022,
+      "Weight": 25
+    },
+    {
+      "Id": 1102,
+      "Entityid": 41023,
+      "Weight": 40
+    },
+    {
+      "Id": 1106,
+      "Entityid": 39000,
+      "Weight": 1
+    },
+    {
+      "Id": 1107,
+      "Entityid": 39001,
+      "Weight": 1
+    },
+    {
+      "Id": 1108,
+      "Entityid": 39005,
+      "Weight": 1
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44055,
+      "Weight": 27
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44057,
+      "Weight": 3
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44060,
+      "Weight": 7
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44065,
+      "Weight": 26
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44066,
+      "Weight": 7
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44079,
+      "Weight": 25
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44081,
+      "Weight": 3
+    },
+    {
+      "Id": 1200,
+      "Entityid": 44082,
+      "Weight": 2
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44052,
+      "Weight": 13
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44055,
+      "Weight": 15
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44057,
+      "Weight": 10
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44065,
+      "Weight": 15
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44068,
+      "Weight": 12
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44079,
+      "Weight": 10
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44080,
+      "Weight": 10
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44081,
+      "Weight": 10
+    },
+    {
+      "Id": 1201,
+      "Entityid": 44082,
+      "Weight": 5
+    },
+    {
+      "Id": 1202,
+      "Entityid": 44057,
+      "Weight": 25
+    },
+    {
+      "Id": 1202,
+      "Entityid": 44074,
+      "Weight": 40
+    },
+    {
+      "Id": 1202,
+      "Entityid": 44081,
+      "Weight": 25
+    },
+    {
+      "Id": 1202,
+      "Entityid": 44082,
+      "Weight": 10
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41254,
+      "Weight": 27
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41256,
+      "Weight": 7
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41257,
+      "Weight": 7
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41270,
+      "Weight": 26
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41271,
+      "Weight": 25
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41273,
+      "Weight": 3
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41274,
+      "Weight": 3
+    },
+    {
+      "Id": 1700,
+      "Entityid": 41275,
+      "Weight": 2
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41251,
+      "Weight": 15
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41252,
+      "Weight": 10
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41256,
+      "Weight": 13
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41257,
+      "Weight": 12
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41271,
+      "Weight": 15
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41272,
+      "Weight": 10
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41273,
+      "Weight": 10
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41274,
+      "Weight": 10
+    },
+    {
+      "Id": 1701,
+      "Entityid": 41275,
+      "Weight": 5
+    },
+    {
+      "Id": 1702,
+      "Entityid": 41255,
+      "Weight": 40
+    },
+    {
+      "Id": 1702,
+      "Entityid": 41273,
+      "Weight": 25
+    },
+    {
+      "Id": 1702,
+      "Entityid": 41274,
+      "Weight": 25
+    },
+    {
+      "Id": 1702,
+      "Entityid": 41275,
+      "Weight": 10
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43007,
+      "Weight": 7
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43014,
+      "Weight": 26
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43016,
+      "Weight": 7
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43025,
+      "Weight": 3
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43037,
+      "Weight": 3
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43038,
+      "Weight": 25
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43040,
+      "Weight": 2
+    },
+    {
+      "Id": 1900,
+      "Entityid": 43041,
+      "Weight": 27
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43001,
+      "Weight": 12
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43014,
+      "Weight": 15
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43016,
+      "Weight": 13
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43018,
+      "Weight": 10
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43037,
+      "Weight": 10
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43038,
+      "Weight": 15
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43039,
+      "Weight": 10
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43040,
+      "Weight": 5
+    },
+    {
+      "Id": 1901,
+      "Entityid": 43041,
+      "Weight": 10
+    },
+    {
+      "Id": 1902,
+      "Entityid": 43035,
+      "Weight": 10
+    },
+    {
+      "Id": 1902,
+      "Entityid": 43037,
+      "Weight": 25
+    },
+    {
+      "Id": 1902,
+      "Entityid": 43039,
+      "Weight": 25
+    },
+    {
+      "Id": 1902,
+      "Entityid": 43040,
+      "Weight": 40
+    }
+  ]
+}

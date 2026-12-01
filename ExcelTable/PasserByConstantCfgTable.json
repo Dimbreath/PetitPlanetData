@@ -1,0 +1,26 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Dailysignaldecay": 5,
+      "Dailysignalcap": 25,
+      "Friendsignalthreshold": 100,
+      "Dailyinteractionsignalcap": 25,
+      "Dailyfreestarlightamount": 3,
+      "Starlighttosignalvalue": 25,
+      "Starlightdecaydelaydays": 5,
+      "Zerosignalexpirydays": 5,
+      "Giftnoticedurationdays": 5,
+      "Friendapplicationdurationdays": 20,
+      "Signalexpirynoticedays": 2,
+      "Directfrienditemid": 200003,
+      "Directfrienditemnum": 300,
+      "Effectivescanrange": 4,
+      "Scanbubblemaxcount": 3,
+      "Scanbubbleupdatetime": 5,
+      "Frienditemid": 90034,
+      "Frienddefaultsig": 20,
+      "Interactdefaultstrength": 25
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "Rows": [
+    {
+      "Favorlevel": 1,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_005",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363555974
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289436684
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100365832
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253851122
+      }
+    },
+    {
+      "Favorlevel": 2,
+      "Npcid": 1011,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_014",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 133370772
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 607949018
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1779391402
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 176908828
+      }
+    },
+    {
+      "Favorlevel": 2,
+      "Npcid": 12,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_016",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 679467638
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1317801668
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": 248427448
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 214708990
+      }
+    },
+    {
+      "Favorlevel": 2,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_001",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363555013
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289435723
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100364871
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253852083
+      }
+    },
+    {
+      "Favorlevel": 3,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_007",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363554052
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289434762
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100363910
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253853044
+      }
+    },
+    {
+      "Favorlevel": 4,
+      "Npcid": 1018,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_017",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 190629081
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 665207327
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1722133093
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 234167137
+      }
+    },
+    {
+      "Favorlevel": 4,
+      "Npcid": 1008,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_015",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 190629050
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 665207296
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1722133124
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 234167106
+      }
+    },
+    {
+      "Favorlevel": 4,
+      "Npcid": 1015,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_012",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 190629078
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 665207324
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1722133096
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 234167134
+      }
+    },
+    {
+      "Favorlevel": 4,
+      "Npcid": 1011,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_022",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 190629074
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 665207320
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1722133100
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 234167130
+      }
+    },
+    {
+      "Favorlevel": 4,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_003",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363553091
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289433801
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100362949
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253854005
+      }
+    },
+    {
+      "Favorlevel": 5,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_008",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363552130
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289432840
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100361988
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253854966
+      }
+    },
+    {
+      "Favorlevel": 5,
+      "Npcid": 1013,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_011",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 219258227
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 693836473
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1693503947
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 262796283
+      }
+    },
+    {
+      "Favorlevel": 5,
+      "Npcid": 1010,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_013",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 219258224
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 693836470
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1693503950
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 262796280
+      }
+    },
+    {
+      "Favorlevel": 6,
+      "Npcid": 1011,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_021",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 247887376
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 722465622
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1664874798
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 291425432
+      }
+    },
+    {
+      "Favorlevel": 6,
+      "Npcid": 1017,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_018",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 247887382
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 722465628
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1664874792
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 291425438
+      }
+    },
+    {
+      "Favorlevel": 6,
+      "Npcid": 11,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_020",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 679586801
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1317682505
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": 248546611
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 214828153
+      }
+    },
+    {
+      "Favorlevel": 6,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_006",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363551169
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289431879
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100361027
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253855927
+      }
+    },
+    {
+      "Favorlevel": 7,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_009",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363550208
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289430918
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100360066
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253856888
+      }
+    },
+    {
+      "Favorlevel": 8,
+      "Npcid": 1010,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_004",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 305145677
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 779723923
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1607616497
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 348683733
+      }
+    },
+    {
+      "Favorlevel": 8,
+      "Npcid": 1009,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_010",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": 305145655
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": 779723901
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1607616519
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 348683711
+      }
+    },
+    {
+      "Favorlevel": 8,
+      "Npcid": 0,
+      "Rewardicon": "UISprite/Load/StarMap/Favorite/Img_Icon_StarBay_Favorite_002",
+      "TextidStabayrewardtitle": {
+        "A558629AC86B2EC8": -1363549247
+      },
+      "TextidStabayrewarddes": {
+        "A558629AC86B2EC8": -1289429957
+      },
+      "TextidPopuprewardtitle": {
+        "A558629AC86B2EC8": -1100359105
+      },
+      "TextidPopuprewarddes": {
+        "A558629AC86B2EC8": 1253857849
+      }
+    }
+  ]
+}

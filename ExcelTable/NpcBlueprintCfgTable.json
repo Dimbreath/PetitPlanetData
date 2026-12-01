@@ -1,0 +1,17 @@
+{
+  "Rows": [
+    {
+      "Id": 3001,
+      "Blueprintowner": 1010,
+      "Blueprintlevel": 1,
+      "Blueprintperformance": 0,
+      "Popupguideid": 6,
+      "TextidRetractpopupdesc": {
+        "A558629AC86B2EC8": 1164483750
+      },
+      "TextidFinishbuilddesc": {
+        "A558629AC86B2EC8": -1580075344
+      }
+    }
+  ]
+}

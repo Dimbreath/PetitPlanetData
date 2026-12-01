@@ -1,0 +1,17 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Iconpath": "UISprite/Load/Season/Icon_S1.png",
+      "TextidSeasoncodexprogresstitle": {
+        "A558629AC86B2EC8": -566431205
+      },
+      "TextidSeasoncodextitle": {
+        "A558629AC86B2EC8": -1386688792
+      },
+      "TextidTips": {
+        "A558629AC86B2EC8": -822576912
+      }
+    }
+  ]
+}

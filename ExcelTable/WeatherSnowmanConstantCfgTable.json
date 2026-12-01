@@ -1,0 +1,15 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Scenesnowmannummax": 8,
+      "Scenesnowballnummax": 99,
+      "Shaketreesnowballnummax": 200,
+      "Dailysnowmannummax": 3,
+      "Normalsnowmancfgid": 30274,
+      "Defaultsnowballsize": 0.15,
+      "Largesnowballsize": 0.3,
+      "Shaketreesnowballprob": 25
+    }
+  ]
+}

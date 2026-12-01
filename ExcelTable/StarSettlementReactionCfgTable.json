@@ -1,0 +1,2578 @@
+{
+  "Rows": [
+    {
+      "Npcid": 0,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SayHi3",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 12,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sigh",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 11,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Confused",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 10,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Happy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 8,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Happy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 7,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_CelebrateStart",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 9,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 5,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_CelebrateStart",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 4,
+      "Condition": "Unlock_SpecialIsland_Num_In_Travel",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_CheerUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 3,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SayHi3",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 2,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SayHi3",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 0,
+      "Index": 6,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_ApplaudStart",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077150
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_GoodIdea",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077146
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_Clenchedfists",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077147
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SayHi04Passionately",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077148
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SayHi",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077149
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HandsOnHips",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077151
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 14,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_AskHands",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816699
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 9,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_AskHands",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077153
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816695
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HandsOnHips",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816696
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816697
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077145
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 15,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_AskHands",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816700
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 8,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "矿产",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835077152
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Laugh",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816701
+      }
+    },
+    {
+      "Npcid": 11,
+      "Index": 17,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_GoodIdea",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052816702
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 8,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "植物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078113
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078109
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078108
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078107
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078106
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 7,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078112
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 9,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078114
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "素材",
+      "Parameter2": "30",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_GoodIdea",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052846486
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "素材",
+      "Parameter2": "15",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052846487
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 12,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Like",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052846488
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 13,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1052846489
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 5,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Laugh",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078110
+      }
+    },
+    {
+      "Npcid": 12,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_TiltHead",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": 1835078111
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739171
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 4,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739168
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739167
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 6,
+      "Condition": "Unlock_SpecialIsland_Num_In_Travel",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739166
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739165
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739164
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 9,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739163
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927306701
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 11,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Shy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927306700
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 12,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "5",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Question",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927306699
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 13,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927306698
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 3,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739169
+      }
+    },
+    {
+      "Npcid": 1005,
+      "Index": 2,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Shy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724739170
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736280
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "25",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Question",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217326
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Surprise1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217322
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217323
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217324
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Embarrassed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217325
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "矿产",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Twinkle",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217327
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "矿产",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927217328
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736281
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736283
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_GoodIdea",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736282
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736285
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736286
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736287
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_EvilSmirk",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736288
+      }
+    },
+    {
+      "Npcid": 1008,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724736284
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735321
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Clap",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735322
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735323
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735324
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735325
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735320
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_ThumbsUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735326
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Laugh",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187536
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187535
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187532
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187533
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 13,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187534
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_ThumbsUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735319
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_ThumbsUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724735327
+      }
+    },
+    {
+      "Npcid": 1009,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1927187537
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 17,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532128
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532131
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532132
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532130
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532129
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532134
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "25",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532135
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714177
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926532133
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714179
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714180
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714181
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714182
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SuperShy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714183
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714184
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714185
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724714178
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713224
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713223
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713222
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713221
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713220
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713219
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713218
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713217
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502338
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502344
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Shy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502343
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "40",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502342
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "15",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Shy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502341
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 14,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Shy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502340
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 15,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Embarrassed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502339
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 17,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502337
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 18,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502336
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 19,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926502335
+      }
+    },
+    {
+      "Npcid": 1011,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724713216
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442761
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442760
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711298
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 13,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442759
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Twinkle",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442758
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_GoodIdea",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442757
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926442762
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711294
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711295
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookForward",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711296
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711297
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711299
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_DoublePeaceSign",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711302
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_TigerRoarLoopVer",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711301
+      }
+    },
+    {
+      "Npcid": 1013,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Proud",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724711300
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383177
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383176
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709372
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Think",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383174
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 17,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383173
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Surprise1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383175
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "鱼",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383178
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Surprise1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709375
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "海鱼",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383180
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Dizzy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709373
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709374
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709376
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709377
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709378
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709379
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724709380
+      }
+    },
+    {
+      "Npcid": 1015,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "海鱼",
+      "Parameter2": "5",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926383179
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707458
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707456
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707455
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 12,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_TiltHead",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926323596
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_ThumbsUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707454
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707453
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 7,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Clap",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707452
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 8,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_SpreadHand",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707451
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 9,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "昆虫",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707450
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 10,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926323598
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 11,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Clap",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926323597
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 13,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Think",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926323595
+      }
+    },
+    {
+      "Npcid": 1017,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724707457
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "水果作物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293804
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293803
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "水果作物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293805
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 16,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "10",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sympathy1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293801
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 17,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_LookAtMe",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293800
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293806
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "20",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293802
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "赶海生物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926293807
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 5,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706493
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 8,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Clap",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706490
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 7,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "3",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Clap",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706491
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 6,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706492
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_HappyLevel2",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706494
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Qidai1",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706495
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Perform_ThumbsUp",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706496
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Amazed",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706497
+      }
+    },
+    {
+      "Npcid": 1018,
+      "Index": 9,
+      "Condition": "Meet_Island_Num_In_Travel",
+      "Parameter1": "4",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Celebrate",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724706489
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 1,
+      "Condition": "My_Stellarsea_First_Arrival",
+      "Parameter1": "2",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Think",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705536
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 7,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "矿产",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705530
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 3,
+      "Condition": "Npc_First_Travel",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Like",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705534
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 4,
+      "Condition": "New_Npc",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705533
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 6,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "矿产",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705531
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 15,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "0",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Sleepy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264011
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 14,
+      "Condition": "Get_Items_Num_In_Travel",
+      "Parameter1": "40",
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Like",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264012
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 13,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "种子袋",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264013
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 12,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "种子袋",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Fantasy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264014
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 5,
+      "Condition": "Collect_Luzhu_Num_In_Travel",
+      "Parameter1": "6",
+      "Parameter2": "3",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705532
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 10,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Enjoy",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264016
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 9,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705528
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 8,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "木材",
+      "Parameter2": "20",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Smile",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705529
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 2,
+      "Condition": "Another_Stellarsea_First_arrival",
+      "Parameter1": null,
+      "Parameter2": null,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Think",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1724705535
+      }
+    },
+    {
+      "Npcid": 1019,
+      "Index": 11,
+      "Condition": "Npc_Get_Items_Num_In_Travel",
+      "Parameter1": "作物",
+      "Parameter2": "10",
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "Reaction_Like",
+      "TextidBubbletext": {
+        "A558629AC86B2EC8": -1926264015
+      }
+    }
+  ]
+}

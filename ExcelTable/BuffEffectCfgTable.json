@@ -1,0 +1,367 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_EXHAUSTIVE_DROP",
+      "Effectparamstr": "CHOPPING;1;3;5",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 2,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_EXHAUSTIVE_DROP",
+      "Effectparamstr": "MINING;1",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 3,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_CONSUME_STACK_ON_EFFECT_TRIGGERED",
+      "Effectparamstr": "-1",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 4,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_ADD_BUFF_ON_STACK_COUNT_CHANGED",
+      "Effectparamstr": "3;101;1",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 5,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantAbilityWhileActive",
+      "Clienteffectparamstr": "GA_Buff_Frozen_Player,CancelAbilityImmediately"
+    },
+    {
+      "Id": 6,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantAbilityWhileActive",
+      "Clienteffectparamstr": "Immobilize,CancelAbilityImmediately"
+    },
+    {
+      "Id": 7,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantTagsWhileActive",
+      "Clienteffectparamstr": "State_Buff_WateringNineGrid"
+    },
+    {
+      "Id": 8,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantTagsWhileActive",
+      "Clienteffectparamstr": "State_Buff_QuickShovel"
+    },
+    {
+      "Id": 9,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyNoiseLevelModifierWhileActive",
+      "Clienteffectparamstr": "-1"
+    },
+    {
+      "Id": 10,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantAbilityWhileActive",
+      "Clienteffectparamstr": "GA_Buff_FoodPoisoning_Player,CancelAbilityImmediately"
+    },
+    {
+      "Id": 11,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantTagsWhileActive",
+      "Clienteffectparamstr": "State_Buff_Fishing_Lv1"
+    },
+    {
+      "Id": 12,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantTagsWhileActive",
+      "Clienteffectparamstr": "State_Buff_Fishing_Lv2"
+    },
+    {
+      "Id": 13,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_RAISE_STAMINA_FLOOR",
+      "Effectparamstr": "30",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 14,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_CONSUME_STACK_ON_EFFECT_TRIGGERED",
+      "Effectparamstr": "WATERING|FERTILIZING;-1",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 15,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_EAT_FOOD_STAMINA_MULTIPLIER",
+      "Effectparamstr": "2",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 16,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_CONSUME_STACK_ON_EFFECT_TRIGGERED",
+      "Effectparamstr": "EAT_FOOD;-1",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 17,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_RAISE_STAMINA_FLOOR",
+      "Effectparamstr": "50",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 18,
+      "Isclienteffect": 0,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": "BUFF_EFFECT_TYPE_RAISE_STAMINA_FLOOR",
+      "Effectparamstr": "70",
+      "Clienteffecttype": null,
+      "Clienteffectparamstr": null
+    },
+    {
+      "Id": 19,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "GrantAbilityWhileActive",
+      "Clienteffectparamstr": "GA_Buff_BeetleSpray_Player,CancelAbilityImmediately"
+    },
+    {
+      "Id": 1001,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Buff/Eff_Buff_Production_General,StopOnRemove,TRUE"
+    },
+    {
+      "Id": 1002,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Buff/Eff_Buff_Gather_Fishing,StopOnRemove,TRUE"
+    },
+    {
+      "Id": 1003,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Buff/Eff_Buff_Gather_LightBody,StopOnRemove,TRUE"
+    },
+    {
+      "Id": 1004,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Buff/Eff_Buff_Social_JoyRestore,DoNotStop,TRUE"
+    },
+    {
+      "Id": 1005,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Perform/Eff_Player_Perfrom_BuFeuJiachong_Fart_01,StopOnRemove,TRUE"
+    },
+    {
+      "Id": 1006,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyFacialExpressionWhileActive",
+      "Clienteffectparamstr": "ATLState_Avatar_Action_PerformHoldable_MagicDrink_HappyExpression"
+    },
+    {
+      "Id": 1007,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyIdlePerformWhileActive",
+      "Clienteffectparamstr": "ATLState_Avatar_Action_PerformHoldable_MagicDrink_HappyMagicDrinkIdle"
+    },
+    {
+      "Id": 1008,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyFacialExpressionWhileActive",
+      "Clienteffectparamstr": "ATLState_Avatar_Action_PerformHoldable_MagicDrink_SpicyExpression"
+    },
+    {
+      "Id": 1009,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyIdlePerformWhileActive",
+      "Clienteffectparamstr": "ATLState_Avatar_Action_PerformHoldable_MagicDrink_SpicyMagicDrinkIdle"
+    },
+    {
+      "Id": 1010,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "PlayVfxWhileActive",
+      "Clienteffectparamstr": "Effects/Player/Buff/Eff_Buff_Production_General,DoNotStop,TRUE"
+    },
+    {
+      "Id": 2001,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyMagicCandyEffectWhileActive",
+      "Clienteffectparamstr": "1"
+    },
+    {
+      "Id": 2002,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyMagicCandyEffectWhileActive",
+      "Clienteffectparamstr": "2"
+    },
+    {
+      "Id": 2003,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyMagicCandyEffectWhileActive",
+      "Clienteffectparamstr": "3"
+    },
+    {
+      "Id": 2004,
+      "Isclienteffect": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Effecttype": null,
+      "Effectparamstr": null,
+      "Clienteffecttype": "ApplyMagicCandyEffectWhileActive",
+      "Clienteffectparamstr": "4"
+    }
+  ]
+}

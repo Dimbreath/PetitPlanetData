@@ -1,0 +1,495 @@
+{
+  "Rows": [
+    {
+      "Maintype": 1,
+      "Maintag": "动物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1370244377
+      },
+      "Subtype": 101,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 575393881
+      },
+      "Contenttag": "鱼",
+      "Subtypeprogresstorandompoolidlist": "0:10001,20:10002,30:10003",
+      "Contenttype": [
+        7,
+        50,
+        57
+      ],
+      "Subtypedisplaypriority": 3,
+      "Icon": "UISprite/Load/TabIcon/Icon_Common_Tab_Organism",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 1,
+      "Maintag": "动物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1370244376
+      },
+      "Subtype": 102,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 575393882
+      },
+      "Contenttag": "昆虫",
+      "Subtypeprogresstorandompoolidlist": "0:10001,12:10002,21:10003",
+      "Contenttype": [
+        66
+      ],
+      "Subtypedisplaypriority": 2,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Creature_002",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 1,
+      "Maintag": "动物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1370244375
+      },
+      "Subtype": 103,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 575393883
+      },
+      "Contenttag": "赶海生物",
+      "Subtypeprogresstorandompoolidlist": "0:10001,11:10002,20:10003",
+      "Contenttype": [
+        26
+      ],
+      "Subtypedisplaypriority": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Creature_003",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 2,
+      "Maintag": "植物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1369318934
+      },
+      "Subtype": 301,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 576319324
+      },
+      "Contenttag": "作物果实",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 4,
+      "Icon": "UISprite/Load/TabIcon/Icon_Common_Tab_New_Cereals",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 2,
+      "Maintag": "植物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1369318933
+      },
+      "Subtype": 302,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 576319325
+      },
+      "Contenttag": "花",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [
+        1,
+        3,
+        27,
+        32,
+        40,
+        69
+      ],
+      "Subtypedisplaypriority": 3,
+      "Icon": "UISprite/Load/TabIcon/Icon_Common_Tab_New_Flower",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 2,
+      "Maintag": "植物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1369318932
+      },
+      "Subtype": 303,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 576319326
+      },
+      "Contenttag": "树,灌木",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 2,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_004_e",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 2,
+      "Maintag": "植物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1369318931
+      },
+      "Subtype": 304,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 576319327
+      },
+      "Contenttag": "草,蘑菇",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Cooking_Mushroom",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 3,
+      "Maintag": "食物",
+      "TextidName": {
+        "A558629AC86B2EC8": -1368394452
+      },
+      "Subtype": 401,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 577243806
+      },
+      "Contenttag": "烹饪制造",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 8,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Dishes_001",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472853
+      },
+      "Subtype": 201,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165405
+      },
+      "Contenttag": "家具套组",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 8,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_008",
+      "Backgroundicon": "UISprite/Load/Item/Temporary_CodexGroup_Box_b"
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472852
+      },
+      "Subtype": 202,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165406
+      },
+      "Contenttag": "起居",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 7,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_001",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472851
+      },
+      "Subtype": 203,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165407
+      },
+      "Contenttag": "功能家具",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 6,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_002",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472850
+      },
+      "Subtype": 204,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165408
+      },
+      "Contenttag": "硬装",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 5,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_003",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472849
+      },
+      "Subtype": 205,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165409
+      },
+      "Contenttag": "装饰物",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 4,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_004",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472848
+      },
+      "Subtype": 206,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165410
+      },
+      "Contenttag": "绿植",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 3,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_005",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472847
+      },
+      "Subtype": 207,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165411
+      },
+      "Contenttag": "户外布设",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 2,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_006",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 4,
+      "Maintag": "家具",
+      "TextidName": {
+        "A558629AC86B2EC8": -1367472846
+      },
+      "Subtype": 208,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 578165412
+      },
+      "Contenttag": "其他,道路解锁",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Ugc_003",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546450
+      },
+      "Subtype": 500,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091808
+      },
+      "Contenttag": "服装套组",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 11,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_013",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546449
+      },
+      "Subtype": 501,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091809
+      },
+      "Contenttag": "头戴物,耳饰,手部饰品,面饰,手持饰品,背饰",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 5,
+      "Icon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Accessories",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546447
+      },
+      "Subtype": 503,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091811
+      },
+      "Contenttag": "连体装,连体裤,连衣裙",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 10,
+      "Icon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Jumpsuit",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546446
+      },
+      "Subtype": 504,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091812
+      },
+      "Contenttag": "上装",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 9,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_005",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546445
+      },
+      "Subtype": 505,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091813
+      },
+      "Contenttag": "下装",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 8,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_006",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546444
+      },
+      "Subtype": 506,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091814
+      },
+      "Contenttag": "袜子",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 7,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_008",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546443
+      },
+      "Subtype": 507,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091815
+      },
+      "Contenttag": "鞋子",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 6,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_007",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546442
+      },
+      "Subtype": 508,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091816
+      },
+      "Contenttag": "短发,长发,发型",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 4,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_003.png",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546441
+      },
+      "Subtype": 509,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091817
+      },
+      "Contenttag": "眉毛",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 3,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_014.png",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546419
+      },
+      "Subtype": 510,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091839
+      },
+      "Contenttag": "眼睛",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 2,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_001.png",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 5,
+      "Maintag": "服装",
+      "TextidName": {
+        "A558629AC86B2EC8": -1366546418
+      },
+      "Subtype": 511,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 579091840
+      },
+      "Contenttag": "工具皮肤图鉴",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_009.png",
+      "Backgroundicon": null
+    },
+    {
+      "Maintype": 6,
+      "Maintag": "材料",
+      "TextidName": {
+        "A558629AC86B2EC8": -1365621967
+      },
+      "Subtype": 601,
+      "TextidSubname": {
+        "A558629AC86B2EC8": 580016291
+      },
+      "Contenttag": "材料",
+      "Subtypeprogresstorandompoolidlist": null,
+      "Contenttype": [],
+      "Subtypedisplaypriority": 1,
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Ugc_003_d",
+      "Backgroundicon": null
+    }
+  ]
+}

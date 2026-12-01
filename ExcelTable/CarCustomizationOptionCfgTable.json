@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Customizationid": 1,
+      "Index": 1,
+      "Costidcountlist": "200002:5000",
+      "Optiondetail": "ColorBlack",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290051317
+      },
+      "Assetpath": "Materials/UIMaterials/Vehicle/Veh_hlpc_cs_pink"
+    },
+    {
+      "Customizationid": 1,
+      "Index": 2,
+      "Costidcountlist": null,
+      "Optiondetail": "ColorRed",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290051318
+      },
+      "Assetpath": "Materials/UIMaterials/Vehicle/Veh_hlpc_cs_new"
+    },
+    {
+      "Customizationid": 1,
+      "Index": 3,
+      "Costidcountlist": "200000:40",
+      "Optiondetail": "ColorYellow",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290051319
+      },
+      "Assetpath": "Materials/UIMaterials/Vehicle/Veh_hlpc_cs_white"
+    },
+    {
+      "Customizationid": 1,
+      "Index": 4,
+      "Costidcountlist": "200000:40",
+      "Optiondetail": "ColorBlue",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290051320
+      },
+      "Assetpath": "Materials/UIMaterials/Vehicle/Veh_hlpc_cs_purple"
+    },
+    {
+      "Customizationid": 2,
+      "Index": 1,
+      "Costidcountlist": "200002:10000",
+      "Optiondetail": "Oil1",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290052278
+      },
+      "Assetpath": null
+    },
+    {
+      "Customizationid": 2,
+      "Index": 2,
+      "Costidcountlist": "200002:100000",
+      "Optiondetail": "Oil2",
+      "TextidOptiontext": {
+        "A558629AC86B2EC8": 1290052279
+      },
+      "Assetpath": null
+    }
+  ]
+}

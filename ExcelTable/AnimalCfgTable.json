@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Cfgid": 12,
+      "Attachmentid": 0,
+      "Name": "绵朵",
+      "Assetpath": "Scene/AppMap/MapCharacter/MapCharacter_mianduo",
+      "Highpercisionassetpath": "Scene/AppMap/MapCharacter/MapCharacter_mianduo"
+    },
+    {
+      "Cfgid": 1005,
+      "Attachmentid": 0,
+      "Name": "幻雪",
+      "Assetpath": "Scene/AppMap/MapCharacter/MapCharacter_huanxue",
+      "Highpercisionassetpath": "Scene/AppMap/MapCharacter/MapCharacter_huanxue"
+    },
+    {
+      "Cfgid": 1010,
+      "Attachmentid": 0,
+      "Name": "云果",
+      "Assetpath": "Scene/AppMap/MapCharacter/MapCharacter_yunguo",
+      "Highpercisionassetpath": "Scene/AppMap/MapCharacter/MapCharacter_yunguo"
+    },
+    {
+      "Cfgid": 1011,
+      "Attachmentid": 0,
+      "Name": "多杰朗",
+      "Assetpath": "Scene/AppMap/MapCharacter/MapCharacter_duojielang",
+      "Highpercisionassetpath": "Scene/AppMap/MapCharacter/MapCharacter_duojielang"
+    },
+    {
+      "Cfgid": 1012,
+      "Attachmentid": 0,
+      "Name": "巴彦",
+      "Assetpath": "Scene/AppMap/MapCharacter/MapCharacter_bayan",
+      "Highpercisionassetpath": "Scene/AppMap/MapCharacter/MapCharacter_bayan"
+    }
+  ]
+}

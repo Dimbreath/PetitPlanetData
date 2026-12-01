@@ -1,0 +1,197 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Issuelist": [
+        "101"
+      ],
+      "Itemrewardlist": "120025:5,120080:5",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"planetTreeUpgradeToLevel\": { \"levelId\":2} } } ] } }",
+      "Hexiarightslist": [
+        "101"
+      ],
+      "Tafarightslist": [
+        "101"
+      ]
+    },
+    {
+      "Id": 2,
+      "Issuelist": [
+        "201"
+      ],
+      "Itemrewardlist": "20090:1,30212:10,30213:10",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 20, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+      "Hexiarightslist": [
+        "201",
+        "202"
+      ],
+      "Tafarightslist": [
+        "201",
+        "202"
+      ]
+    },
+    {
+      "Id": 3,
+      "Issuelist": [
+        "301"
+      ],
+      "Itemrewardlist": "120038:10,120136:10,120052:10",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+      "Hexiarightslist": [
+        "301",
+        "302",
+        "303"
+      ],
+      "Tafarightslist": [
+        "301",
+        "302",
+        "303"
+      ]
+    },
+    {
+      "Id": 4,
+      "Issuelist": [
+        "401",
+        "402"
+      ],
+      "Itemrewardlist": "20081:5,120094:10,120006:10",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 2, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } } ] } }",
+      "Hexiarightslist": [
+        "401",
+        "402"
+      ],
+      "Tafarightslist": [
+        "401",
+        "402"
+      ]
+    },
+    {
+      "Id": 5,
+      "Issuelist": [
+        "501",
+        "502"
+      ],
+      "Itemrewardlist": "20081:5,120066:10,120150:10",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 40, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 2, \"curTrackerProgressExtension\": { \"trackerId\": 20039 } } } ] } }",
+      "Hexiarightslist": [
+        "501",
+        "502",
+        "503"
+      ],
+      "Tafarightslist": [
+        "501",
+        "502",
+        "503"
+      ]
+    },
+    {
+      "Id": 6,
+      "Issuelist": [
+        "601"
+      ],
+      "Itemrewardlist": "20080:10,120122:10,120108:10",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 60, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+      "Hexiarightslist": [
+        "601",
+        "602",
+        "603"
+      ],
+      "Tafarightslist": [
+        "601",
+        "602",
+        "603"
+      ]
+    },
+    {
+      "Id": 7,
+      "Issuelist": [
+        "701"
+      ],
+      "Itemrewardlist": "20080:10,20082:10,120052:20",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 180, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } } ] } }",
+      "Hexiarightslist": [
+        "701"
+      ],
+      "Tafarightslist": [
+        "701"
+      ]
+    },
+    {
+      "Id": 8,
+      "Issuelist": [
+        "801",
+        "802"
+      ],
+      "Itemrewardlist": "20080:10,20081:10,120094:20",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 180, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 5, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } } ] } }",
+      "Hexiarightslist": [
+        "801"
+      ],
+      "Tafarightslist": [
+        "801"
+      ]
+    },
+    {
+      "Id": 9,
+      "Issuelist": [
+        "901",
+        "902"
+      ],
+      "Itemrewardlist": "20080:20,20082:20,30212:20",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 250, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 80, \"curTrackerProgressExtension\": { \"trackerId\": 20004 } } } ] } }",
+      "Hexiarightslist": [
+        "901"
+      ],
+      "Tafarightslist": [
+        "901"
+      ]
+    },
+    {
+      "Id": 10,
+      "Issuelist": [
+        "1001",
+        "1002"
+      ],
+      "Itemrewardlist": "20080:20,20081:20,30212:20",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 300, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 100, \"curTrackerProgressExtension\": { \"trackerId\": 20004 } } } ] } }",
+      "Hexiarightslist": [
+        "1001"
+      ],
+      "Tafarightslist": [
+        "1001"
+      ]
+    },
+    {
+      "Id": 11,
+      "Issuelist": [
+        "1101",
+        "1102"
+      ],
+      "Itemrewardlist": "20080:20,20081:20,120006:20",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 10, \"curTrackerProgressExtension\": { \"trackerId\": 20038 } } }, { \"leaf\": { \"thresh\": 10, \"curTrackerProgressExtension\": { \"trackerId\": 20039 } } } ] } }",
+      "Hexiarightslist": [
+        "1101"
+      ],
+      "Tafarightslist": [
+        "1101"
+      ]
+    },
+    {
+      "Id": 12,
+      "Issuelist": [
+        "1201",
+        "1202"
+      ],
+      "Itemrewardlist": "70307:1,20080:20,120006:30,120136:30,120025:30",
+      "Conditiontree": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 350, \"curTrackerProgressExtension\": { \"trackerId\": 20001 } } }, { \"leaf\": { \"thresh\": 1, \"curTrackerProgressExtension\": { \"trackerId\": 20003 } } } ] } }",
+      "Hexiarightslist": [
+        "1201",
+        "1202"
+      ],
+      "Tafarightslist": [
+        "1201",
+        "1202"
+      ]
+    }
+  ]
+}

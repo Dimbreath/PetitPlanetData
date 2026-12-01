@@ -1,0 +1,116 @@
+{
+  "Rows": [
+    {
+      "Ruleid": 1,
+      "Gameid": 1,
+      "Genre": 1,
+      "Text": "Tabletop_Tutupai_Rule_Title2",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 2,
+      "Gameid": 1,
+      "Genre": 2,
+      "Text": "Tabletop_Tutupai_Rule_Word1",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 3,
+      "Gameid": 1,
+      "Genre": 1,
+      "Text": "Tabletop_Tutupai_Rule_Title3",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 4,
+      "Gameid": 1,
+      "Genre": 2,
+      "Text": "Tabletop_Tutupai_Rule_Word2",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 5,
+      "Gameid": 1,
+      "Genre": 1,
+      "Text": "Tabletop_Tutupai_Rule_Title4",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 6,
+      "Gameid": 1,
+      "Genre": 2,
+      "Text": "Tabletop_Tutupai_Rule_Word3",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 7,
+      "Gameid": 1,
+      "Genre": 1,
+      "Text": "Tabletop_Tutupai_Rule_Title5",
+      "Title": null,
+      "Icon": null
+    },
+    {
+      "Ruleid": 8,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card1_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card1",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_01"
+    },
+    {
+      "Ruleid": 9,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card2_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card2",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_03"
+    },
+    {
+      "Ruleid": 10,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card3_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card3",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_02"
+    },
+    {
+      "Ruleid": 11,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card4_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card4",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_04"
+    },
+    {
+      "Ruleid": 12,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card5_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card5",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_07"
+    },
+    {
+      "Ruleid": 13,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card6_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card6",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_06"
+    },
+    {
+      "Ruleid": 14,
+      "Gameid": 1,
+      "Genre": 3,
+      "Text": "Tabletop_Tutupai_Rule_Card7_Des",
+      "Title": "Tabletop_Tutupai_Rule_Card7",
+      "Icon": "UISprite/Load/RabbitTabletop/Img_RabbitTabletop_Rule_05"
+    }
+  ]
+}

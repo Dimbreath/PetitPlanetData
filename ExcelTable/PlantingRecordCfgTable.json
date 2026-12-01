@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Npcid": 1010,
+      "Recordtype": 1,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340318
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137251
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Recordtype": 1,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340318
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137251
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Recordtype": 2,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340319
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137250
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Recordtype": 2,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340319
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137250
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Recordtype": 3,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340320
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137249
+      }
+    },
+    {
+      "Npcid": 1010,
+      "Recordtype": 3,
+      "TextidRecordsintext": {
+        "A558629AC86B2EC8": 92340320
+      },
+      "TextidRecordmultitext": {
+        "A558629AC86B2EC8": -1374137249
+      }
+    }
+  ]
+}

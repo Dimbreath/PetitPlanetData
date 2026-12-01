@@ -1,0 +1,154 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Eventid": 1,
+      "Npcid": 80003,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814601
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Smile"
+    },
+    {
+      "Id": 2,
+      "Eventid": 1,
+      "Npcid": 80003,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814600
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Celebrate"
+    },
+    {
+      "Id": 3,
+      "Eventid": 1,
+      "Npcid": 80003,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814599
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Surprise1"
+    },
+    {
+      "Id": 4,
+      "Eventid": 1,
+      "Npcid": 80001,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814598
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Laugh"
+    },
+    {
+      "Id": 5,
+      "Eventid": 1,
+      "Npcid": 80001,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814597
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Celebrate"
+    },
+    {
+      "Id": 6,
+      "Eventid": 1,
+      "Npcid": 80001,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814596
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Sympathy1"
+    },
+    {
+      "Id": 7,
+      "Eventid": 1,
+      "Npcid": 80002,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814595
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Celebrate"
+    },
+    {
+      "Id": 8,
+      "Eventid": 1,
+      "Npcid": 80002,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814594
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_HappyLevel2"
+    },
+    {
+      "Id": 9,
+      "Eventid": 1,
+      "Npcid": 80002,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -584814593
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Surprise1"
+    },
+    {
+      "Id": 10,
+      "Eventid": 1,
+      "Npcid": 80008,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383399
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Twinkle"
+    },
+    {
+      "Id": 11,
+      "Eventid": 1,
+      "Npcid": 80008,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383398
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Celebrate"
+    },
+    {
+      "Id": 12,
+      "Eventid": 1,
+      "Npcid": 80008,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383397
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Smile"
+    },
+    {
+      "Id": 13,
+      "Eventid": 1,
+      "Npcid": 80006,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383396
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_SayHi"
+    },
+    {
+      "Id": 14,
+      "Eventid": 1,
+      "Npcid": 80006,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383395
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Sympathy1"
+    },
+    {
+      "Id": 15,
+      "Eventid": 1,
+      "Npcid": 80006,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -949383394
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Sorry"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "Rows": [
+    {
+      "Languagetype": 1,
+      "Isreverse": 0,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 2,
+      "Isreverse": 0,
+      "Isaddwhitespace": 0
+    },
+    {
+      "Languagetype": 3,
+      "Isreverse": 0,
+      "Isaddwhitespace": 0
+    },
+    {
+      "Languagetype": 4,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 5,
+      "Isreverse": 0,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 6,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 7,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 8,
+      "Isreverse": 0,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 9,
+      "Isreverse": 0,
+      "Isaddwhitespace": 0
+    },
+    {
+      "Languagetype": 10,
+      "Isreverse": 0,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 11,
+      "Isreverse": 1,
+      "Isaddwhitespace": 0
+    },
+    {
+      "Languagetype": 12,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 13,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 14,
+      "Isreverse": 0,
+      "Isaddwhitespace": 1
+    },
+    {
+      "Languagetype": 15,
+      "Isreverse": 1,
+      "Isaddwhitespace": 1
+    }
+  ]
+}

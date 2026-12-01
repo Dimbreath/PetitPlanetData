@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Variable": "SmallBubbleBlow",
+      "Description": "吹小泡泡的按键时间",
+      "Value": 0
+    },
+    {
+      "Id": 2,
+      "Variable": "HugeBubbleBlow",
+      "Description": "吹大泡泡的按键时间",
+      "Value": 3
+    },
+    {
+      "Id": 3,
+      "Variable": "MaxDegree",
+      "Description": "吹泡泡的最大角度",
+      "Value": 315
+    },
+    {
+      "Id": 4,
+      "Variable": "MinDegree",
+      "Description": "吹泡泡的最小角度",
+      "Value": 45
+    }
+  ]
+}

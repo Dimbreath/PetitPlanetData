@@ -1,0 +1,2238 @@
+{
+  "Rows": [
+    {
+      "Id": 101100501,
+      "Poolid": 1011005,
+      "Name": "【种植事件】幻雪",
+      "Tagfilter": "花朵种子袋",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 600,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835319876
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101100502,
+      "Poolid": 1011005,
+      "Name": "【种植事件】幻雪",
+      "Tagfilter": "花朵种子袋",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 4,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835319875
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101100503,
+      "Poolid": 1011005,
+      "Name": "【种植事件】幻雪",
+      "Tagfilter": "花朵种子袋",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 5,
+      "Weight": 400,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835319874
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101001,
+      "Poolid": 1011010,
+      "Name": "【种植事件】云果",
+      "Tagfilter": "作物种子袋",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 600,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835294890
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101002,
+      "Poolid": 1011010,
+      "Name": "【种植事件】云果",
+      "Tagfilter": "作物种子袋",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835294889
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101801,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30225,
+        50193,
+        50260,
+        50261
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287202
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101802,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30225,
+        50193,
+        50260,
+        50261
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 300,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287201
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101803,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30252,
+        50292,
+        50293,
+        50295
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 0,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287200
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101804,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30252,
+        50292,
+        50293,
+        50295
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 0,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287199
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101805,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        50354,
+        50346,
+        50347,
+        50349
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287198
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101806,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        50354,
+        50346,
+        50347,
+        50349
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287197
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101807,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        50355,
+        50350,
+        50351,
+        50353
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287196
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 101101808,
+      "Poolid": 1011018,
+      "Name": "【种植事件】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        50355,
+        50350,
+        50351,
+        50353
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -1835287195
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001201,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花&蓝色",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 20020 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418438
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061065
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001202,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花&蓝色",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 20020 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418437
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061064
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001203,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花&白色",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 20024 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418436
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061063
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001204,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花&白色",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 20024 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418435
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061062
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001205,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418434
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061061
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102001206,
+      "Poolid": 1020012,
+      "Name": "【提交道具事件】绵朵莉",
+      "Tagfilter": "花",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 34 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -976418433
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -727061060
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102100801,
+      "Poolid": 1021008,
+      "Name": "【提交道具事件】热贝尔",
+      "Tagfilter": "矿产",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 1627209080 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947813312
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698455939
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102100802,
+      "Poolid": 1021008,
+      "Name": "【提交道具事件】热贝尔",
+      "Tagfilter": "矿产",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 1627209080 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947813311
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698455938
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102100901,
+      "Poolid": 1021009,
+      "Name": "【提交道具事件】伊佐奇",
+      "Tagfilter": "甲虫",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 33 ] } }, { \"byRank\": { \"rankList\": [ 0, 1, 2, 3 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947812351
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698454978
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102100902,
+      "Poolid": 1021009,
+      "Name": "【提交道具事件】伊佐奇",
+      "Tagfilter": "甲虫",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 1,
+      "Num": 1,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 33 ] } }, { \"byRank\": { \"rankList\": [ 1, 2, 3 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947812350
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698454977
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101001,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "作物果实&一般果实",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 0,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 1442426378 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 962297306 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791209
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433836
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101002,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "作物果实&巨大果实",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 0,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 1442426378 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 835009143 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791208
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433835
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101003,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "鱼",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 20 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791207
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433834
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101004,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "鱼",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 20 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791206
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433833
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101005,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "鱼",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 1,
+      "Num": 1,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 20 ] } }, { \"byRank\": { \"rankList\": [ 1, 2, 3 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791205
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433832
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101006,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "河鱼",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 37 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791204
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433831
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101007,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "海鱼",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 38 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791203
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433830
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101008,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 21 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791202
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433829
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101009,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 21 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791201
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433828
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101010,
+      "Poolid": 1021010,
+      "Name": "【提交道具事件】云果",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 1,
+      "Num": 1,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 21 ] } }, { \"byRank\": { \"rankList\": [ 1, 2, 3 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947791179
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698433806
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 102101301,
+      "Poolid": 1021013,
+      "Name": "【提交道具事件】萨飞里",
+      "Tagfilter": "家具&藤草",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 30001 ] } }, { \"byIdTag\": { \"tagEnumValue\": [ 20027 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -947788326
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": -698430953
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 103001101,
+      "Poolid": 1030011,
+      "Name": "【拍照事件】蛮蛮",
+      "Tagfilter": null,
+      "Idfilter": [
+        130011
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9111,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130011 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -88915718
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 160441655
+      },
+      "Otherparams": "ALL(NPC[id=11],Entity[id=2235])"
+    },
+    {
+      "Id": 103001201,
+      "Poolid": 1030012,
+      "Name": "【拍照事件】绵朵莉",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        130012
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130012 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -88914757
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 160442616
+      },
+      "Otherparams": "ALL(Entity[tag=花株])"
+    },
+    {
+      "Id": 103001202,
+      "Poolid": 1030012,
+      "Name": "【拍照事件】绵朵莉",
+      "Tagfilter": "草",
+      "Idfilter": [
+        130013
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130013 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -88914756
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 160442617
+      },
+      "Otherparams": "ALL(Entity[tag=草])"
+    },
+    {
+      "Id": 103100901,
+      "Poolid": 1031009,
+      "Name": "【拍照事件】伊佐奇",
+      "Tagfilter": null,
+      "Idfilter": [
+        130010
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9102,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130010 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -60308670
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 189048703
+      },
+      "Otherparams": "ALL(NPC[id=1009],Entity[tag=甲虫])"
+    },
+    {
+      "Id": 103101101,
+      "Poolid": 1031011,
+      "Name": "【拍照事件】多杰朗",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [
+        130016
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9104,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130016 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -60286567
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 189070806
+      },
+      "Otherparams": "ALL(Entity[tag=赶海生物])"
+    },
+    {
+      "Id": 103101501,
+      "Poolid": 1031015,
+      "Name": "【拍照事件】纳蕾娜",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [
+        130014
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130014 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -60282723
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 189074650
+      },
+      "Otherparams": "ALL(Entity[tag=赶海生物])"
+    },
+    {
+      "Id": 103101502,
+      "Poolid": 1031015,
+      "Name": "【拍照事件】纳蕾娜",
+      "Tagfilter": "鱼",
+      "Idfilter": [
+        130015
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 130015 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -60282722
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 189074651
+      },
+      "Otherparams": "ALL(Entity[tag=鱼])"
+    },
+    {
+      "Id": 104100801,
+      "Poolid": 1041008,
+      "Name": "【做菜事件】热贝尔",
+      "Tagfilter": "荤菜|烧烤|荤素菜",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 104101101,
+      "Poolid": 1041011,
+      "Name": "【做菜事件】多杰朗",
+      "Tagfilter": "素菜",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 104101501,
+      "Poolid": 1041015,
+      "Name": "【做菜事件】纳蕾娜",
+      "Tagfilter": "饮品",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9107,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105100901,
+      "Poolid": 1051009,
+      "Name": "【去素材星玩事件】伊佐奇",
+      "Tagfilter": null,
+      "Idfilter": [
+        5
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714698692
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105101101,
+      "Poolid": 1051011,
+      "Name": "【去素材星玩事件】多杰朗",
+      "Tagfilter": null,
+      "Idfilter": [
+        0
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714720795
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105101102,
+      "Poolid": 1051011,
+      "Name": "【去素材星玩事件】多杰朗",
+      "Tagfilter": null,
+      "Idfilter": [
+        0
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714720796
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105101301,
+      "Poolid": 1051013,
+      "Name": "【去素材星玩事件】萨飞里",
+      "Tagfilter": null,
+      "Idfilter": [
+        6
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714722717
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105101701,
+      "Poolid": 1051017,
+      "Name": "【去素材星玩事件】哈佩诺",
+      "Tagfilter": null,
+      "Idfilter": [
+        0
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714726561
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 105101702,
+      "Poolid": 1051017,
+      "Name": "【去素材星玩事件】哈佩诺",
+      "Tagfilter": null,
+      "Idfilter": [
+        0
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 1714726562
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106100801,
+      "Poolid": 1061008,
+      "Name": "【去素材星收集材料】热贝尔",
+      "Tagfilter": "矿产",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 5,
+      "Weight": 1000,
+      "Trackerid": 9106,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106100802,
+      "Poolid": 1061008,
+      "Name": "【去素材星收集材料】热贝尔",
+      "Tagfilter": "矿产",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 9106,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106100803,
+      "Poolid": 1061008,
+      "Name": "【去素材星收集材料】热贝尔",
+      "Tagfilter": null,
+      "Idfilter": [
+        30129
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 9106,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106100804,
+      "Poolid": 1061008,
+      "Name": "【去素材星收集材料】热贝尔",
+      "Tagfilter": null,
+      "Idfilter": [
+        30130
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9106,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101001,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "作物果实",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 5,
+      "Weight": 1000,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101002,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "作物果实",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 6,
+      "Weight": 300,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101003,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "蔬菜作物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101004,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "蔬菜作物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101005,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "谷类作物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101006,
+      "Poolid": 1061010,
+      "Name": "【去素材星收集材料】云果",
+      "Tagfilter": "谷类作物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 9101,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101501,
+      "Poolid": 1061015,
+      "Name": "【去素材星收集材料】纳蕾娜",
+      "Tagfilter": "鱼",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 4,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101502,
+      "Poolid": 1061015,
+      "Name": "【去素材星收集材料】纳蕾娜",
+      "Tagfilter": "鱼",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101503,
+      "Poolid": 1061015,
+      "Name": "【去素材星收集材料】纳蕾娜",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101504,
+      "Poolid": 1061015,
+      "Name": "【去素材星收集材料】纳蕾娜",
+      "Tagfilter": "赶海生物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101901,
+      "Poolid": 1061019,
+      "Name": "【去素材星收集材料】鹤玉",
+      "Tagfilter": "木材",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101902,
+      "Poolid": 1061019,
+      "Name": "【去素材星收集材料】鹤玉",
+      "Tagfilter": "木材",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 5,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101903,
+      "Poolid": 1061019,
+      "Name": "【去素材星收集材料】鹤玉",
+      "Tagfilter": null,
+      "Idfilter": [
+        50237
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 106101904,
+      "Poolid": 1061019,
+      "Name": "【去素材星收集材料】鹤玉",
+      "Tagfilter": null,
+      "Idfilter": [
+        50237
+      ],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 107000001,
+      "Poolid": 1070000,
+      "Name": "【请求玩家穿衣服】穿指定ID衣服",
+      "Tagfilter": "上装|下装|鞋子|头戴物|面饰|背饰|耳饰",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 107000002,
+      "Poolid": 1070000,
+      "Name": "【请求玩家穿衣服】穿指定颜色衣服",
+      "Tagfilter": "上装|连体装",
+      "Idfilter": [],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 107000003,
+      "Poolid": 1070000,
+      "Name": "【请求玩家穿衣服】穿指定颜色头戴物",
+      "Tagfilter": "头戴物",
+      "Idfilter": [],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 107001201,
+      "Poolid": 1070012,
+      "Name": "【请求玩家穿衣服】绵朵莉-穿指定ID衣服",
+      "Tagfilter": "上装|下装|鞋子|头戴物|面饰|背饰|耳饰",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9103,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 107001202,
+      "Poolid": 1070012,
+      "Name": "【请求玩家穿衣服】绵朵莉-穿指定颜色衣服",
+      "Tagfilter": "上装|连体装",
+      "Idfilter": [],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9103,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 107001203,
+      "Poolid": 1070012,
+      "Name": "【请求玩家穿衣服】绵朵莉-穿指定颜色头戴物",
+      "Tagfilter": "头戴物",
+      "Idfilter": [],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9103,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 108000001,
+      "Poolid": 1080000,
+      "Name": "【在主岛摆家具】摆指定ID家具",
+      "Tagfilter": "起居|装饰物",
+      "Idfilter": [],
+      "Branchtype": 1,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 108000002,
+      "Poolid": 1080000,
+      "Name": "【在主岛摆家具】摆指定颜色Tag家具",
+      "Tagfilter": "起居|装饰物",
+      "Idfilter": [],
+      "Branchtype": 2,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 108000003,
+      "Poolid": 1080000,
+      "Name": "【在主岛摆家具】摆指定材质Tag家具",
+      "Tagfilter": "起居|装饰物",
+      "Idfilter": [],
+      "Branchtype": 3,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 108001101,
+      "Poolid": 1080011,
+      "Name": "【在主岛摆家具】蛮蛮-摆指定材质Tag家具",
+      "Tagfilter": "(起居|装饰物)&(木制|布艺)",
+      "Idfilter": [],
+      "Branchtype": 4,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "800"
+    },
+    {
+      "Id": 109000001,
+      "Poolid": 1090000,
+      "Name": "【请求邀约】邀约1分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1500,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "1"
+    },
+    {
+      "Id": 109000002,
+      "Poolid": 1090000,
+      "Name": "【请求邀约】邀约2分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 2000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "2"
+    },
+    {
+      "Id": 109000003,
+      "Poolid": 1090000,
+      "Name": "【请求邀约】邀约3分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 500,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "3"
+    },
+    {
+      "Id": 109101301,
+      "Poolid": 1091013,
+      "Name": "【请求邀约】萨飞里-邀约1分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 15000,
+      "Trackerid": 9105,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "1"
+    },
+    {
+      "Id": 109101302,
+      "Poolid": 1091013,
+      "Name": "【请求邀约】萨飞里-邀约2分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 20000,
+      "Trackerid": 9105,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "2"
+    },
+    {
+      "Id": 109101303,
+      "Poolid": 1091013,
+      "Name": "【请求邀约】萨飞里-邀约3分钟",
+      "Tagfilter": null,
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 3,
+      "Weight": 5000,
+      "Trackerid": 9105,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "3"
+    },
+    {
+      "Id": 110101901,
+      "Poolid": 1101019,
+      "Name": "【请求家具交互】鹤玉",
+      "Tagfilter": "浴缸",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9109,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -979979587
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": "Interaction_Avatar_Furniture_Bathtub_Bathe"
+    },
+    {
+      "Id": 111001101,
+      "Poolid": 1110011,
+      "Name": "【请求做动作】蛮蛮",
+      "Tagfilter": null,
+      "Idfilter": [
+        46
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9108,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -121112745
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 111001102,
+      "Poolid": 1110011,
+      "Name": "【请求做动作】蛮蛮",
+      "Tagfilter": null,
+      "Idfilter": [
+        59
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9108,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -121112744
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 111001103,
+      "Poolid": 1110011,
+      "Name": "【请求做动作】蛮蛮",
+      "Tagfilter": null,
+      "Idfilter": [
+        4
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 9108,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -121112743
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 111101901,
+      "Poolid": 1111019,
+      "Name": "【请求做动作】鹤玉",
+      "Tagfilter": null,
+      "Idfilter": [
+        39
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -92475906
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 111101902,
+      "Poolid": 1111019,
+      "Name": "【请求做动作】鹤玉",
+      "Tagfilter": null,
+      "Idfilter": [
+        24
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -92475905
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 111101903,
+      "Poolid": 1111019,
+      "Name": "【请求做动作】鹤玉",
+      "Tagfilter": null,
+      "Idfilter": [
+        28
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": null,
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": -92475904
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 112101801,
+      "Poolid": 1121018,
+      "Name": "【交换物品】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30161
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 700,
+      "Trackerid": 9110,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30161 ] } } ] }, \"sceneFilterList\": { } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 795026814
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044384187
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 112101803,
+      "Poolid": 1121018,
+      "Name": "【交换物品】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30266
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 500,
+      "Trackerid": 9110,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30266 ] } } ] }, \"sceneFilterList\": { } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 795026816
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044384189
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 112101805,
+      "Poolid": 1121018,
+      "Name": "【交换物品】缇卡",
+      "Tagfilter": null,
+      "Idfilter": [
+        30265
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 500,
+      "Trackerid": 9110,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30265 ] } } ] }, \"sceneFilterList\": { } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 795026818
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044384191
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 112101807,
+      "Poolid": 1121018,
+      "Name": "【交换物品】缇卡",
+      "Tagfilter": "食材_水果",
+      "Idfilter": [],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 2,
+      "Weight": 200,
+      "Trackerid": 9110,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 2, \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byIdTag\": { \"tagEnumValue\": [ 50019 ] } } ] }, \"sceneFilterList\": { } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 795026820
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044384193
+      },
+      "Otherparams": null
+    },
+    {
+      "Id": 206001101,
+      "Poolid": 2060011,
+      "Name": "【定居100天纪念日】蛮蛮",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131000
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131000 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1015498235
+      },
+      "Otherparams": "ALL(NPC[id=11],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206001201,
+      "Poolid": 2060012,
+      "Name": "【定居100天纪念日】绵朵莉",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131001
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131001 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1015499196
+      },
+      "Otherparams": "ALL(NPC[id=12],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206100801,
+      "Poolid": 2061008,
+      "Name": "【定居100天纪念日】热贝尔",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131002
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131002 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044104322
+      },
+      "Otherparams": "ALL(NPC[id=1008],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206100901,
+      "Poolid": 2061009,
+      "Name": "【定居100天纪念日】伊佐奇",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131003
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131003 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044105283
+      },
+      "Otherparams": "ALL(NPC[id=1009],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101001,
+      "Poolid": 2061010,
+      "Name": "【定居100天纪念日】云果",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131004
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131004 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044126425
+      },
+      "Otherparams": "ALL(NPC[id=1010],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101101,
+      "Poolid": 2061011,
+      "Name": "【定居100天纪念日】多杰朗",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131005
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131005 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044127386
+      },
+      "Otherparams": "ALL(NPC[id=1011],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101301,
+      "Poolid": 2061013,
+      "Name": "【定居100天纪念日】萨飞里",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131006
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131006 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044129308
+      },
+      "Otherparams": "ALL(NPC[id=1013],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101501,
+      "Poolid": 2061015,
+      "Name": "【定居100天纪念日】纳蕾娜",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131007
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131007 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044131230
+      },
+      "Otherparams": "ALL(NPC[id=1015],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101701,
+      "Poolid": 2061017,
+      "Name": "【定居100天纪念日】哈佩诺",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131008
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131008 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044133152
+      },
+      "Otherparams": "ALL(NPC[id=1017],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101801,
+      "Poolid": 2061018,
+      "Name": "【定居100天纪念日】缇卡",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131009
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131009 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044134113
+      },
+      "Otherparams": "ALL(NPC[id=1018],Entity[tag=花株],Player)"
+    },
+    {
+      "Id": 206101901,
+      "Poolid": 2061019,
+      "Name": "【定居100天纪念日】鹤玉",
+      "Tagfilter": "花株",
+      "Idfilter": [
+        131010
+      ],
+      "Branchtype": 0,
+      "Minrank": 0,
+      "Num": 1,
+      "Weight": 1000,
+      "Trackerid": 0,
+      "Conditionfilter": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 184 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 131010 ] } } ] } } } } ] } }",
+      "TextidConditioneffect": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidSubmittxteffect": {
+        "A558629AC86B2EC8": 1044135074
+      },
+      "Otherparams": "ALL(NPC[id=1019],Entity[tag=花株],Player)"
+    }
+  ]
+}

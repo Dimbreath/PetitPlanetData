@@ -1,0 +1,109 @@
+{
+  "Rows": [
+    {
+      "Favorlevel": 4,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 10000,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 1,
+      "SuccessProb": 7000,
+      "Discount": 12000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 2,
+      "SuccessProb": 4000,
+      "Discount": 15000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 3,
+      "SuccessProb": 0,
+      "Discount": 20000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 10000,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 1,
+      "SuccessProb": 8000,
+      "Discount": 12000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 2,
+      "SuccessProb": 6000,
+      "Discount": 15000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 3,
+      "SuccessProb": 4000,
+      "Discount": 20000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 4,
+      "SuccessProb": 0,
+      "Discount": 100000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 10000,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 1,
+      "SuccessProb": 9000,
+      "Discount": 14000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 2,
+      "SuccessProb": 7000,
+      "Discount": 18000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 3,
+      "SuccessProb": 4000,
+      "Discount": 25000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 4,
+      "SuccessProb": 2000,
+      "Discount": 40000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 5,
+      "SuccessProb": 0,
+      "Discount": 100000,
+      "GiftProb": 0
+    }
+  ]
+}

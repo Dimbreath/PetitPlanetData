@@ -1,0 +1,48 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcstarbasepermyriad": 4000,
+      "Starmissnpcaddpermyriad": 2000,
+      "Npcstarqualitylist": [
+        1
+      ],
+      "Newnpcguarantebyconsecutivemisstimes": 3,
+      "Guaranteednpconnthstarlanding": 2,
+      "Reencounternpcrewards": "200000:2",
+      "Entercostitems": null,
+      "Starentercostitems": "30200:1",
+      "Layerportalconfigid": 10500,
+      "Starentityconfigid": 10503,
+      "Startokenconfigid": 200000,
+      "Dropchesttag": "星海收集物漂流星",
+      "Normalchesttag": "星海普通宝箱",
+      "Advancedchesttag": "星海高级宝箱",
+      "Minnonselfworldstartcarlevel": 0,
+      "Quitstarrecollectentitytaglist": [
+        "家具",
+        "手持露卡",
+        "菜谱",
+        "服装"
+      ],
+      "Landingspercheck": 3,
+      "Fixedencounterlandingcount": 8,
+      "Fixedencounterlandingtypes": "2:1,4:2,7:3",
+      "Maxreservedfirstencounter": 1,
+      "Autofinishencounteronleave": false,
+      "Firstchecklandingcount": 10,
+      "Landingforcedsecond": 4,
+      "Landingfirstfixedseed": 1,
+      "Landingsecondfixedseed": 6,
+      "Encounterpermyriad": 10000,
+      "Firstencpermyriadbymiss": "0:2000,1:4000,2:6000,3:8000,4:10000",
+      "Secondencpermyriadbymiss": "0:2000,1:4000,2:10000",
+      "Firstencounterignorelayerlist": false,
+      "Secondencounterignorelayerlist": true,
+      "Otherencounterignorelayerlist": true,
+      "Forceunlockallgates": true,
+      "Restoreentitytag": "星海可重置实体",
+      "Insecthabitatanchordistance": 7
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Type": 1,
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Activityid": 0,
+      "Rank": 1,
+      "Bgcolor": "#303A4D"
+    },
+    {
+      "Id": 2,
+      "Type": 2,
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1002.png",
+      "Activityid": 80036,
+      "Rank": 1,
+      "Bgcolor": "#8f80b0"
+    }
+  ]
+}

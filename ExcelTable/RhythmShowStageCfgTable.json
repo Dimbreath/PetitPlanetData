@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "展示阶段2_单人展示时长",
+      "Value": 5,
+      "Type": "E_RHYTHM_PLAYER_SHOW_CASE_INTERVAL"
+    },
+    {
+      "Id": 2,
+      "Name": "每日奖励代币上限",
+      "Value": 80,
+      "Type": "E_RHYTHM_PLAYER_DAILY_GENERAL_REWARD_COUNT"
+    },
+    {
+      "Id": 3,
+      "Name": "展示阶段_阶段1时长",
+      "Value": 6,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 4,
+      "Name": "展示阶段_阶段3时长",
+      "Value": 6,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 5,
+      "Name": "展示阶段_阶段1气泡时长",
+      "Value": 2,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 6,
+      "Name": "展示阶段_阶段2气泡时长",
+      "Value": 4,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 7,
+      "Name": "展示阶段_阶段3气泡时长",
+      "Value": 3,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 8,
+      "Name": "报名阶段_超时同意",
+      "Value": 5,
+      "Type": "E_RHYTHM_PLAYER_AGREE_RUNNING_TIMEOUT"
+    },
+    {
+      "Id": 9,
+      "Name": "报名阶段_等待清场时长",
+      "Value": 5,
+      "Type": "E_RHYTHM_NONE_SERVER_CONFIG"
+    },
+    {
+      "Id": 10,
+      "Name": "应援者获得结算奖励所需的最低个人应援值",
+      "Value": 10,
+      "Type": "E_RHYTHM_CHEERER_REWARD_MIN_CHEER_VALUE"
+    }
+  ]
+}

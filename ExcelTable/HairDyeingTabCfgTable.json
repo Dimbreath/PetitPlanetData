@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tab": "HairDyeingModeSelect",
+      "Atl": "ATLState_Avatar_ClothPose_ShowFace"
+    },
+    {
+      "Id": 2,
+      "Tab": "HairDyeingFlower",
+      "Atl": "ATLState_Avatar_ClothPose_ShowHeadwear1"
+    },
+    {
+      "Id": 3,
+      "Tab": "HairDyeingDye",
+      "Atl": "ATLState_Avatar_ClothPose_ShowHeadwear1"
+    },
+    {
+      "Id": 4,
+      "Tab": "HairDyeingExchange",
+      "Atl": "ATLState_Avatar_ClothPose_ShowFace"
+    }
+  ]
+}

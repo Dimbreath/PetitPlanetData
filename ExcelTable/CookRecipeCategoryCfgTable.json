@@ -1,0 +1,48 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidDesc": {
+        "A558629AC86B2EC8": 838036242
+      },
+      "Unlockconditionstr": null,
+      "Unlockcookcount": 2,
+      "Unlockconditiondesc": 0,
+      "Isdefaultshow": 0,
+      "Iconname": "UISprite/Load/Cooking/Icon_Cooking_Category_Normal"
+    },
+    {
+      "Id": 2,
+      "TextidDesc": {
+        "A558629AC86B2EC8": 838036243
+      },
+      "Unlockconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"chefLevelGreaterOrEqual\": { \"level\": 5 } } } ] } }",
+      "Unlockcookcount": 3,
+      "Unlockconditiondesc": 3402,
+      "Isdefaultshow": 0,
+      "Iconname": "UISprite/Load/Cooking/Icon_Cooking_Category_Medium"
+    },
+    {
+      "Id": 3,
+      "TextidDesc": {
+        "A558629AC86B2EC8": 838036244
+      },
+      "Unlockconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"chefLevelGreaterOrEqual\": { \"level\": 8 } } } ] } }",
+      "Unlockcookcount": 4,
+      "Unlockconditiondesc": 3401,
+      "Isdefaultshow": 0,
+      "Iconname": "UISprite/Load/Cooking/Icon_Cooking_Category_High"
+    },
+    {
+      "Id": 4,
+      "TextidDesc": {
+        "A558629AC86B2EC8": 838036245
+      },
+      "Unlockconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"learnCookRecipeInCategory\": { \"categoryId\": 4 } } } ] } }",
+      "Unlockcookcount": 0,
+      "Unlockconditiondesc": 3403,
+      "Isdefaultshow": 1,
+      "Iconname": "UISprite/Load/Cooking/Icon_Cooking_Category_Special"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "上身",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 2,
+      "Name": "下身",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 3,
+      "Name": "鞋子",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 4,
+      "Name": "头部",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 5,
+      "Name": "手套",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 6,
+      "Name": "袜子",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 7,
+      "Name": "面部",
+      "Onlyrabbit": false
+    },
+    {
+      "Id": 8,
+      "Name": "手持",
+      "Onlyrabbit": true
+    },
+    {
+      "Id": 101,
+      "Name": "额头",
+      "Onlyrabbit": true
+    },
+    {
+      "Id": 102,
+      "Name": "唇周",
+      "Onlyrabbit": true
+    },
+    {
+      "Id": 103,
+      "Name": "鼻子",
+      "Onlyrabbit": true
+    },
+    {
+      "Id": 104,
+      "Name": "左脸",
+      "Onlyrabbit": true
+    },
+    {
+      "Id": 105,
+      "Name": "右脸",
+      "Onlyrabbit": true
+    }
+  ]
+}

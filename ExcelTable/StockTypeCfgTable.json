@@ -1,0 +1,102 @@
+{
+  "Rows": [
+    {
+      "Bagtypeid": 1,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579180
+      },
+      "Stocktag": 1
+    },
+    {
+      "Bagtypeid": 2,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579179
+      },
+      "Stocktag": 2
+    },
+    {
+      "Bagtypeid": 3,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579178
+      },
+      "Stocktag": 2
+    },
+    {
+      "Bagtypeid": 4,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579177
+      },
+      "Stocktag": 2
+    },
+    {
+      "Bagtypeid": 5,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579176
+      },
+      "Stocktag": 3
+    },
+    {
+      "Bagtypeid": 6,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579175
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 9,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1505579172
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 10,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685724
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 11,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685725
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 12,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685726
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 13,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685727
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 14,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685728
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 15,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685729
+      },
+      "Stocktag": -1
+    },
+    {
+      "Bagtypeid": 99,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 571685981
+      },
+      "Stocktag": -1
+    }
+  ]
+}

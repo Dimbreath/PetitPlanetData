@@ -1,0 +1,109 @@
+{
+  "Rows": [
+    {
+      "Favorlevel": 4,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 9500,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 1,
+      "SuccessProb": 7000,
+      "Discount": 9000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 2,
+      "SuccessProb": 3000,
+      "Discount": 7000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 4,
+      "Count": 3,
+      "SuccessProb": 0,
+      "Discount": 1000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 9500,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 1,
+      "SuccessProb": 8000,
+      "Discount": 9000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 2,
+      "SuccessProb": 6000,
+      "Discount": 7000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 3,
+      "SuccessProb": 4000,
+      "Discount": 4000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 6,
+      "Count": 4,
+      "SuccessProb": 0,
+      "Discount": 1000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 0,
+      "SuccessProb": 10000,
+      "Discount": 9500,
+      "GiftProb": 10000
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 1,
+      "SuccessProb": 9000,
+      "Discount": 9000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 2,
+      "SuccessProb": 7000,
+      "Discount": 7000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 3,
+      "SuccessProb": 6000,
+      "Discount": 5000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 4,
+      "SuccessProb": 4000,
+      "Discount": 2000,
+      "GiftProb": 0
+    },
+    {
+      "Favorlevel": 99,
+      "Count": 5,
+      "SuccessProb": 0,
+      "Discount": 1000,
+      "GiftProb": 0
+    }
+  ]
+}

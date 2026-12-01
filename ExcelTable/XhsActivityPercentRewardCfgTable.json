@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Rewardgroupid": 1,
+      "Toppercentbegin": 1,
+      "Toppercentend": 30,
+      "Letterconfigid": 3427,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 2,
+      "Rewardgroupid": 1,
+      "Toppercentbegin": 31,
+      "Toppercentend": 100,
+      "Letterconfigid": 3427,
+      "Rewardconfigid": 0
+    }
+  ]
+}

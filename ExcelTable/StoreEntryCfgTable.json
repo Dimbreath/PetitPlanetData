@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Storetype": "STORE_TYPE_NPC",
+      "Paramsstr": "3",
+      "Dailylimit": 0,
+      "Guestnum": 1
+    },
+    {
+      "Id": 8,
+      "Storetype": "STORE_TYPE_NPC_FRIEND",
+      "Paramsstr": null,
+      "Dailylimit": 0,
+      "Guestnum": 0
+    }
+  ]
+}

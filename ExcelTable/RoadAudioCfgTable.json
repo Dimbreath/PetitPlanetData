@@ -1,0 +1,144 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 2,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 3,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 4,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 5,
+      "SwitchGUID": 1830526198
+    },
+    {
+      "Id": 6,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 7,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 8,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 9,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 10,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 11,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 12,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 13,
+      "SwitchGUID": 1830526198
+    },
+    {
+      "Id": 15,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 16,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 19,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 20,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 21,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 22,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 23,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 24,
+      "SwitchGUID": 1830526198
+    },
+    {
+      "Id": 25,
+      "SwitchGUID": 2989411987
+    },
+    {
+      "Id": 26,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 27,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 28,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 29,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 31,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 32,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 33,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 34,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 35,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 36,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 37,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 38,
+      "SwitchGUID": 1547383320
+    },
+    {
+      "Id": 39,
+      "SwitchGUID": 0
+    }
+  ]
+}

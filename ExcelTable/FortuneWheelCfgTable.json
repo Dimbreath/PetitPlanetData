@@ -1,0 +1,36 @@
+{
+  "Rows": [
+    {
+      "Rewardid": 1,
+      "Name": "戏法金礼包",
+      "Id": 22017,
+      "Rank": 1,
+      "Type": 0,
+      "Rewardamount": 0
+    },
+    {
+      "Rewardid": 2,
+      "Name": "戏法银礼包",
+      "Id": 22018,
+      "Rank": 2,
+      "Type": 0,
+      "Rewardamount": 0
+    },
+    {
+      "Rewardid": 3,
+      "Name": "戏法铜礼包",
+      "Id": 22019,
+      "Rank": 3,
+      "Type": 0,
+      "Rewardamount": 0
+    },
+    {
+      "Rewardid": 4,
+      "Name": "额外代币奖励",
+      "Id": 200007,
+      "Rank": 0,
+      "Type": 0,
+      "Rewardamount": 1
+    }
+  ]
+}

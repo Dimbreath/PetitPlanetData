@@ -1,0 +1,79 @@
+{
+  "Rows": [
+    {
+      "Ruleld": 1,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "0,0"
+    },
+    {
+      "Ruleld": 2,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "2,9"
+    },
+    {
+      "Ruleld": 3,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "1,1"
+    },
+    {
+      "Ruleld": 5,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_OFF_SHORE_DISTANCE",
+      "Ruleparam": "2,4"
+    },
+    {
+      "Ruleld": 6,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_OFF_SHORE_DISTANCE",
+      "Ruleparam": "1,2"
+    },
+    {
+      "Ruleld": 9,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_SAME_HEIGHT_TYPE_RECT",
+      "Ruleparam": "6,6"
+    },
+    {
+      "Ruleld": 10,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_WATER_FALL_UP",
+      "Ruleparam": null
+    },
+    {
+      "Ruleld": 11,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_WATER_FALL_DOWN",
+      "Ruleparam": "2"
+    },
+    {
+      "Ruleld": 12,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_SAME_HEIGHT_TYPE_RECT",
+      "Ruleparam": "1,1"
+    },
+    {
+      "Ruleld": 13,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "0,1"
+    },
+    {
+      "Ruleld": 14,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "2,2"
+    },
+    {
+      "Ruleld": 15,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_SEA_OFF_SHORE_DISTANCE",
+      "Ruleparam": "4,5"
+    },
+    {
+      "Ruleld": 16,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "0,3"
+    },
+    {
+      "Ruleld": 17,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "0,9"
+    },
+    {
+      "Ruleld": 18,
+      "Ruletype": "ECOLOGY_REGION_RULE_TYPE_HEIGHT",
+      "Ruleparam": "0,6"
+    }
+  ]
+}

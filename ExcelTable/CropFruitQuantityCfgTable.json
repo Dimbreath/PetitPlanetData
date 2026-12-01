@@ -1,0 +1,588 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Seedid": 30212,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 1002,
+      "Seedid": 30212,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 1003,
+      "Seedid": 30212,
+      "Quantitypointbar": 110,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 2001,
+      "Seedid": 120025,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 2002,
+      "Seedid": 120025,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 2003,
+      "Seedid": 120025,
+      "Quantitypointbar": 110,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 3001,
+      "Seedid": 120080,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 3002,
+      "Seedid": 120080,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 3003,
+      "Seedid": 120080,
+      "Quantitypointbar": 110,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 4001,
+      "Seedid": 30213,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 4002,
+      "Seedid": 30213,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 4003,
+      "Seedid": 30213,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 4004,
+      "Seedid": 30213,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 5001,
+      "Seedid": 120006,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 5002,
+      "Seedid": 120006,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 5003,
+      "Seedid": 120006,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 5004,
+      "Seedid": 120006,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 6001,
+      "Seedid": 120038,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 6002,
+      "Seedid": 120038,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 6003,
+      "Seedid": 120038,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 6004,
+      "Seedid": 120038,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 7001,
+      "Seedid": 120052,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 7002,
+      "Seedid": 120052,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 7003,
+      "Seedid": 120052,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 7004,
+      "Seedid": 120052,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 8001,
+      "Seedid": 120066,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 8002,
+      "Seedid": 120066,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 8003,
+      "Seedid": 120066,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 8004,
+      "Seedid": 120066,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 9001,
+      "Seedid": 120094,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 9002,
+      "Seedid": 120094,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 9003,
+      "Seedid": 120094,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 9004,
+      "Seedid": 120094,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 10001,
+      "Seedid": 30259,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 10002,
+      "Seedid": 30259,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 10003,
+      "Seedid": 30259,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 10004,
+      "Seedid": 30259,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 11001,
+      "Seedid": 120108,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 11002,
+      "Seedid": 120108,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 11003,
+      "Seedid": 120108,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 11004,
+      "Seedid": 120108,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 12001,
+      "Seedid": 120122,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 12002,
+      "Seedid": 120122,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 12003,
+      "Seedid": 120122,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 12004,
+      "Seedid": 120122,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 13001,
+      "Seedid": 120136,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 13002,
+      "Seedid": 120136,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 13003,
+      "Seedid": 120136,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 13004,
+      "Seedid": 120136,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 14001,
+      "Seedid": 120150,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 14002,
+      "Seedid": 120150,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 14003,
+      "Seedid": 120150,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 14004,
+      "Seedid": 120150,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 15001,
+      "Seedid": 120164,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 15002,
+      "Seedid": 120164,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 15003,
+      "Seedid": 120164,
+      "Quantitypointbar": 110,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 16001,
+      "Seedid": 120178,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 16002,
+      "Seedid": 120178,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 16003,
+      "Seedid": 120178,
+      "Quantitypointbar": 110,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    },
+    {
+      "Id": 17001,
+      "Seedid": 120206,
+      "Quantitypointbar": 0,
+      "Quantityweightlist": [
+        100
+      ]
+    },
+    {
+      "Id": 17002,
+      "Seedid": 120206,
+      "Quantitypointbar": 50,
+      "Quantityweightlist": [
+        95,
+        5
+      ]
+    },
+    {
+      "Id": 17003,
+      "Seedid": 120206,
+      "Quantitypointbar": 100,
+      "Quantityweightlist": [
+        85,
+        10,
+        5
+      ]
+    },
+    {
+      "Id": 17004,
+      "Seedid": 120206,
+      "Quantitypointbar": 160,
+      "Quantityweightlist": [
+        65,
+        20,
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Galaxyid": 1,
+      "SeasonType": 0,
+      "SeasonKey": "Spring",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Hexia_Spring.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 2,
+      "Galaxyid": 1,
+      "SeasonType": 0,
+      "SeasonKey": "Summer",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Hexia_Summer.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 3,
+      "Galaxyid": 1,
+      "SeasonType": 0,
+      "SeasonKey": "Autumn",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Hexia_Autumn.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 4,
+      "Galaxyid": 1,
+      "SeasonType": 0,
+      "SeasonKey": "Winter",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Hexia_Winter.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 5,
+      "Galaxyid": 2,
+      "SeasonType": 0,
+      "SeasonKey": "Spring",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Tafa_Spring.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 6,
+      "Galaxyid": 2,
+      "SeasonType": 0,
+      "SeasonKey": "Summer",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Tafa_Summer.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 7,
+      "Galaxyid": 2,
+      "SeasonType": 0,
+      "SeasonKey": "Autumn",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Tafa_Autumn.asset",
+      "Priority": 100
+    },
+    {
+      "Id": 8,
+      "Galaxyid": 2,
+      "SeasonType": 0,
+      "SeasonKey": "Winter",
+      "Surfaceset": "ScriptData/UGC/GlobalData/GlobalShaderParam/Overrides/Tafa_Winter.asset",
+      "Priority": 100
+    }
+  ]
+}

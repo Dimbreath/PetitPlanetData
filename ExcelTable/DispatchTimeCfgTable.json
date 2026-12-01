@@ -1,0 +1,22 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spinteractionid": 9,
+      "Cfgkey": 70,
+      "Value": 30
+    },
+    {
+      "Id": 2,
+      "Spinteractionid": 9,
+      "Cfgkey": 110,
+      "Value": 80
+    },
+    {
+      "Id": 3,
+      "Spinteractionid": 9,
+      "Cfgkey": 10000,
+      "Value": 120
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 10251,
+      "Playereic": 20088,
+      "Npceic": 0,
+      "Type": 80,
+      "UsageAllowedWhenSitting": 1,
+      "Autorestore": 0
+    },
+    {
+      "Id": 90008,
+      "Playereic": 20088,
+      "Npceic": 0,
+      "Type": 80,
+      "UsageAllowedWhenSitting": 1,
+      "Autorestore": 0
+    },
+    {
+      "Id": 90015,
+      "Playereic": 20088,
+      "Npceic": 0,
+      "Type": 80,
+      "UsageAllowedWhenSitting": 1,
+      "Autorestore": 0
+    }
+  ]
+}

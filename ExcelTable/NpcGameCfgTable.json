@@ -1,0 +1,144 @@
+{
+  "Rows": [
+    {
+      "Gameid": 1,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078743997
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003051",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1001
+    },
+    {
+      "Gameid": 2,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078743998
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003052",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1002
+    },
+    {
+      "Gameid": 3,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078743999
+      },
+      "Gametype": 1,
+      "Gamevalue": "10000003103",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1003
+    },
+    {
+      "Gameid": 4,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744000
+      },
+      "Gametype": 0,
+      "Gamevalue": "10000003104",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1004
+    },
+    {
+      "Gameid": 5,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744001
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003055",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1005
+    },
+    {
+      "Gameid": 6,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744002
+      },
+      "Gametype": 1,
+      "Gamevalue": "10000003106",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1006
+    },
+    {
+      "Gameid": 7,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744003
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003057",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1007
+    },
+    {
+      "Gameid": 8,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744004
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003058",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1008
+    },
+    {
+      "Gameid": 9,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 2078744005
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003059",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1009
+    },
+    {
+      "Gameid": 10,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 16554515
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003060",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1010
+    },
+    {
+      "Gameid": 11,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 16554516
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003061",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1011
+    },
+    {
+      "Gameid": 12,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 16554517
+      },
+      "Gametype": 1,
+      "Gamevalue": "10000003102",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1012
+    },
+    {
+      "Gameid": 15,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 16554520
+      },
+      "Gametype": 1,
+      "Gamevalue": "10000003105",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1015
+    },
+    {
+      "Gameid": 16,
+      "TextidGamename": {
+        "A558629AC86B2EC8": 16554521
+      },
+      "Gametype": 1,
+      "Gamevalue": "1000003066",
+      "Moduleid": 4,
+      "Tutorialgroupid": 1016
+    }
+  ]
+}

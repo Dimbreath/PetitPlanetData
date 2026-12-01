@@ -1,0 +1,940 @@
+{
+  "Rows": [
+    {
+      "Scorebar": 0,
+      "Plantlevel": 1,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 10,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 12,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 9,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 13,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 8,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 7,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 6,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 5,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 4,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 11,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 2,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 0,
+      "Plantlevel": 3,
+      "Numrange": [
+        2,
+        2
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 9,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 7,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 6,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 11,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 12,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 5,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 13,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 8,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 4,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 3,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 7,
+      "Plantlevel": 10,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 10,
+      "Plantlevel": 1,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 10,
+      "Plantlevel": 2,
+      "Numrange": [
+        10,
+        10
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 13,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 8,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 7,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 12,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 9,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 1,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 2,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 3,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 6,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 4,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 11,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 5,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 15,
+      "Plantlevel": 10,
+      "Numrange": [
+        15,
+        15
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 9,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 12,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 4,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 8,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 3,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 5,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 13,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 7,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 10,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 2,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 11,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 20,
+      "Plantlevel": 6,
+      "Numrange": [
+        20,
+        20
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 11,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 10,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 9,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 3,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 7,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 4,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 5,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 8,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 13,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 12,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 25,
+      "Plantlevel": 6,
+      "Numrange": [
+        25,
+        25
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 4,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 11,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 10,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 5,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 6,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 13,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 7,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 8,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 9,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 30,
+      "Plantlevel": 12,
+      "Numrange": [
+        30,
+        30
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 11,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 12,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 13,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 9,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 8,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 7,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 10,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 6,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 35,
+      "Plantlevel": 5,
+      "Numrange": [
+        35,
+        35
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 7,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 10,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 6,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 11,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 12,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 8,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 13,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 40,
+      "Plantlevel": 9,
+      "Numrange": [
+        40,
+        40
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 8,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 9,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 13,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 11,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 10,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 7,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 45,
+      "Plantlevel": 12,
+      "Numrange": [
+        45,
+        45
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 9,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 8,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 13,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 11,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 12,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 50,
+      "Plantlevel": 10,
+      "Numrange": [
+        50,
+        50
+      ]
+    },
+    {
+      "Scorebar": 55,
+      "Plantlevel": 13,
+      "Numrange": [
+        55,
+        55
+      ]
+    },
+    {
+      "Scorebar": 55,
+      "Plantlevel": 10,
+      "Numrange": [
+        55,
+        55
+      ]
+    },
+    {
+      "Scorebar": 55,
+      "Plantlevel": 12,
+      "Numrange": [
+        55,
+        55
+      ]
+    },
+    {
+      "Scorebar": 55,
+      "Plantlevel": 11,
+      "Numrange": [
+        55,
+        55
+      ]
+    },
+    {
+      "Scorebar": 55,
+      "Plantlevel": 9,
+      "Numrange": [
+        55,
+        55
+      ]
+    },
+    {
+      "Scorebar": 60,
+      "Plantlevel": 12,
+      "Numrange": [
+        60,
+        60
+      ]
+    },
+    {
+      "Scorebar": 60,
+      "Plantlevel": 10,
+      "Numrange": [
+        60,
+        60
+      ]
+    },
+    {
+      "Scorebar": 60,
+      "Plantlevel": 11,
+      "Numrange": [
+        60,
+        60
+      ]
+    },
+    {
+      "Scorebar": 60,
+      "Plantlevel": 13,
+      "Numrange": [
+        60,
+        60
+      ]
+    },
+    {
+      "Scorebar": 65,
+      "Plantlevel": 12,
+      "Numrange": [
+        65,
+        65
+      ]
+    },
+    {
+      "Scorebar": 65,
+      "Plantlevel": 11,
+      "Numrange": [
+        65,
+        65
+      ]
+    },
+    {
+      "Scorebar": 65,
+      "Plantlevel": 13,
+      "Numrange": [
+        65,
+        65
+      ]
+    },
+    {
+      "Scorebar": 70,
+      "Plantlevel": 13,
+      "Numrange": [
+        70,
+        70
+      ]
+    },
+    {
+      "Scorebar": 70,
+      "Plantlevel": 12,
+      "Numrange": [
+        70,
+        70
+      ]
+    },
+    {
+      "Scorebar": 75,
+      "Plantlevel": 13,
+      "Numrange": [
+        75,
+        75
+      ]
+    }
+  ]
+}

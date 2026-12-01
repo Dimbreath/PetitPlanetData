@@ -1,0 +1,22 @@
+{
+  "Rows": [
+    {
+      "Id": 20000,
+      "Leftatlid": 491631909,
+      "Middleatlid": 1401172584,
+      "Rightatlid": 1497613259
+    },
+    {
+      "Id": 20001,
+      "Leftatlid": 138557290,
+      "Middleatlid": 663343468,
+      "Rightatlid": 1799344709
+    },
+    {
+      "Id": 20002,
+      "Leftatlid": 758224222,
+      "Middleatlid": 1986800603,
+      "Rightatlid": 1120785533
+    }
+  ]
+}

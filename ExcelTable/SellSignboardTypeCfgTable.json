@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Iconpath": "UISceneObj/SellSignboard/Icon_SellSignboardPage_Coin.png",
+      "Viewiconpath": "UISprite/Load/BigPic/SellSignbord/Icon_SellSignboardPage_Empty2.png"
+    },
+    {
+      "Id": 2,
+      "Iconpath": "UISceneObj/SellSignboard/Icon_SellSignboardPage_Friend.png",
+      "Viewiconpath": "UISprite/Load/BigPic/SellSignbord/Icon_SellSignboardPage_Empty1.png"
+    },
+    {
+      "Id": 3,
+      "Iconpath": "UISceneObj/SellSignboard/Icon_SellSignboardPage_Help.png",
+      "Viewiconpath": "UISprite/Load/BigPic/SellSignbord/Icon_SellSignboardPage_Empty3.png"
+    }
+  ]
+}

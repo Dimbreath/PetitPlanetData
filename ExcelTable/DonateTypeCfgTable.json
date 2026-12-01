@@ -1,0 +1,378 @@
+{
+  "Rows": [
+    {
+      "Donatetypeid": 101,
+      "TextidName": {
+        "A558629AC86B2EC8": -3399582
+      },
+      "Sceneid": 10017,
+      "Displayareaid": 101,
+      "Galleryid": 11,
+      "Apptypeid": 11,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Star"
+    },
+    {
+      "Donatetypeid": 201,
+      "TextidName": {
+        "A558629AC86B2EC8": -3398621
+      },
+      "Sceneid": 10015,
+      "Displayareaid": 201,
+      "Galleryid": 12,
+      "Apptypeid": 21,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Painting"
+    },
+    {
+      "Donatetypeid": 202,
+      "TextidName": {
+        "A558629AC86B2EC8": -3398620
+      },
+      "Sceneid": 10015,
+      "Displayareaid": 202,
+      "Galleryid": 12,
+      "Apptypeid": 22,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Treasure"
+    },
+    {
+      "Donatetypeid": 203,
+      "TextidName": {
+        "A558629AC86B2EC8": -3398619
+      },
+      "Sceneid": 10015,
+      "Displayareaid": 203,
+      "Galleryid": 12,
+      "Apptypeid": 23,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Treasure"
+    },
+    {
+      "Donatetypeid": 301,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397660
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 301,
+      "Galleryid": 13,
+      "Apptypeid": 31,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 302,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397659
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 302,
+      "Galleryid": 13,
+      "Apptypeid": 31,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 303,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397658
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 303,
+      "Galleryid": 13,
+      "Apptypeid": 31,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 304,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397657
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 304,
+      "Galleryid": 13,
+      "Apptypeid": 31,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 305,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397656
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 305,
+      "Galleryid": 13,
+      "Apptypeid": 31,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 306,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397655
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 306,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 307,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397654
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 307,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 308,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397653
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 308,
+      "Galleryid": 13,
+      "Apptypeid": 33,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Shellfish"
+    },
+    {
+      "Donatetypeid": 309,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397652
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 308,
+      "Galleryid": 13,
+      "Apptypeid": 33,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Plankton"
+    },
+    {
+      "Donatetypeid": 310,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397630
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 309,
+      "Galleryid": 13,
+      "Apptypeid": 33,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Shellfish"
+    },
+    {
+      "Donatetypeid": 311,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397629
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 309,
+      "Galleryid": 13,
+      "Apptypeid": 33,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Plankton"
+    },
+    {
+      "Donatetypeid": 312,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397628
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 310,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 313,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397627
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 311,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 314,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397626
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 312,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 315,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397625
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 313,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 316,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397624
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 316,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 317,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397623
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 317,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 318,
+      "TextidName": {
+        "A558629AC86B2EC8": -3397622
+      },
+      "Sceneid": 10009,
+      "Displayareaid": 318,
+      "Galleryid": 13,
+      "Apptypeid": 32,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Fish"
+    },
+    {
+      "Donatetypeid": 401,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396699
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 401,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 402,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396698
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 402,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 403,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396697
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 403,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 404,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396696
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 404,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 405,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396695
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 405,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 406,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396694
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 406,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 408,
+      "TextidName": {
+        "A558629AC86B2EC8": -3396692
+      },
+      "Sceneid": 10011,
+      "Displayareaid": 408,
+      "Galleryid": 14,
+      "Apptypeid": 41,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Bugs"
+    },
+    {
+      "Donatetypeid": 501,
+      "TextidName": {
+        "A558629AC86B2EC8": -3395738
+      },
+      "Sceneid": 10008,
+      "Displayareaid": 501,
+      "Galleryid": 15,
+      "Apptypeid": 51,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Book"
+    },
+    {
+      "Donatetypeid": 502,
+      "TextidName": {
+        "A558629AC86B2EC8": -3395737
+      },
+      "Sceneid": 10008,
+      "Displayareaid": 502,
+      "Galleryid": 15,
+      "Apptypeid": 52,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Painting"
+    },
+    {
+      "Donatetypeid": 503,
+      "TextidName": {
+        "A558629AC86B2EC8": -3395736
+      },
+      "Sceneid": 10008,
+      "Displayareaid": 503,
+      "Galleryid": 15,
+      "Apptypeid": 53,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Painting"
+    },
+    {
+      "Donatetypeid": 505,
+      "TextidName": {
+        "A558629AC86B2EC8": -3395734
+      },
+      "Sceneid": 10008,
+      "Displayareaid": 504,
+      "Galleryid": 15,
+      "Apptypeid": 54,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Record"
+    },
+    {
+      "Donatetypeid": 506,
+      "TextidName": {
+        "A558629AC86B2EC8": -3395733
+      },
+      "Sceneid": 10008,
+      "Displayareaid": 505,
+      "Galleryid": 15,
+      "Apptypeid": 55,
+      "Gallerysloticon": "UISprite/Load/Icon/GallerySlotIcon/GallerySlotIcon_Book"
+    }
+  ]
+}

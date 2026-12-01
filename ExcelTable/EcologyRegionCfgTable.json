@@ -1,0 +1,204 @@
+{
+  "Rows": [
+    {
+      "Regionid": 1,
+      "Basetiletype": 1,
+      "Ruleidlist": "1,5",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": "4,5",
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 2,
+      "Basetiletype": 1,
+      "Ruleidlist": "3,5",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": "4,5",
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 3,
+      "Basetiletype": 1,
+      "Ruleidlist": "2,5",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": "4,5,6",
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 4,
+      "Basetiletype": 1,
+      "Ruleidlist": "11,5",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 5,
+      "Basetiletype": 1,
+      "Ruleidlist": "13,5,9",
+      "Toplayer": 16,
+      "Exclusivedistance": 6,
+      "Density": 0,
+      "Exclusiveregionidlist": "4",
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 6,
+      "Basetiletype": 1,
+      "Ruleidlist": "2,5,9",
+      "Toplayer": 16,
+      "Exclusivedistance": 6,
+      "Density": 0,
+      "Exclusiveregionidlist": "4",
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 7,
+      "Basetiletype": 0,
+      "Ruleidlist": "13",
+      "Toplayer": 0,
+      "Exclusivedistance": 15,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 1
+    },
+    {
+      "Regionid": 8,
+      "Basetiletype": 0,
+      "Ruleidlist": "17",
+      "Toplayer": 0,
+      "Exclusivedistance": 3,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 2
+    },
+    {
+      "Regionid": 9,
+      "Basetiletype": 1,
+      "Ruleidlist": "5,9",
+      "Toplayer": 0,
+      "Exclusivedistance": 8,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 10,
+      "Basetiletype": 0,
+      "Ruleidlist": "13",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 11,
+      "Basetiletype": 0,
+      "Ruleidlist": "16",
+      "Toplayer": 0,
+      "Exclusivedistance": 10,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 12,
+      "Basetiletype": 0,
+      "Ruleidlist": "2",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 13,
+      "Basetiletype": 4,
+      "Ruleidlist": "13",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 14,
+      "Basetiletype": 2,
+      "Ruleidlist": "15",
+      "Toplayer": 16,
+      "Exclusivedistance": 24,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 15,
+      "Basetiletype": 3,
+      "Ruleidlist": "5",
+      "Toplayer": 16,
+      "Exclusivedistance": 18,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 16,
+      "Basetiletype": 0,
+      "Ruleidlist": "16",
+      "Toplayer": 0,
+      "Exclusivedistance": 0,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 17,
+      "Basetiletype": 0,
+      "Ruleidlist": "17",
+      "Toplayer": 0,
+      "Exclusivedistance": 0,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 18,
+      "Basetiletype": 1,
+      "Ruleidlist": "5",
+      "Toplayer": 16,
+      "Exclusivedistance": 9,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 0
+    },
+    {
+      "Regionid": 19,
+      "Basetiletype": 0,
+      "Ruleidlist": "17",
+      "Toplayer": 0,
+      "Exclusivedistance": 8,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 3
+    },
+    {
+      "Regionid": 20,
+      "Basetiletype": 0,
+      "Ruleidlist": "18",
+      "Toplayer": 0,
+      "Exclusivedistance": 8,
+      "Density": 0,
+      "Exclusiveregionidlist": null,
+      "Entitycheckrule": 1
+    }
+  ]
+}

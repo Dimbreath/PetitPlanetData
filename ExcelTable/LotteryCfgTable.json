@@ -1,0 +1,9 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Lotterytype": "LOTTERY_TYPE_HAT_MERCHANT",
+      "Paramstr": "1011"
+    }
+  ]
+}

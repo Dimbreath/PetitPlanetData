@@ -1,0 +1,54 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Globaltype": "GLOBAL_PLAYER_HOME",
+      "Name": "玩家的家"
+    },
+    {
+      "Id": 2,
+      "Globaltype": "GLOBAL_UNIQUE_BUILDING",
+      "Name": "万象馆"
+    },
+    {
+      "Id": 3,
+      "Globaltype": "GLOBAL_UNIQUE_BUILDING",
+      "Name": "车站"
+    },
+    {
+      "Id": 4,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc幻雪家"
+    },
+    {
+      "Id": 5,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc热贝尔家"
+    },
+    {
+      "Id": 6,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc绵朵家"
+    },
+    {
+      "Id": 7,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc蛮蛮家"
+    },
+    {
+      "Id": 8,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc乐福家"
+    },
+    {
+      "Id": 9,
+      "Globaltype": "GLOBAL_NPC_HOME",
+      "Name": "npc夙夜家"
+    },
+    {
+      "Id": 10,
+      "Globaltype": "GLOBAL_UNIQUE_BUILDING",
+      "Name": "格连商店"
+    }
+  ]
+}

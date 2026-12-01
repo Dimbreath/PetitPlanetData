@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Manualid": 0,
+      "Seatid": 1,
+      "Npcid": 12,
+      "Functionareacfgid": 82004,
+      "Basicskilltype": "SEAT_EFFECT_AUTOMATIC_WATER_PLANTS",
+      "Basicskillparam": 0,
+      "Extraskiltype": "SEAT_EFFECT_PREVENT_PESTS",
+      "Extraskillparam": -1000,
+      "Desc1": "[test]为作物园内生效区域所种植的作物浇水",
+      "Desc2": "[test]作物园内生效区域所种植的作物无虫害风险"
+    },
+    {
+      "Manualid": 0,
+      "Seatid": 1,
+      "Npcid": 1010,
+      "Functionareacfgid": 82004,
+      "Basicskilltype": "SEAT_EFFECT_AUTOMATIC_WATER_PLANTS",
+      "Basicskillparam": 0,
+      "Extraskiltype": "SEAT_EFFECT_INCREASE_HUGE_FRUIT_PROB",
+      "Extraskillparam": 30,
+      "Desc1": "[test]为作物园内生效区域所种植的作物浇水",
+      "Desc2": "[test]作物园内生效区域所种植的作物巨大化概率提高"
+    }
+  ]
+}

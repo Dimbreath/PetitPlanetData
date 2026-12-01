@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Kitemovementtype": "KiteDefaultHeight",
+      "Value": 90
+    },
+    {
+      "Id": 2,
+      "Kitemovementtype": "KiteDefaultDistance",
+      "Value": 120
+    },
+    {
+      "Id": 3,
+      "Kitemovementtype": "KiteMoveHorizontal",
+      "Value": 2
+    },
+    {
+      "Id": 4,
+      "Kitemovementtype": "KiteMoveVertical",
+      "Value": 1.5
+    },
+    {
+      "Id": 5,
+      "Kitemovementtype": "HorizontalMoveGap",
+      "Value": 2
+    },
+    {
+      "Id": 6,
+      "Kitemovementtype": "VertivalMoveGap",
+      "Value": 2
+    }
+  ]
+}

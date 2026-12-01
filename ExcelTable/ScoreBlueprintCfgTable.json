@@ -1,0 +1,121 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 2000,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 400,
+      "Twostarrward": 30076,
+      "Threestarscore": 500,
+      "Threestarrward": 30077,
+      "Npccomment": "1001;2001;3001;4001;5001;6001",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 1003,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 950,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 350,
+      "Twostarrward": 30080,
+      "Threestarscore": 700,
+      "Threestarrward": 30081,
+      "Npccomment": "2001;2002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 1004,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 1900,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 700,
+      "Twostarrward": 30066,
+      "Threestarscore": 1100,
+      "Threestarrward": 30066,
+      "Npccomment": "1001;1002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 1005,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 500,
+      "Decoscoremax": 100,
+      "Onestarrward": 30066,
+      "Twostarscore": 100,
+      "Twostarrward": 30066,
+      "Threestarscore": 500,
+      "Threestarrward": 30066,
+      "Npccomment": "1001;1002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 1007,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 2000,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 800,
+      "Twostarrward": 30107,
+      "Threestarscore": 900,
+      "Threestarrward": 30108,
+      "Npccomment": "1002;2002;3002;4002;5002;6002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 1008,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 2000,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 1000,
+      "Twostarrward": 30109,
+      "Threestarscore": 1200,
+      "Threestarrward": 30110,
+      "Npccomment": "1002;2002;3002;4002;5002;6002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 3001,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 0,
+      "Decoscoremax": 0,
+      "Onestarrward": 0,
+      "Twostarscore": 0,
+      "Twostarrward": 0,
+      "Threestarscore": 0,
+      "Threestarrward": 0,
+      "Npccomment": null,
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 9998,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 2000,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 700,
+      "Twostarrward": 30066,
+      "Threestarscore": 900,
+      "Threestarrward": 30066,
+      "Npccomment": "1002;2002;3002;4002;5002;6002",
+      "Shouldclearfield": 0
+    },
+    {
+      "Id": 9999,
+      "Blueprintlevel": 1,
+      "Taskscoremax": 2000,
+      "Decoscoremax": 200,
+      "Onestarrward": 30066,
+      "Twostarscore": 300,
+      "Twostarrward": 30066,
+      "Threestarscore": 350,
+      "Threestarrward": 30066,
+      "Npccomment": null,
+      "Shouldclearfield": 0
+    }
+  ]
+}

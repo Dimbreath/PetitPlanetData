@@ -1,0 +1,742 @@
+{
+  "Rows": [
+    {
+      "Type": 1,
+      "Name": "树",
+      "Subtype": 1,
+      "Subname": "树苗",
+      "Component": "CommonTemplate_littleTree.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 1,
+      "Name": "树",
+      "Subtype": 2,
+      "Subname": "小树",
+      "Component": "CommonTemplate_Tree.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 1,
+      "Name": "树",
+      "Subtype": 3,
+      "Subname": "中树",
+      "Component": "CommonTemplate_Tree.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 1,
+      "Name": "树",
+      "Subtype": 4,
+      "Subname": "大树",
+      "Component": "CommonTemplate_Tree.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 1,
+      "Name": "树",
+      "Subtype": 5,
+      "Subname": "树桩树芽",
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 2,
+      "Name": "树苗",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 3,
+      "Name": "杂草",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Plant.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 4,
+      "Name": "树桩",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 5,
+      "Name": "水果",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Fruit.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 6,
+      "Name": "昆虫",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 7,
+      "Name": "河流鱼",
+      "Subtype": 1,
+      "Subname": "小型鱼",
+      "Component": "CommonTemplate_Fish1.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 7,
+      "Name": "河流鱼",
+      "Subtype": 2,
+      "Subname": "中型鱼",
+      "Component": "CommonTemplate_Fish2.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 7,
+      "Name": "河流鱼",
+      "Subtype": 3,
+      "Subname": "大型鱼",
+      "Component": "CommonTemplate_Fish3.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 7,
+      "Name": "玩法",
+      "Subtype": 4,
+      "Subname": "稀有鱼",
+      "Component": "CommonTemplate_Fish_ReBlue.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 7,
+      "Name": "玩法",
+      "Subtype": 5,
+      "Subname": "征兆鱼",
+      "Component": "CommonTemplate_Fish_blue.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 8,
+      "Name": "DIY素材",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_wood2.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 0,
+      "Subname": "默认",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 1,
+      "Subname": "桌子",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 2,
+      "Subname": "椅子",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 3,
+      "Subname": "床",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 4,
+      "Subname": "柜子",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 5,
+      "Subname": "地毯",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 6,
+      "Subname": "壁炉",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 7,
+      "Subname": "工具台",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 8,
+      "Subname": "被子",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 9,
+      "Subname": "灯",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 10,
+      "Subname": "电视",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 11,
+      "Subname": "音响",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 13,
+      "Subname": "盆栽",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 14,
+      "Subname": "`",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 15,
+      "Subname": "灌木丛",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 9,
+      "Name": "家具",
+      "Subtype": 16,
+      "Subname": "其他",
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 10,
+      "Name": "斧头",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 11,
+      "Name": "捕虫网",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 12,
+      "Name": "钓竿",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 13,
+      "Name": "铲子",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 14,
+      "Name": "镐子",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 15,
+      "Name": "石块",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Stone.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 16,
+      "Name": "圆坑",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Trap.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 17,
+      "Name": "道具坑",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 18,
+      "Name": "漂流瓶",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 19,
+      "Name": "DIY手册",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_DIYBook.json",
+      "Component3": null
+    },
+    {
+      "Type": 20,
+      "Name": "外显",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_DropCloth.json",
+      "Component2": "CommonTemplate_DropCloth.json",
+      "Component3": null
+    },
+    {
+      "Type": 21,
+      "Name": "礁石",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 22,
+      "Name": "沙滩",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_BeachCreature.json",
+      "Component2": "CommonTemplate_DropCreature.json",
+      "Component3": null
+    },
+    {
+      "Type": 23,
+      "Name": "墙纸",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 24,
+      "Name": "地砖",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Furniture.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 25,
+      "Name": "赶海钳",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 26,
+      "Name": "赶海/礁石生物",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "Creature/CommonTemplate_ReefCreature.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 27,
+      "Name": "花（暂无）",
+      "Subtype": 1,
+      "Subname": "花芽",
+      "Component": "CommonTemplate_Plant.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 27,
+      "Name": "花",
+      "Subtype": 2,
+      "Subname": "花苞",
+      "Component": "CommonTemplaye_Fruit_m.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 27,
+      "Name": "花",
+      "Subtype": 3,
+      "Subname": "成熟花",
+      "Component": "CommonTemplate_Plant.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 28,
+      "Name": "房屋",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_House.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 29,
+      "Name": "场景建筑",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 30,
+      "Name": "复合道具",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 31,
+      "Name": "功能区图纸",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_BuildingArea.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 32,
+      "Name": "灌木",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Bush.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 33,
+      "Name": "硬块（不可交互，占位装饰）",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 34,
+      "Name": "金币类",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_newcoin.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 35,
+      "Name": "自建房",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_House.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 36,
+      "Name": "机关",
+      "Subtype": 1,
+      "Subname": null,
+      "Component": "CommonTemplate_Trick.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 36,
+      "Name": "机关",
+      "Subtype": 2,
+      "Subname": null,
+      "Component": "CommonTemplate_Trick.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 37,
+      "Name": "宝箱",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 38,
+      "Name": "矿石",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_wood2.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 43,
+      "Name": "树枝",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_wood2.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 44,
+      "Name": "动态采集物",
+      "Subtype": 1,
+      "Subname": null,
+      "Component": "CommonTemplate_Collection.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 44,
+      "Name": "动态采集物",
+      "Subtype": 2,
+      "Subname": null,
+      "Component": "CommonTemplate_Collection.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 45,
+      "Name": "昆虫",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "Creature/CommonTemplate_Insect.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 46,
+      "Name": "星核",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_coin.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 48,
+      "Name": "灌木丛虫",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_BushInsect.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 49,
+      "Name": "宣传单",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 50,
+      "Name": "海洋鱼",
+      "Subtype": 1,
+      "Subname": "小型鱼",
+      "Component": "CommonTemplate_Fish1.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 50,
+      "Name": "海洋鱼",
+      "Subtype": 2,
+      "Subname": "中型鱼",
+      "Component": "CommonTemplate_Fish2.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 50,
+      "Name": "海洋鱼",
+      "Subtype": 3,
+      "Subname": "大型鱼",
+      "Component": "CommonTemplate_Fish3.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 51,
+      "Name": "测试赶海钳",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 52,
+      "Name": "测试赶海生物",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_TestBeachCreature.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 53,
+      "Name": "灵光一现",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": null,
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 57,
+      "Name": "BOSS鱼",
+      "Subtype": 2,
+      "Subname": null,
+      "Component": "CommonTemplate_Fish_Glod.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 58,
+      "Name": "洋流瓶",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_wood.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 66,
+      "Name": "昆虫",
+      "Subtype": 1,
+      "Subname": "树木昆虫",
+      "Component": "Creature/CommonTemplate_Insect.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 66,
+      "Name": "昆虫",
+      "Subtype": 2,
+      "Subname": "蝴蝶",
+      "Component": "Creature/CommonTemplate_ButterFly.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    },
+    {
+      "Type": 101,
+      "Name": "掉落物",
+      "Subtype": 0,
+      "Subname": null,
+      "Component": "CommonTemplate_Fruit.json",
+      "Component2": "CommonTemplate_Fruit.json",
+      "Component3": null
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Removabletag": [
+        "雪堆"
+      ],
+      "Snowballtargetmaxhitcount": 0,
+      "Snowballtargethitcooldownms": 300,
+      "Snowballtargethitradius": 3
+    }
+  ]
+}

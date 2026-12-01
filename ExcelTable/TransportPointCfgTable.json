@@ -1,0 +1,4226 @@
+{
+  "Rows": [
+    {
+      "Id": 800,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000012,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 801,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000013,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 802,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 803,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000015,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 804,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000017,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 805,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000018,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 806,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000019,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 808,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000034,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 809,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000035,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 810,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000036,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 811,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000037,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 813,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000039,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 814,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710001001,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 815,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000021,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 816,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000068,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 817,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000023,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 818,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000024,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 819,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000025,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 820,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000026,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 821,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000027,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 822,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000028,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 823,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000029,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 824,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000053,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 825,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000054,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 826,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000055,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 827,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 100109,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 828,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000063,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 829,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000058,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 830,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 710000069,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 831,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000200,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 832,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000201,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 833,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000202,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 834,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000203,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 835,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000204,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 836,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000205,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 837,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000206,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 838,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000207,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 839,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000208,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 840,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000209,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 841,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000210,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 842,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000211,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 843,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000212,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 844,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000213,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 845,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000214,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 846,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000215,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 847,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000216,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 848,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000217,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 849,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000218,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 850,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000219,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 851,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000220,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 852,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000221,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 853,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000222,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 854,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000223,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 855,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000224,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 856,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000225,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 857,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001012,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 858,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001020,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 859,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001013,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 860,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001023,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 861,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 862,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001024,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 863,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001022,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 864,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001010,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 865,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000071,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 866,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000072,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 867,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000073,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 868,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000074,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 869,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000250,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 870,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000251,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 871,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000252,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 872,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000271,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 873,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000253,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 874,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000254,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 875,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 100103,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 876,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001025,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 877,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210026,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 878,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210027,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 879,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210029,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 890,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 900,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 1001,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 10514,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 901,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 1002,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 10514,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 902,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000075,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 903,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000076,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 904,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000077,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 905,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000078,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 906,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000079,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 907,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000080,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 908,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000081,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 909,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000082,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 910,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000083,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 911,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000084,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 912,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000085,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 913,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000086,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 914,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000087,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 915,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10000088,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 916,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210031,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 917,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 200103,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 918,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210032,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 919,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210033,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 920,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210034,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 921,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210035,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 922,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210036,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 923,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210037,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 924,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001026,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 925,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210040,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 926,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210039,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 927,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210038,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 928,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210041,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 929,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210043,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 930,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210044,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 931,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210042,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 932,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 210045,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 180,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81555,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10000,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 2,
+      "Posx": -8.773398,
+      "Posy": 0.1815023,
+      "Posz": 0.6067657,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 80036,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10001,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10002
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80007,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 10003
+    },
+    {
+      "Id": 10002,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10003,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10001
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81505,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10004,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651894
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10005
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81568,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 10006
+    },
+    {
+      "Id": 10005,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10009,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10006,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651892
+      },
+      "Sceneid": 10009,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10007
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81514,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10007,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81514,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10008,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651890
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10009
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81567,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 10010
+    },
+    {
+      "Id": 10009,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10011,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10010,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651867
+      },
+      "Sceneid": 10011,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10011
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81515,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10011,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81515,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10012,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 101,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81579,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10013,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 13,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81513,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10014,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651863
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10015
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80039,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 10016
+    },
+    {
+      "Id": 10015,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 9,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10016,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 9,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10014
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81571,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10017,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651860
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10018
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80047,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 10019
+    },
+    {
+      "Id": 10018,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10019,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10017
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81577,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10020,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651836
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10018
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80059,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 10021
+    },
+    {
+      "Id": 10021,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10020
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81578,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10022,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10027,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10023
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81566,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10023,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1783651833
+      },
+      "Sceneid": 13,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80034,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10024,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10029,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10023
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81566,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10025,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10027,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10026,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10029,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10027,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 14,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10028,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80021,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10029,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80022,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10030,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80023,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10031,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80024,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10032,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80025,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10033,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10027,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        10006
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81516,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10036,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 10001,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81568,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10037,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80015,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10038,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80016,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10039,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80017,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 10040,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80019,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81571,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80000,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 12680,
+      "Posx": 0,
+      "Posy": 2,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80001,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 12780,
+      "Posx": 0,
+      "Posy": 2,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80004,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 2701,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81570,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80005,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 200003,
+      "Posx": -4,
+      "Posy": 0,
+      "Posz": -3,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80010,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 2,
+      "Posx": -28.6,
+      "Posy": 0,
+      "Posz": -27.36,
+      "Dir": 180000,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80011,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 200007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81513,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80012,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1777187218
+      },
+      "Sceneid": 13,
+      "Posx": -36.18,
+      "Posy": 1.05,
+      "Posz": 23.56,
+      "Dir": -15,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80015,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1777187215
+      },
+      "Sceneid": 13,
+      "Posx": -43.35,
+      "Posy": 2.05,
+      "Posz": 3.37,
+      "Dir": 164,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80016,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 13,
+      "Posx": -30.111525,
+      "Posy": 3.351,
+      "Posz": 14.28,
+      "Dir": 0,
+      "Desttype": 0,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80019,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1777187211
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 80005,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80020,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 13,
+      "Posx": -29.225,
+      "Posy": 3.351,
+      "Posz": 13.8,
+      "Dir": 0,
+      "Desttype": 0,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80021,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 13,
+      "Posx": -39,
+      "Posy": 3.7,
+      "Posz": 19.345654,
+      "Dir": 0,
+      "Desttype": 0,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 80022,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 13,
+      "Posx": -6.701,
+      "Posy": 2.206,
+      "Posz": -9.71,
+      "Dir": 0,
+      "Desttype": 0,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81518,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99901,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986961
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99929
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99902
+    },
+    {
+      "Id": 99902,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80002,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99901
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99905,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986957
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99931
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99906
+    },
+    {
+      "Id": 99906,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80004,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99905
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99907,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986955
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99932
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99908
+    },
+    {
+      "Id": 99908,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80005,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99907
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99909,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986953
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99933
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99910
+    },
+    {
+      "Id": 99910,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80006,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99909
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99911,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986930
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99934
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99912
+    },
+    {
+      "Id": 99912,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99911
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99913,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986928
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99935
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99914
+    },
+    {
+      "Id": 99914,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99913
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99915,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986926
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99936
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99916
+    },
+    {
+      "Id": 99916,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80010,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99915
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99917,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986924
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99937
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99918
+    },
+    {
+      "Id": 99918,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80012,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99917
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99919,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986922
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99938
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99920
+    },
+    {
+      "Id": 99920,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80013,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99919
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99921,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986899
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99939
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99922
+    },
+    {
+      "Id": 99922,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99921
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99923,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780004,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99905
+      ],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99924,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780005,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99907
+      ],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99925,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780006,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99909
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99926,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99911
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99927,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99913
+      ],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99928,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780010,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99915
+      ],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99929,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80002,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99931,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80004,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99932,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80005,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99933,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80006,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99934,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99935,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99936,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80010,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99937,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80012,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99938,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80013,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99939,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99940,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986838
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99941
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99942
+    },
+    {
+      "Id": 99941,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99942,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80030,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99940
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99943,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986835
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99944
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99945
+    },
+    {
+      "Id": 99944,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80031,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99945,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80031,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99943
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99946,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": -1775986832
+      },
+      "Sceneid": 2,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99947
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 0,
+      "Initcamdir": 180,
+      "Galaxyid": [],
+      "Linkpoint": 99948
+    },
+    {
+      "Id": 99947,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80032,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99948,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 80032,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99946
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99949,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780009,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99950,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780009,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99943
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99951,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780015,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99952,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780015,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99940
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99953,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99954,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 1,
+      "Destlist": [
+        99946
+      ],
+      "Isdefaultspawnpoint": 0,
+      "Pointentityconfigid": 81569,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99960,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99964,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980004,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99965,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980005,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99966,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980006,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99967,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980007,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99968,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980008,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99969,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980009,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99970,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980010,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99971,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980011,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99972,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980012,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99973,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980013,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99974,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980014,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99975,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 980015,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    },
+    {
+      "Id": 99976,
+      "TextidTransporttext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sceneid": 780006,
+      "Posx": 0,
+      "Posy": 0,
+      "Posz": 0,
+      "Dir": 0,
+      "Desttype": 4,
+      "Destlist": [],
+      "Isdefaultspawnpoint": 1,
+      "Pointentityconfigid": 81500,
+      "Initcamdir": 0,
+      "Galaxyid": [],
+      "Linkpoint": 0
+    }
+  ]
+}

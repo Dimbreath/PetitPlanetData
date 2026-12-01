@@ -1,0 +1,95 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 4
+    },
+    {
+      "Npcid": 12,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1005,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1008,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 4
+    },
+    {
+      "Npcid": 1009,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 4
+    },
+    {
+      "Npcid": 1010,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 3,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1011,
+      "Actionrange": 0.8,
+      "Persistence": 4,
+      "Frequency": 2,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1013,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1015,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1017,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 4,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1018,
+      "Actionrange": 0.8,
+      "Persistence": 2,
+      "Frequency": 2,
+      "Dispersion": 4
+    },
+    {
+      "Npcid": 1019,
+      "Actionrange": 0.8,
+      "Persistence": 5,
+      "Frequency": 1,
+      "Dispersion": 2
+    },
+    {
+      "Npcid": 1020,
+      "Actionrange": 0.8,
+      "Persistence": 3,
+      "Frequency": 3,
+      "Dispersion": 5
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 101,
+      "TextidMailtitle": {
+        "A558629AC86B2EC8": 1459530725
+      },
+      "TextidMailcontent": {
+        "A558629AC86B2EC8": 1264129798
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": -171627945
+      },
+      "Expirationtime": 1,
+      "Rewardpool": 999921
+    }
+  ]
+}

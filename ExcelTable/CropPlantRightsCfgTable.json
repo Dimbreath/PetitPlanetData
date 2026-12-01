@@ -1,0 +1,244 @@
+{
+  "Rows": [
+    {
+      "Id": 101,
+      "Rightstext": "CropPlantRights_CropTag2",
+      "Contentidlist": null,
+      "Contenttaglist": "异形果苗,巨型果苗",
+      "Contentparam": null,
+      "Rightsjumpguide": "6,3,1",
+      "Guidewindowlinkid": 13,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_6"
+    },
+    {
+      "Id": 102,
+      "Rightstext": "CropPlantRights_Seed2",
+      "Contentidlist": "120025,120080",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 103,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "15,20",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 201,
+      "Rightstext": "CropPlantRights_Seed2",
+      "Contentidlist": "30212,30213",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 202,
+      "Rightstext": "CropPlantRights_Fertilizer1",
+      "Contentidlist": "20080",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": "6,10,1",
+      "Guidewindowlinkid": 12,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_2"
+    },
+    {
+      "Id": 203,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "20,25",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 301,
+      "Rightstext": "CropPlantRights_Seed3",
+      "Contentidlist": "120038,120136,120052",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 302,
+      "Rightstext": "CropPlantRights_Fertilizer1",
+      "Contentidlist": "20081",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": "6,10,1",
+      "Guidewindowlinkid": 12,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_2"
+    },
+    {
+      "Id": 303,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "25,30",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 401,
+      "Rightstext": "CropPlantRights_Seed2",
+      "Contentidlist": "120006,120094",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 402,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "30,35",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 501,
+      "Rightstext": "CropPlantRights_Seed2",
+      "Contentidlist": "120066,120150",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 502,
+      "Rightstext": "CropPlantRights_Fertilizer1",
+      "Contentidlist": "20082",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": "6,10,1",
+      "Guidewindowlinkid": 12,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_2"
+    },
+    {
+      "Id": 503,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "35,40",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 601,
+      "Rightstext": "CropPlantRights_CropTag1",
+      "Contentidlist": null,
+      "Contenttaglist": "奇特果苗",
+      "Contentparam": null,
+      "Rightsjumpguide": "6,5,1",
+      "Guidewindowlinkid": 14,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_6"
+    },
+    {
+      "Id": 602,
+      "Rightstext": "CropPlantRights_Seed2",
+      "Contentidlist": "120122,120108",
+      "Contenttaglist": null,
+      "Contentparam": null,
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_1"
+    },
+    {
+      "Id": 603,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "40,45",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 701,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "45,50",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 801,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "50,55",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 901,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "55,60",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 1001,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "60,65",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 1101,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "65,70",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    },
+    {
+      "Id": 1201,
+      "Rightstext": "CropPlantRights_CropTag1",
+      "Contentidlist": null,
+      "Contenttaglist": "变异奇特果苗",
+      "Contentparam": null,
+      "Rightsjumpguide": "6,16,1",
+      "Guidewindowlinkid": 15,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_6"
+    },
+    {
+      "Id": 1202,
+      "Rightstext": "CropPlantRights_FertilizerNum",
+      "Contentidlist": null,
+      "Contenttaglist": null,
+      "Contentparam": "70,75",
+      "Rightsjumpguide": null,
+      "Guidewindowlinkid": 0,
+      "Rightsicon": "UISprite/Load/CropGrowth/Icon_CropGrowth_5"
+    }
+  ]
+}

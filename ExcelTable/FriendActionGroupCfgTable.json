@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Actiongroupid": 1,
+      "Actionname": "默认坐着",
+      "Actionid": 1,
+      "Looplimit": 6
+    },
+    {
+      "Actiongroupid": 1,
+      "Actionname": "坐着拖脸",
+      "Actionid": 2,
+      "Looplimit": 4
+    }
+  ]
+}

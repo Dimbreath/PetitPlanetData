@@ -1,0 +1,104 @@
+{
+  "Rows": [
+    {
+      "Requirementid": 1,
+      "Requirementtextid": "Habitat_RangeLimit",
+      "Requirementtype": 1,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptoguidemoduleid": 7,
+      "Jumptoguidegroupid": 103
+    },
+    {
+      "Requirementid": 2,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058128
+      },
+      "Jumptoguidemoduleid": 7,
+      "Jumptoguidegroupid": 104
+    },
+    {
+      "Requirementid": 3,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058127
+      },
+      "Jumptoguidemoduleid": 0,
+      "Jumptoguidegroupid": 0
+    },
+    {
+      "Requirementid": 4,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058126
+      },
+      "Jumptoguidemoduleid": 0,
+      "Jumptoguidegroupid": 0
+    },
+    {
+      "Requirementid": 5,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058125
+      },
+      "Jumptoguidemoduleid": 0,
+      "Jumptoguidegroupid": 0
+    },
+    {
+      "Requirementid": 6,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058124
+      },
+      "Jumptoguidemoduleid": 7,
+      "Jumptoguidegroupid": 104
+    },
+    {
+      "Requirementid": 7,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058123
+      },
+      "Jumptoguidemoduleid": 0,
+      "Jumptoguidegroupid": 0
+    },
+    {
+      "Requirementid": 8,
+      "Requirementtextid": null,
+      "Requirementtype": 2,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058122
+      },
+      "Jumptoguidemoduleid": 0,
+      "Jumptoguidegroupid": 0
+    },
+    {
+      "Requirementid": 9,
+      "Requirementtextid": null,
+      "Requirementtype": 1,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -1591058121
+      },
+      "Jumptoguidemoduleid": 7,
+      "Jumptoguidegroupid": 101
+    },
+    {
+      "Requirementid": 10,
+      "Requirementtextid": null,
+      "Requirementtype": 1,
+      "TextidRequirementdesc": {
+        "A558629AC86B2EC8": -2078161695
+      },
+      "Jumptoguidemoduleid": 7,
+      "Jumptoguidegroupid": 101
+    }
+  ]
+}

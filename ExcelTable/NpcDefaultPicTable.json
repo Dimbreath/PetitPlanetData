@@ -1,0 +1,48 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_11"
+    },
+    {
+      "Npcid": 12,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_12"
+    },
+    {
+      "Npcid": 1008,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1008"
+    },
+    {
+      "Npcid": 1009,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1009"
+    },
+    {
+      "Npcid": 1010,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1010"
+    },
+    {
+      "Npcid": 1011,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1011"
+    },
+    {
+      "Npcid": 1013,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1013"
+    },
+    {
+      "Npcid": 1015,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1015"
+    },
+    {
+      "Npcid": 1017,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1017"
+    },
+    {
+      "Npcid": 1018,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1018"
+    },
+    {
+      "Npcid": 1019,
+      "Defaultpicpath": "UISprite/Load/BigPic/NpcHousePic/NPC_decor_1019"
+    }
+  ]
+}

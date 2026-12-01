@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Npcid": 0,
+      "Favorlevel": 99,
+      "Gamepoolid": 1
+    },
+    {
+      "Npcid": 3,
+      "Favorlevel": 99,
+      "Gamepoolid": 2
+    },
+    {
+      "Npcid": 5,
+      "Favorlevel": 99,
+      "Gamepoolid": 2
+    },
+    {
+      "Npcid": 1007,
+      "Favorlevel": 99,
+      "Gamepoolid": 2
+    }
+  ]
+}

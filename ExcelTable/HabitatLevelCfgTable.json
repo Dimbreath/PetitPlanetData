@@ -1,0 +1,164 @@
+{
+  "Rows": [
+    {
+      "Level": 1,
+      "Experience": 0,
+      "Rewardpoolid": [],
+      "Diyblueprintslotnum": 0,
+      "Copyblueprintslotnum": 0,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852535
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873719
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663873
+      }
+    },
+    {
+      "Level": 2,
+      "Experience": 2,
+      "Rewardpoolid": [
+        10046
+      ],
+      "Diyblueprintslotnum": 0,
+      "Copyblueprintslotnum": 0,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852534
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873718
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663874
+      }
+    },
+    {
+      "Level": 3,
+      "Experience": 3,
+      "Rewardpoolid": [
+        10047
+      ],
+      "Diyblueprintslotnum": 0,
+      "Copyblueprintslotnum": 0,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852533
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873717
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663875
+      }
+    },
+    {
+      "Level": 4,
+      "Experience": 5,
+      "Rewardpoolid": [
+        10048
+      ],
+      "Diyblueprintslotnum": 0,
+      "Copyblueprintslotnum": 0,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852532
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873716
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663876
+      }
+    },
+    {
+      "Level": 5,
+      "Experience": 5,
+      "Rewardpoolid": [
+        10049
+      ],
+      "Diyblueprintslotnum": 30,
+      "Copyblueprintslotnum": 30,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852531
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873715
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663877
+      }
+    },
+    {
+      "Level": 6,
+      "Experience": 10,
+      "Rewardpoolid": [
+        10050
+      ],
+      "Diyblueprintslotnum": 30,
+      "Copyblueprintslotnum": 30,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852530
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873714
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663878
+      }
+    },
+    {
+      "Level": 7,
+      "Experience": 10,
+      "Rewardpoolid": [
+        10081
+      ],
+      "Diyblueprintslotnum": 40,
+      "Copyblueprintslotnum": 40,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852529
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873713
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663879
+      }
+    },
+    {
+      "Level": 8,
+      "Experience": 10,
+      "Rewardpoolid": [
+        10082
+      ],
+      "Diyblueprintslotnum": 45,
+      "Copyblueprintslotnum": 45,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852528
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873712
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663880
+      }
+    },
+    {
+      "Level": 9,
+      "Experience": 10,
+      "Rewardpoolid": [
+        10083
+      ],
+      "Diyblueprintslotnum": 50,
+      "Copyblueprintslotnum": 50,
+      "TextidLevelname": {
+        "A558629AC86B2EC8": -616852527
+      },
+      "TextidLeveldescribe": {
+        "A558629AC86B2EC8": -676873711
+      },
+      "TextidLeveldescribetips": {
+        "A558629AC86B2EC8": 282663881
+      }
+    }
+  ]
+}

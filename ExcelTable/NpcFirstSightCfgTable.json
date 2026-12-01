@@ -1,0 +1,137 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30244
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 12,
+      "Selectld": 13,
+      "Rewardldlist": [
+        30239
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 12,
+      "Selectld": 14,
+      "Rewardldlist": [
+        30240
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 12,
+      "Selectld": 23,
+      "Rewardldlist": [
+        30241
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 12,
+      "Selectld": 24,
+      "Rewardldlist": [
+        30242
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1008,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30224
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1009,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30011
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1011,
+      "Selectld": 0,
+      "Rewardldlist": [
+        90000,
+        30243
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1013,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30236
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1017,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30235
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1018,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30196
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    },
+    {
+      "Npcid": 1019,
+      "Selectld": 0,
+      "Rewardldlist": [
+        30207
+      ],
+      "Itemld": 0,
+      "Itemnum": 0,
+      "Poolid": 0,
+      "Poolid2": 0
+    }
+  ]
+}

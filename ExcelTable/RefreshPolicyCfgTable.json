@@ -1,0 +1,76 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Desc": "每天6点刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "21600"
+    },
+    {
+      "Id": 2,
+      "Desc": "每周一、周五6点刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_WEEKLY",
+      "Paramslist": "21600;367200"
+    },
+    {
+      "Id": 3,
+      "Desc": "立即刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_INSTANT",
+      "Paramslist": null
+    },
+    {
+      "Id": 4,
+      "Desc": "玩家游戏内生日0点刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_GAME_BIRTHDAY",
+      "Paramslist": null
+    },
+    {
+      "Id": 5,
+      "Desc": "每周一6点刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_WEEKLY",
+      "Paramslist": "21600"
+    },
+    {
+      "Id": 1000,
+      "Desc": "每日6点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "21600"
+    },
+    {
+      "Id": 1001,
+      "Desc": "每日10点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "36000"
+    },
+    {
+      "Id": 1002,
+      "Desc": "每日16点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "57600"
+    },
+    {
+      "Id": 1003,
+      "Desc": "每日18点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "64800"
+    },
+    {
+      "Id": 1004,
+      "Desc": "每日22点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "79200"
+    },
+    {
+      "Id": 1005,
+      "Desc": "每日0点",
+      "Typestr": "REFRESH_POLICY_TYPE_DAILY",
+      "Paramslist": "0"
+    },
+    {
+      "Id": 999999,
+      "Desc": "永不刷新",
+      "Typestr": "REFRESH_POLICY_TYPE_NEVER",
+      "Paramslist": null
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "Rows": [
+    {
+      "Entityid": 10750,
+      "Seasonid": 0,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10750,
+      "Seasonid": 1,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10750,
+      "Seasonid": 2,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10751,
+      "Seasonid": 0,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10751,
+      "Seasonid": 1,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10751,
+      "Seasonid": 2,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10752,
+      "Seasonid": 0,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10752,
+      "Seasonid": 1,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Entityid": 10752,
+      "Seasonid": 2,
+      "Prefabpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Gameversionbegin": "0.94",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    }
+  ]
+}

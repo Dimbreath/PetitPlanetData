@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Condition": "E_RECOMMEND_TYPE_INTERACT_IN_3_DAY",
+      "Conditionweight": 2
+    },
+    {
+      "Id": 2,
+      "Condition": "E_RECOMMEND_TYPE_INTERACT_IN_1_DAY",
+      "Conditionweight": 3
+    },
+    {
+      "Id": 3,
+      "Condition": "E_RECOMMEND_TYPE_LOGIN_TODAY",
+      "Conditionweight": 3
+    },
+    {
+      "Id": 4,
+      "Condition": "E_RECOMMEND_TYPE_LOGIN_LAST_DAY",
+      "Conditionweight": 2
+    },
+    {
+      "Id": 5,
+      "Condition": "E_RECOMMEND_TYPE_NO_FRIEND",
+      "Conditionweight": 5
+    },
+    {
+      "Id": 6,
+      "Condition": "E_RECOMMEND_TYPE_OUT_OF_BLACKLIST",
+      "Conditionweight": 5
+    },
+    {
+      "Id": 7,
+      "Condition": "E_RECOMMEND_TYPE_ONLINE",
+      "Conditionweight": 5
+    }
+  ]
+}

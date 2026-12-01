@@ -1,0 +1,74 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Level": 1,
+      "Score": 0,
+      "TextidDes": {
+        "A558629AC86B2EC8": 1499513944
+      },
+      "Letter": 0,
+      "GarlandId": 25044,
+      "Houseserverid": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Score": 350,
+      "TextidDes": {
+        "A558629AC86B2EC8": 1499513945
+      },
+      "Letter": 0,
+      "GarlandId": 25045,
+      "Houseserverid": 103,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 1604106371
+      }
+    },
+    {
+      "Id": 1,
+      "Level": 3,
+      "Score": 600,
+      "TextidDes": {
+        "A558629AC86B2EC8": 1499513946
+      },
+      "Letter": 0,
+      "GarlandId": 25046,
+      "Houseserverid": 104,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 1604106372
+      }
+    },
+    {
+      "Id": 1,
+      "Level": 4,
+      "Score": 1000,
+      "TextidDes": {
+        "A558629AC86B2EC8": 1499513947
+      },
+      "Letter": 0,
+      "GarlandId": 25047,
+      "Houseserverid": 105,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 1604106373
+      }
+    },
+    {
+      "Id": 1,
+      "Level": 5,
+      "Score": 1500,
+      "TextidDes": {
+        "A558629AC86B2EC8": 1499513948
+      },
+      "Letter": 0,
+      "GarlandId": 25048,
+      "Houseserverid": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Priority": 1,
+      "Activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 5003 } } } ] } }",
+      "Deactiveconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
+      "Changelist": [
+        90001
+      ],
+      "Changelistshare": true
+    },
+    {
+      "Id": 2,
+      "Priority": 1,
+      "Activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"isNot\": true, \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
+      "Deactiveconditionstr": "{ \"childList\": { \"operator\": \"LOGIC_OPERATOR_OR\", \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
+      "Changelist": [
+        40003,
+        40005
+      ],
+      "Changelistshare": false
+    },
+    {
+      "Id": 3,
+      "Priority": 1,
+      "Activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
+      "Deactiveconditionstr": "{ \"childList\": { \"operator\": \"LOGIC_OPERATOR_OR\", \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"npcSpecialActivityEnabled\": { \"npcCfgId\": 1018, \"activityId\": 3 } } }, { \"leaf\": { \"isNot\": true, \"npcWeedingBoxHasGrass\": { \"npcCfgId\": 1018 } } } ] } }",
+      "Changelist": [
+        40004,
+        40006
+      ],
+      "Changelistshare": false
+    },
+    {
+      "Id": 4,
+      "Priority": 1,
+      "Activeconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"isNot\": true, \"conditionImpossible\": { } } } ] } }",
+      "Deactiveconditionstr": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"conditionImpossible\": { } } } ] } }",
+      "Changelist": [
+        29000
+      ],
+      "Changelistshare": true
+    }
+  ]
+}

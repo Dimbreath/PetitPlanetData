@@ -1,0 +1,436 @@
+{
+  "Rows": [
+    {
+      "Id": 11,
+      "TextidTopica": {
+        "A558629AC86B2EC8": 749066788
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": 749096579
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": 749126370
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": 749156161
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": 749185952
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": 749215743
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": 749245534
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": 749275325
+      }
+    },
+    {
+      "Id": 12,
+      "TextidTopica": {
+        "A558629AC86B2EC8": 749066789
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": 749096580
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": 749126371
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": 749156162
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": 749185953
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": 749215744
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": 749245535
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": 749275326
+      }
+    },
+    {
+      "Id": 1002,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321883
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692732
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063581
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434430
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805279
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176128
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546977
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917826
+      }
+    },
+    {
+      "Id": 1003,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321882
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692731
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063580
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434429
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805278
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176127
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546976
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917825
+      }
+    },
+    {
+      "Id": 1004,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321881
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692730
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063579
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434428
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805277
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176126
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546975
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917824
+      }
+    },
+    {
+      "Id": 1005,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321880
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692729
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063578
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434427
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805276
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176125
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546974
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917823
+      }
+    },
+    {
+      "Id": 1008,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321877
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692726
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063575
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434424
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805273
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176122
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546971
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917820
+      }
+    },
+    {
+      "Id": 1009,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321876
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692725
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063574
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434423
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805272
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176121
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546970
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917819
+      }
+    },
+    {
+      "Id": 1010,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321854
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692703
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063552
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434401
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805250
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176099
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546948
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917797
+      }
+    },
+    {
+      "Id": 1011,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321853
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692702
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063551
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434400
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805249
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176098
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546947
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917796
+      }
+    },
+    {
+      "Id": 1012,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321852
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692701
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063550
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434399
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805248
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176097
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546946
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917795
+      }
+    },
+    {
+      "Id": 1013,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321851
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692700
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063549
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434398
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805247
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176096
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546945
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917794
+      }
+    },
+    {
+      "Id": 1015,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321849
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692698
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063547
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434396
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805245
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176094
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546943
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917792
+      }
+    },
+    {
+      "Id": 1017,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321847
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692696
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063545
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434394
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805243
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176092
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546941
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917790
+      }
+    },
+    {
+      "Id": 1018,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321846
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692695
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063544
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434393
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805242
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176091
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546940
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917789
+      }
+    },
+    {
+      "Id": 1019,
+      "TextidTopica": {
+        "A558629AC86B2EC8": -1701321845
+      },
+      "TextidTopicb": {
+        "A558629AC86B2EC8": -1672692694
+      },
+      "TextidTopicc": {
+        "A558629AC86B2EC8": -1644063543
+      },
+      "TextidTopicd": {
+        "A558629AC86B2EC8": -1615434392
+      },
+      "TextidTopice": {
+        "A558629AC86B2EC8": -1586805241
+      },
+      "TextidTopicf": {
+        "A558629AC86B2EC8": -1558176090
+      },
+      "TextidTopicg": {
+        "A558629AC86B2EC8": -1529546939
+      },
+      "TextidTopich": {
+        "A558629AC86B2EC8": -1500917788
+      }
+    }
+  ]
+}

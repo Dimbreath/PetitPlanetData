@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Triggerid": 0,
+      "Triggermax": 2,
+      "Triggercd": 0
+    },
+    {
+      "Triggerid": 1,
+      "Triggermax": 1,
+      "Triggercd": 1800
+    },
+    {
+      "Triggerid": 2,
+      "Triggermax": 1,
+      "Triggercd": 1200
+    },
+    {
+      "Triggerid": 3,
+      "Triggermax": 1,
+      "Triggercd": 10800
+    },
+    {
+      "Triggerid": 4,
+      "Triggermax": 1,
+      "Triggercd": 0
+    },
+    {
+      "Triggerid": 5,
+      "Triggermax": 99,
+      "Triggercd": 0
+    }
+  ]
+}

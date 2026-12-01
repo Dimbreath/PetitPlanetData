@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "后带_上",
+      "Hairvariantpostfix": "hair_B"
+    },
+    {
+      "Id": 2,
+      "Name": "右带",
+      "Hairvariantpostfix": "hair_R"
+    },
+    {
+      "Id": 3,
+      "Name": "发箍，耳机",
+      "Hairvariantpostfix": "hair_Fagu"
+    },
+    {
+      "Id": 4,
+      "Name": "帽子",
+      "Hairvariantpostfix": "hair_Maozi"
+    },
+    {
+      "Id": 5,
+      "Name": "头环",
+      "Hairvariantpostfix": "hair_Touhuan"
+    },
+    {
+      "Id": 6,
+      "Name": "头盔",
+      "Hairvariantpostfix": "hair_Toukui"
+    }
+  ]
+}

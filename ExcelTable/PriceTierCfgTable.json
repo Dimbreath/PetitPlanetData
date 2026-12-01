@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tier": "Tier_1",
+      "Vippoints": 60
+    },
+    {
+      "Id": 2,
+      "Tier": "Tier_5",
+      "Vippoints": 300
+    },
+    {
+      "Id": 3,
+      "Tier": "Tier_15",
+      "Vippoints": 980
+    },
+    {
+      "Id": 4,
+      "Tier": "Tier_30",
+      "Vippoints": 1980
+    },
+    {
+      "Id": 5,
+      "Tier": "Tier_50",
+      "Vippoints": 3280
+    },
+    {
+      "Id": 6,
+      "Tier": "Tier_60",
+      "Vippoints": 6480
+    },
+    {
+      "Id": 7,
+      "Tier": "Test_Tier_1",
+      "Vippoints": 1
+    }
+  ]
+}

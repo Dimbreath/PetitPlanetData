@@ -1,0 +1,17 @@
+{
+  "Rows": [
+    {
+      "Npcid": 12,
+      "Behaviorlist": [
+        1,
+        2
+      ]
+    },
+    {
+      "Npcid": 1010,
+      "Behaviorlist": [
+        4
+      ]
+    }
+  ]
+}

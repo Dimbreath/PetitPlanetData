@@ -1,0 +1,31 @@
+{
+  "Rows": [
+    {
+      "Entityid": 2076,
+      "TextidName": {
+        "A558629AC86B2EC8": 300398354
+      },
+      "Size": 3,
+      "Salesize": 3,
+      "Exchangeiconpath": "UISprite/Load/SaleBox/Icon_Salebox_lv_03.png"
+    },
+    {
+      "Entityid": 2077,
+      "TextidName": {
+        "A558629AC86B2EC8": 300398355
+      },
+      "Size": 2,
+      "Salesize": 2,
+      "Exchangeiconpath": "UISprite/Load/SaleBox/Icon_Salebox_lv_02.png"
+    },
+    {
+      "Entityid": 2078,
+      "TextidName": {
+        "A558629AC86B2EC8": 300398356
+      },
+      "Size": 1,
+      "Salesize": 1,
+      "Exchangeiconpath": "UISprite/Load/SaleBox/Icon_Salebox_lv_01.png"
+    }
+  ]
+}

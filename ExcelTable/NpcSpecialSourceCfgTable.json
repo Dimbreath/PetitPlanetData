@@ -1,0 +1,74 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Coupleoutfitsid": 61569,
+      "Cookrecipeid": 2110326,
+      "Reactionid": 0,
+      "Npcatlname": null
+    },
+    {
+      "Npcid": 12,
+      "Coupleoutfitsid": 60427,
+      "Cookrecipeid": 2110322,
+      "Reactionid": 8,
+      "Npcatlname": "Reaction_Celebrate"
+    },
+    {
+      "Npcid": 1008,
+      "Coupleoutfitsid": 60429,
+      "Cookrecipeid": 2110058,
+      "Reactionid": 5,
+      "Npcatlname": "Reaction_Dance1"
+    },
+    {
+      "Npcid": 1009,
+      "Coupleoutfitsid": 60431,
+      "Cookrecipeid": 2110057,
+      "Reactionid": 4,
+      "Npcatlname": "Reaction_Pose1"
+    },
+    {
+      "Npcid": 1010,
+      "Coupleoutfitsid": 60428,
+      "Cookrecipeid": 2110056,
+      "Reactionid": 2,
+      "Npcatlname": "Reaction_Clap"
+    },
+    {
+      "Npcid": 1011,
+      "Coupleoutfitsid": 60430,
+      "Cookrecipeid": 2110059,
+      "Reactionid": 3,
+      "Npcatlname": "Reaction_Upset"
+    },
+    {
+      "Npcid": 1013,
+      "Coupleoutfitsid": 60646,
+      "Cookrecipeid": 2110321,
+      "Reactionid": 5,
+      "Npcatlname": "Reaction_Dance1"
+    },
+    {
+      "Npcid": 1017,
+      "Coupleoutfitsid": 60647,
+      "Cookrecipeid": 2110068,
+      "Reactionid": 0,
+      "Npcatlname": null
+    },
+    {
+      "Npcid": 1018,
+      "Coupleoutfitsid": 61570,
+      "Cookrecipeid": 2110323,
+      "Reactionid": 0,
+      "Npcatlname": null
+    },
+    {
+      "Npcid": 1019,
+      "Coupleoutfitsid": 61571,
+      "Cookrecipeid": 2110075,
+      "Reactionid": 0,
+      "Npcatlname": null
+    }
+  ]
+}

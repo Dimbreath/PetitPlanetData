@@ -1,0 +1,10 @@
+{
+  "Rows": [
+    {
+      "Carid": 1,
+      "Carassetpath": "Entity/GameplayEntity/8_StarSea/Car/Car_Dock",
+      "Costidcountlist": "200003:1",
+      "Carprice": 1000
+    }
+  ]
+}

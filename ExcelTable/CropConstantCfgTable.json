@@ -1,0 +1,12 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Mainlandmaxcropnum": 35,
+      "Insectrandompoolid": 1136,
+      "Nineboxinsectlimit": 1,
+      "Extraalienweightlimitperstage": 75,
+      "Ugcgridstyleidafterremove": 13
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Srcgroundtype": "草地",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 2,
+      "Srcgroundtype": "沙地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 3,
+      "Srcgroundtype": "土地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 4,
+      "Srcgroundtype": "木板表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 5,
+      "Srcgroundtype": "瓷砖表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 6,
+      "Srcgroundtype": "地毯表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 7,
+      "Srcgroundtype": "水泥表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 8,
+      "Srcgroundtype": "金属表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 9,
+      "Srcgroundtype": "岩石表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "LightRain"
+    },
+    {
+      "Id": 10,
+      "Srcgroundtype": "草地",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 10,
+      "Srcgroundtype": "草地",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 11,
+      "Srcgroundtype": "沙地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 11,
+      "Srcgroundtype": "沙地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 12,
+      "Srcgroundtype": "土地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 12,
+      "Srcgroundtype": "土地",
+      "Dstgroundtype": "雨天土地表面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 13,
+      "Srcgroundtype": "木板表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 13,
+      "Srcgroundtype": "木板表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 14,
+      "Srcgroundtype": "瓷砖表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 14,
+      "Srcgroundtype": "瓷砖表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 15,
+      "Srcgroundtype": "地毯表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 15,
+      "Srcgroundtype": "地毯表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 16,
+      "Srcgroundtype": "水泥表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 16,
+      "Srcgroundtype": "水泥表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 17,
+      "Srcgroundtype": "金属表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 17,
+      "Srcgroundtype": "金属表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    },
+    {
+      "Id": 18,
+      "Srcgroundtype": "岩石表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "MiddleRain"
+    },
+    {
+      "Id": 18,
+      "Srcgroundtype": "岩石表面",
+      "Dstgroundtype": "雨天路面",
+      "Convertreason": 0,
+      "Convertparam": "HeavyRain"
+    }
+  ]
+}

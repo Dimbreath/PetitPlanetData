@@ -1,0 +1,1084 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,78",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1340,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "917,1340",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "705,917",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "141,705",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 1,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "969,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 1,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "663,969",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 1,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,141",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 1,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "102,510",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 1,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,102",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreD_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 1,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "741,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 1,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "507,741",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 1,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "390,507",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 1,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "78,390",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 1,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "510,663",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 2,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "917,1340",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 2,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1824,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 2,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1248,1824",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 2,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "960,1248",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 2,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "192,960",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 2,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1340,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 2,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "705,917",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 2,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,192",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 2,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,141",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreD_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 2,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "912,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 2,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "624,912",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 2,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "480,624",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 2,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "96,480",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 2,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,96",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 2,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "141,705",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 3,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1368,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 3,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "936,1368",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 3,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "720,936",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 3,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "144,720",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 3,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,144",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 3,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1197,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 3,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "819,1197",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 3,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "630,819",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 3,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,126",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreD_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 3,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "855,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 3,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "585,855",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 3,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "450,585",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 3,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "90,450",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 3,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,90",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 3,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "126,630",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 4,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "936,1368",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 4,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1190,1739",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 4,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "915,1190",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 4,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "183,915",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 4,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,183",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 4,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1368,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 4,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "720,936",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 4,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1739,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 4,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,144",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreD_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 4,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1026,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 4,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "702,1026",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 4,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "540,702",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 4,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "108,540",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 4,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,108",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 4,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "144,720",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 5,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "2109,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 5,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1443,2109",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 5,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "1110,1443",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 5,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "222,1110",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 5,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,222",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 5,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1539,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 5,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1053,1539",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 5,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "810,1053",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 5,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "162,810",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 5,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,162",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreD_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 5,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1026,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 5,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "702,1026",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 5,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "540,702",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreA_enc",
+      "Rewardid": 1156
+    },
+    {
+      "Id": 5,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "108,540",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreB_enc",
+      "Rewardid": 1157
+    },
+    {
+      "Id": 5,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,108",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreC_enc",
+      "Rewardid": 1158
+    },
+    {
+      "Id": 6,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1170,1710",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "900,1170",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1710,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,180",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1539,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1053,1539",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "810,1053",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "180,900",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,162",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "998,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "683,998",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "525,683",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "105,525",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,105",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 6,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "162,810",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "2252,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1541,2252",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "1185,1541",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,237",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1653,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1131,1653",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "870,1131",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "237,1185",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,174",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1026,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "702,1026",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "540,702",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "108,540",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,108",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 7,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "174,870",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 2,
+      "Index": 3,
+      "Name": "B",
+      "Point": "990,1287",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 2,
+      "Index": 2,
+      "Name": "C",
+      "Point": "198,990",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 2,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,198",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 1,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1425,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 1,
+      "Index": 4,
+      "Name": "A",
+      "Point": "975,1425",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 1,
+      "Index": 3,
+      "Name": "B",
+      "Point": "750,975",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 0,
+      "Index": 4,
+      "Name": "A",
+      "Point": "780,1140",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 1,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,150",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 0,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1140,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 0,
+      "Index": 3,
+      "Name": "B",
+      "Point": "600,780",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 0,
+      "Index": 2,
+      "Name": "C",
+      "Point": "120,600",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 0,
+      "Index": 1,
+      "Name": "D",
+      "Point": "0,120",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 2,
+      "Index": 4,
+      "Name": "A",
+      "Point": "1287,1881",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 1,
+      "Index": 2,
+      "Name": "C",
+      "Point": "150,750",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    },
+    {
+      "Id": 8,
+      "Level": 2,
+      "Index": 5,
+      "Name": "S",
+      "Point": "1881,5000",
+      "Showvideo": "RhythmShow/RhythmShow_ScoreS_enc",
+      "Rewardid": 1155
+    }
+  ]
+}

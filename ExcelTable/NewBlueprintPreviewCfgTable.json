@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Param": "PREVIEW_MODEL_WIDTH_RATIO",
+      "Value": 0.7
+    },
+    {
+      "Id": 2,
+      "Param": "PREVIEW_FILL_RATIO",
+      "Value": 1
+    },
+    {
+      "Id": 3,
+      "Param": "PREVIEW_ASSUMED_HEIGHT_CELLS",
+      "Value": 2
+    },
+    {
+      "Id": 4,
+      "Param": "PREVIEW_BASE_YAW",
+      "Value": 180
+    }
+  ]
+}

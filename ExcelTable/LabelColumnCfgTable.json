@@ -1,0 +1,68 @@
+{
+  "Rows": [
+    {
+      "Labelemotion": 1,
+      "Labelicon": "UISprite/Load/LayerIcon/Icon_StarBay_Info_Like.png",
+      "TextidLabelname": {
+        "A558629AC86B2EC8": 1258776460
+      },
+      "TextidLabeltip1": {
+        "A558629AC86B2EC8": 1629001680
+      },
+      "TextidLabeltip2": {
+        "A558629AC86B2EC8": 1629002641
+      },
+      "TextidLabeltip3": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Labelemotion": 2,
+      "Labelicon": "UISprite/Load/LayerIcon/Icon_StarBay_Info_Favor.png",
+      "TextidLabelname": {
+        "A558629AC86B2EC8": 1258776461
+      },
+      "TextidLabeltip1": {
+        "A558629AC86B2EC8": 1629001681
+      },
+      "TextidLabeltip2": {
+        "A558629AC86B2EC8": 1629002642
+      },
+      "TextidLabeltip3": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Labelemotion": 4,
+      "Labelicon": "UISprite/Load/LayerIcon/Icon_StarBay_Info_Hate.png",
+      "TextidLabelname": {
+        "A558629AC86B2EC8": 1258776463
+      },
+      "TextidLabeltip1": {
+        "A558629AC86B2EC8": 1629001683
+      },
+      "TextidLabeltip2": {
+        "A558629AC86B2EC8": 1629002644
+      },
+      "TextidLabeltip3": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Labelemotion": 100,
+      "Labelicon": "UISprite/Load/LayerIcon/Icon_StarBay_Info_About.png",
+      "TextidLabelname": {
+        "A558629AC86B2EC8": -1496597876
+      },
+      "TextidLabeltip1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidLabeltip2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidLabeltip3": {
+        "A558629AC86B2EC8": 2104367314
+      }
+    }
+  ]
+}

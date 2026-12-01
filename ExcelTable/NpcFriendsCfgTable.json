@@ -1,0 +1,44 @@
+{
+  "Rows": [
+    {
+      "Npcid": 12,
+      "Friendsid": 1010
+    },
+    {
+      "Npcid": 1005,
+      "Friendsid": 12
+    },
+    {
+      "Npcid": 1008,
+      "Friendsid": 12
+    },
+    {
+      "Npcid": 1009,
+      "Friendsid": 1011
+    },
+    {
+      "Npcid": 1011,
+      "Friendsid": 1009
+    },
+    {
+      "Npcid": 1013,
+      "Friendsid": 1009
+    },
+    {
+      "Npcid": 1015,
+      "Friendsid": 1010
+    },
+    {
+      "Npcid": 1017,
+      "Friendsid": 1013
+    },
+    {
+      "Npcid": 1018,
+      "Friendsid": 1010
+    },
+    {
+      "Npcid": 1019,
+      "Friendsid": 1011
+    }
+  ]
+}

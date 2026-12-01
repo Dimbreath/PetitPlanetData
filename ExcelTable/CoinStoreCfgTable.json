@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Storegroupid": 104,
+      "Coinstoretime": 80007,
+      "Gameversionbegin": "0.95",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_006_f.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1095815799
+      },
+      "Pagetype": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 251994695
+      }
+    },
+    {
+      "Id": 2,
+      "Storegroupid": 105,
+      "Coinstoretime": 80001,
+      "Gameversionbegin": "0.95",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/TabIcon/Tab_Icon_Furniture_006_f.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1095815800
+      },
+      "Pagetype": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 251994696
+      }
+    },
+    {
+      "Id": 3,
+      "Storegroupid": 103,
+      "Coinstoretime": 80001,
+      "Gameversionbegin": "0.95",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/TabIcon/TabIcon_Gift.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1095815801
+      },
+      "Pagetype": 2,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 0
+      }
+    }
+  ]
+}

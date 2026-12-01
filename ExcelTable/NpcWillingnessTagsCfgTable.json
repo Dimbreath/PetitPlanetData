@@ -1,0 +1,32 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tagstring": "观察虫虫",
+      "Giftidtypelist": [
+        66
+      ],
+      "Giftgrantwillingness": 2,
+      "Isinterrupt": 0
+    },
+    {
+      "Id": 2,
+      "Tagstring": "钓鱼",
+      "Giftidtypelist": [
+        50,
+        57
+      ],
+      "Giftgrantwillingness": 2,
+      "Isinterrupt": 1
+    },
+    {
+      "Id": 3,
+      "Tagstring": "捕虫",
+      "Giftidtypelist": [
+        66
+      ],
+      "Giftgrantwillingness": 2,
+      "Isinterrupt": 1
+    }
+  ]
+}

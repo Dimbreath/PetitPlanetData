@@ -1,0 +1,305 @@
+{
+  "Rows": [
+    {
+      "Type": 1,
+      "Trackerid": 10000,
+      "Distance": 5,
+      "Distanceslow": 2,
+      "Threshold": 3000
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10015,
+      "Distance": 600,
+      "Distanceslow": 300,
+      "Threshold": 600
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10014,
+      "Distance": 100,
+      "Distanceslow": 2,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10013,
+      "Distance": 65,
+      "Distanceslow": 32,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10011,
+      "Distance": 10,
+      "Distanceslow": 5,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10010,
+      "Distance": 10,
+      "Distanceslow": 5,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10009,
+      "Distance": 1,
+      "Distanceslow": 0,
+      "Threshold": 2000
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10012,
+      "Distance": 10,
+      "Distanceslow": 5,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10006,
+      "Distance": 25,
+      "Distanceslow": 12,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10005,
+      "Distance": 10,
+      "Distanceslow": 5,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10004,
+      "Distance": 10,
+      "Distanceslow": 5,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10003,
+      "Distance": 90,
+      "Distanceslow": 45,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10002,
+      "Distance": 65,
+      "Distanceslow": 32,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10001,
+      "Distance": 65,
+      "Distanceslow": 32,
+      "Threshold": 500
+    },
+    {
+      "Type": 1,
+      "Trackerid": 10008,
+      "Distance": 1,
+      "Distanceslow": 0,
+      "Threshold": 2000
+    },
+    {
+      "Type": 2,
+      "Trackerid": 10016,
+      "Distance": 50,
+      "Distanceslow": 25,
+      "Threshold": 5000
+    },
+    {
+      "Type": 2,
+      "Trackerid": 10017,
+      "Distance": 50,
+      "Distanceslow": 25,
+      "Threshold": 500
+    },
+    {
+      "Type": 2,
+      "Trackerid": 10018,
+      "Distance": 450,
+      "Distanceslow": 0,
+      "Threshold": 450
+    },
+    {
+      "Type": 2,
+      "Trackerid": 10019,
+      "Distance": 150,
+      "Distanceslow": 0,
+      "Threshold": 500
+    },
+    {
+      "Type": 2,
+      "Trackerid": 10020,
+      "Distance": 450,
+      "Distanceslow": 0,
+      "Threshold": 450
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10047,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10049,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10048,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10046,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10043,
+      "Distance": 5,
+      "Distanceslow": 5,
+      "Threshold": 3000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10044,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10040,
+      "Distance": 750,
+      "Distanceslow": 0,
+      "Threshold": 3000
+    },
+    {
+      "Type": 3,
+      "Trackerid": 10045,
+      "Distance": 1000,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10038,
+      "Distance": 30,
+      "Distanceslow": 5,
+      "Threshold": 300
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10027,
+      "Distance": 150,
+      "Distanceslow": 0,
+      "Threshold": 300
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10026,
+      "Distance": 100,
+      "Distanceslow": 50,
+      "Threshold": 200
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10024,
+      "Distance": 25,
+      "Distanceslow": 0,
+      "Threshold": 500
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10023,
+      "Distance": 150,
+      "Distanceslow": 75,
+      "Threshold": 300
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10022,
+      "Distance": 600,
+      "Distanceslow": 120,
+      "Threshold": 600
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10025,
+      "Distance": 75,
+      "Distanceslow": 37,
+      "Threshold": 600
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10021,
+      "Distance": 600,
+      "Distanceslow": 120,
+      "Threshold": 600
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10037,
+      "Distance": 1000,
+      "Distanceslow": 200,
+      "Threshold": 5000
+    },
+    {
+      "Type": 4,
+      "Trackerid": 10028,
+      "Distance": 100,
+      "Distanceslow": 50,
+      "Threshold": 200
+    },
+    {
+      "Type": 5,
+      "Trackerid": 10039,
+      "Distance": 1,
+      "Distanceslow": 0,
+      "Threshold": 1000
+    },
+    {
+      "Type": 5,
+      "Trackerid": 10041,
+      "Distance": 250,
+      "Distanceslow": 100,
+      "Threshold": 10000
+    },
+    {
+      "Type": 5,
+      "Trackerid": 10007,
+      "Distance": 25,
+      "Distanceslow": 12,
+      "Threshold": 500
+    },
+    {
+      "Type": 5,
+      "Trackerid": 10036,
+      "Distance": 25,
+      "Distanceslow": 12,
+      "Threshold": 500
+    },
+    {
+      "Type": 5,
+      "Trackerid": 10042,
+      "Distance": 100,
+      "Distanceslow": 50,
+      "Threshold": 2000
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "Rows": [
+    {
+      "Groupid": 1,
+      "Step": 1,
+      "Interval": 2,
+      "Content": null,
+      "Camindex": 1,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 2,
+      "Interval": 1,
+      "Content": null,
+      "Camindex": 1,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 3,
+      "Interval": 2,
+      "Content": "再让我们看看侧面",
+      "Camindex": 2,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 4,
+      "Interval": 1,
+      "Content": "嗨呀嗨呀，\n装修效果，让我眼前一亮！\n那么，这一次的评分是：",
+      "Camindex": 2,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 5,
+      "Interval": 2,
+      "Content": "最后我们看看整体效果",
+      "Camindex": 3,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 6,
+      "Interval": 1,
+      "Content": "（讨论ing)",
+      "Camindex": 3,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 7,
+      "Interval": 2,
+      "Content": "嗨呀嗨呀，\n这次装修的似乎有些……出乎意料？\n那么，这一次的评分是：",
+      "Camindex": 4,
+      "Showscore": 0,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 8,
+      "Interval": 2,
+      "Content": null,
+      "Camindex": 4,
+      "Showscore": 1,
+      "Showresult": 0
+    },
+    {
+      "Groupid": 1,
+      "Step": 9,
+      "Interval": 2,
+      "Content": null,
+      "Camindex": 4,
+      "Showscore": 0,
+      "Showresult": 1
+    }
+  ]
+}

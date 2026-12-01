@@ -1,0 +1,49 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Newstype": 0,
+      "TextidNewstext": {
+        "A558629AC86B2EC8": -2137248523
+      },
+      "Newspriority": 1,
+      "Dailynewslimit": 999
+    },
+    {
+      "Id": 1002,
+      "Newstype": 0,
+      "TextidNewstext": {
+        "A558629AC86B2EC8": -2137248522
+      },
+      "Newspriority": 1,
+      "Dailynewslimit": 999
+    },
+    {
+      "Id": 1003,
+      "Newstype": 0,
+      "TextidNewstext": {
+        "A558629AC86B2EC8": -2137248521
+      },
+      "Newspriority": 1,
+      "Dailynewslimit": 999
+    },
+    {
+      "Id": 2001,
+      "Newstype": 1,
+      "TextidNewstext": {
+        "A558629AC86B2EC8": -2137218732
+      },
+      "Newspriority": 2,
+      "Dailynewslimit": 999
+    },
+    {
+      "Id": 2002,
+      "Newstype": 1,
+      "TextidNewstext": {
+        "A558629AC86B2EC8": -2137218731
+      },
+      "Newspriority": 2,
+      "Dailynewslimit": 999
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Alpha": 0.22,
+      "Rup": 0.07,
+      "Rdown": 0.018,
+      "B0": 0.22,
+      "Imax": 1,
+      "Lambda": 0,
+      "Sdelta": 0.55,
+      "Smin": 0.08,
+      "Rrec": 0.012,
+      "Pkeep": 0,
+      "Pdelta": 0.55
+    }
+  ]
+}

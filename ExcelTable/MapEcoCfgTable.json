@@ -1,0 +1,102 @@
+{
+  "Rows": [
+    {
+      "Id": 2,
+      "Itemid": 4,
+      "Type": 1,
+      "Name": "淡水",
+      "Initialamount": 50,
+      "Nowamount1": 0,
+      "Creatamount1": 0,
+      "Nowamount2": 0,
+      "Creatamount2": 0,
+      "Nowamount3": 0,
+      "Creatamount3": 0,
+      "Maxamount": 200
+    },
+    {
+      "Id": 2,
+      "Itemid": 6,
+      "Type": 1,
+      "Name": "海水",
+      "Initialamount": 50,
+      "Nowamount1": 0,
+      "Creatamount1": 0,
+      "Nowamount2": 0,
+      "Creatamount2": 0,
+      "Nowamount3": 0,
+      "Creatamount3": 0,
+      "Maxamount": 200
+    },
+    {
+      "Id": 2,
+      "Itemid": 7,
+      "Type": 1,
+      "Name": "沙滩",
+      "Initialamount": 10,
+      "Nowamount1": 0,
+      "Creatamount1": 0,
+      "Nowamount2": 0,
+      "Creatamount2": 0,
+      "Nowamount3": 0,
+      "Creatamount3": 0,
+      "Maxamount": 20
+    },
+    {
+      "Id": 2,
+      "Itemid": 10008,
+      "Type": 0,
+      "Name": "场景石块",
+      "Initialamount": 5,
+      "Nowamount1": 5,
+      "Creatamount1": 5,
+      "Nowamount2": 5,
+      "Creatamount2": 5,
+      "Nowamount3": 5,
+      "Creatamount3": 5,
+      "Maxamount": 5
+    },
+    {
+      "Id": 2,
+      "Itemid": 50000,
+      "Type": 0,
+      "Name": "杂草1",
+      "Initialamount": 55,
+      "Nowamount1": 0,
+      "Creatamount1": 4,
+      "Nowamount2": 0,
+      "Creatamount2": 3,
+      "Nowamount3": 0,
+      "Creatamount3": 2,
+      "Maxamount": 0
+    },
+    {
+      "Id": 2,
+      "Itemid": 50001,
+      "Type": 0,
+      "Name": "杂草2",
+      "Initialamount": 0,
+      "Nowamount1": 0,
+      "Creatamount1": 0,
+      "Nowamount2": 0,
+      "Creatamount2": 0,
+      "Nowamount3": 0,
+      "Creatamount3": 0,
+      "Maxamount": 0
+    },
+    {
+      "Id": 2,
+      "Itemid": 50002,
+      "Type": 0,
+      "Name": "杂草3",
+      "Initialamount": 0,
+      "Nowamount1": 100,
+      "Creatamount1": 0,
+      "Nowamount2": 200,
+      "Creatamount2": 0,
+      "Nowamount3": 300,
+      "Creatamount3": 0,
+      "Maxamount": 350
+    }
+  ]
+}

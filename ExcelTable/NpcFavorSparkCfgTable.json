@@ -1,0 +1,43 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 0,
+      "Level": 1,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1158963394
+      },
+      "TextidStarbaydesc": {
+        "A558629AC86B2EC8": 1739383536
+      },
+      "Upgradedays": 2,
+      "Downgradedays": 0
+    },
+    {
+      "Id": 2,
+      "Npcid": 0,
+      "Level": 2,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1158963393
+      },
+      "TextidStarbaydesc": {
+        "A558629AC86B2EC8": 1739383537
+      },
+      "Upgradedays": 3,
+      "Downgradedays": 4
+    },
+    {
+      "Id": 3,
+      "Npcid": 0,
+      "Level": 3,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1158963392
+      },
+      "TextidStarbaydesc": {
+        "A558629AC86B2EC8": 1739383538
+      },
+      "Upgradedays": 0,
+      "Downgradedays": 2
+    }
+  ]
+}

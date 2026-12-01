@@ -1,0 +1,104 @@
+{
+  "Rows": [
+    {
+      "Slotid": 1,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位1",
+      "Sellinggroupid": 1,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 2,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位2",
+      "Sellinggroupid": 2,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 3,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位3",
+      "Sellinggroupid": 8,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 4,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位4",
+      "Sellinggroupid": 6,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 5,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位5",
+      "Sellinggroupid": 5,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 6,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位6",
+      "Sellinggroupid": 4,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 7,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位7",
+      "Sellinggroupid": 7,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 8,
+      "Svnrtypeid": 1,
+      "Unlockcoupon": 1,
+      "Name": "家具槽位8",
+      "Sellinggroupid": 3,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": null
+    },
+    {
+      "Slotid": 9,
+      "Svnrtypeid": 2,
+      "Unlockcoupon": 1,
+      "Name": "随机槽位",
+      "Sellinggroupid": 9,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": "SVNR_SELLING_GROUP_REFRESH_DAILY"
+    },
+    {
+      "Slotid": 10,
+      "Svnrtypeid": 2,
+      "Unlockcoupon": 1,
+      "Name": "随机槽位",
+      "Sellinggroupid": 10,
+      "Isdefault": 1,
+      "Trackerid": 0,
+      "Recycletype": "SVNR_SELLING_GROUP_REFRESH_DAILY"
+    }
+  ]
+}

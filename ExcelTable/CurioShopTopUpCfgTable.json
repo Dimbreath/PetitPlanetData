@@ -1,0 +1,124 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Goodsid": "coin60tier600",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740452
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_01.png",
+      "Gachat0numdouble": "1.5",
+      "Gachat0numdoubleprice": "0.66",
+      "Gachat0num": "0.7",
+      "Gachat0numprice": "1.32",
+      "Gachat1numdouble": "2.0",
+      "Gachat1numdoubleprice": "0.50",
+      "Gachat1num": "1.0",
+      "Gachat1numprice": "0.99",
+      "Tintnumdouble": "0.6",
+      "Tintnumdoubleprice": "1.49",
+      "Tintnum": "0.3",
+      "Tintnumprice": "2.97"
+    },
+    {
+      "Id": 2,
+      "Goodsid": "coin300tier3000",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740453
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_02.png",
+      "Gachat0numdouble": "7.5",
+      "Gachat0numdoubleprice": "0.67",
+      "Gachat0num": "3.9",
+      "Gachat0numprice": "1.27",
+      "Gachat1numdouble": "10.0",
+      "Gachat1numdoubleprice": "0.50",
+      "Gachat1num": "5.2",
+      "Gachat1numprice": "0.95",
+      "Tintnumdouble": "3.3",
+      "Tintnumdoubleprice": "1.50",
+      "Tintnum": "1.7",
+      "Tintnumprice": "2.86"
+    },
+    {
+      "Id": 3,
+      "Goodsid": "coin980tier9800",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740454
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_03.png",
+      "Gachat0numdouble": "24.5",
+      "Gachat0numdoubleprice": "0.62",
+      "Gachat0num": "12.8",
+      "Gachat0numprice": "1.17",
+      "Gachat1numdouble": "32.6",
+      "Gachat1numdoubleprice": "0.46",
+      "Gachat1num": "17.1",
+      "Gachat1numprice": "0.88",
+      "Tintnumdouble": "10.8",
+      "Tintnumdoubleprice": "1.38",
+      "Tintnum": "5.7",
+      "Tintnumprice": "2.62"
+    },
+    {
+      "Id": 4,
+      "Goodsid": "coin1980tier19800",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740455
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_04.png",
+      "Gachat0numdouble": "49.5",
+      "Gachat0numdoubleprice": "0.61",
+      "Gachat0num": "26.0",
+      "Gachat0numprice": "1.16",
+      "Gachat1numdouble": "66.0",
+      "Gachat1numdoubleprice": "0.46",
+      "Gachat1num": "34.6",
+      "Gachat1numprice": "0.87",
+      "Tintnumdouble": "22.0",
+      "Tintnumdoubleprice": "1.37",
+      "Tintnum": "11.5",
+      "Tintnumprice": "2.60"
+    },
+    {
+      "Id": 5,
+      "Goodsid": "coin3280tier32800",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740456
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_05.png",
+      "Gachat0numdouble": "82.0",
+      "Gachat0numdoubleprice": "0.61",
+      "Gachat0num": "43.1",
+      "Gachat0numprice": "1.16",
+      "Gachat1numdouble": "109.3",
+      "Gachat1numdoubleprice": "0.46",
+      "Gachat1num": "57.4",
+      "Gachat1numprice": "0.87",
+      "Tintnumdouble": "36.4",
+      "Tintnumdoubleprice": "1.38",
+      "Tintnum": "19.1",
+      "Tintnumprice": "2.61"
+    },
+    {
+      "Id": 6,
+      "Goodsid": "coin6480tier64800",
+      "TextidGoodsname": {
+        "A558629AC86B2EC8": 1205740457
+      },
+      "Icon": "UISprite/Load/CurioEmporium/Icon_CurioEmporium_TopUp_Item_06.png",
+      "Gachat0numdouble": "162.0",
+      "Gachat0numdoubleprice": "0.62",
+      "Gachat0num": "85.2",
+      "Gachat0numprice": "1.18",
+      "Gachat1numdouble": "216.0",
+      "Gachat1numdoubleprice": "0.47",
+      "Gachat1num": "113.6",
+      "Gachat1numprice": "0.88",
+      "Tintnumdouble": "72.0",
+      "Tintnumdoubleprice": "1.39",
+      "Tintnum": "37.8",
+      "Tintnumprice": "2.64"
+    }
+  ]
+}

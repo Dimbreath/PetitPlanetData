@@ -1,0 +1,95 @@
+{
+  "Rows": [
+    {
+      "Id": 60367,
+      "Speceffect": "Effects/Player/Suit/Eff_Palyer_suit_8xingkongmanbufu_Footprints",
+      "SpeceffectType": 1,
+      "Footstepconvertid": 1,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60595,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60595_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60596,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60596_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60598,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60598_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60599,
+      "Speceffect": "Effects/Player/Suit/Eff_Palyer_suit_60599_Footprints",
+      "SpeceffectType": 1,
+      "Footstepconvertid": 2,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60681,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60681_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60682,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60682_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60684,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_60684_Common",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60685,
+      "Speceffect": "Effects/Player/Suit/Eff_Palyer_suit_60685_Footprints",
+      "SpeceffectType": 1,
+      "Footstepconvertid": 3,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60728,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_HuaYeYouYou_Body",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60732,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_HuaYeYouYou_Footprints",
+      "SpeceffectType": 1,
+      "Footstepconvertid": 4,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60739,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_HuaYeManBu_Body",
+      "SpeceffectType": 2,
+      "Footstepconvertid": 0,
+      "Defaultunlock": 0
+    },
+    {
+      "Id": 60742,
+      "Speceffect": "Effects/Player/Suit/Eff_Player_Suit_HuaYeManBu_Footprints",
+      "SpeceffectType": 1,
+      "Footstepconvertid": 5,
+      "Defaultunlock": 0
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015794
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214680
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1001.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-3-13 4:00:00",
+      "Activityscheduleid": 1001,
+      "Endtime": "2026-3-15 3:59:00",
+      "Rankfreezetime": "2026-3-14 4:10:00",
+      "Rankfreezetimescheduleid": 2001,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 2,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015793
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214681
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1002.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-3-15 4:00:00",
+      "Activityscheduleid": 1002,
+      "Endtime": "2026-3-29 3:59:00",
+      "Rankfreezetime": "2026-3-28 4:10:00",
+      "Rankfreezetimescheduleid": 2002,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 3,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015792
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214682
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1003.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-3-30 4:00:00",
+      "Activityscheduleid": 1003,
+      "Endtime": "2026-4-01 4:10:00",
+      "Rankfreezetime": "2026-4-01 3:59:59",
+      "Rankfreezetimescheduleid": 2003,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 4,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015791
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214683
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1001.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-4-01 4:00:00",
+      "Activityscheduleid": 1004,
+      "Endtime": "2026-4-01 14:59:59",
+      "Rankfreezetime": "2026-4-01 13:59:00",
+      "Rankfreezetimescheduleid": 2004,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 5,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015790
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214684
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1001.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-4-01 15:00:00",
+      "Activityscheduleid": 1005,
+      "Endtime": "2026-4-04 3:59:00",
+      "Rankfreezetime": "2026-4-03 3:59:00",
+      "Rankfreezetimescheduleid": 2005,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 6,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015789
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214685
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1001.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-4-06 15:00:00",
+      "Activityscheduleid": 1006,
+      "Endtime": "2026-6-04 3:59:00",
+      "Rankfreezetime": "2026-6-03 3:59:00",
+      "Rankfreezetimescheduleid": 2006,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    },
+    {
+      "Id": 7,
+      "TextidTheme": {
+        "A558629AC86B2EC8": -787015788
+      },
+      "TextidThemedec": {
+        "A558629AC86B2EC8": 245214686
+      },
+      "Path": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_Bg_1001.png",
+      "Icon": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Activity_1001.png",
+      "Poster": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1001.png",
+      "Starttime": "2026-6-03 4:00:00",
+      "Activityscheduleid": 1007,
+      "Endtime": "2026-7-04 3:59:00",
+      "Rankfreezetime": "2026-7-03 3:59:00",
+      "Rankfreezetimescheduleid": 2007,
+      "Rankrewardgroupid": 1,
+      "Percentrewardgroupid": 1,
+      "Letterconfigid": 3425
+    }
+  ]
+}

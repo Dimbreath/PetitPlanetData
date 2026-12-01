@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Convertreason": 0,
+      "Srcfoottype": 1,
+      "Dstfoottype": 4,
+      "Overridemode": 2
+    },
+    {
+      "Id": 2,
+      "Convertreason": 0,
+      "Srcfoottype": 1,
+      "Dstfoottype": 5,
+      "Overridemode": 2
+    },
+    {
+      "Id": 3,
+      "Convertreason": 0,
+      "Srcfoottype": 1,
+      "Dstfoottype": 6,
+      "Overridemode": 2
+    },
+    {
+      "Id": 4,
+      "Convertreason": 0,
+      "Srcfoottype": 1,
+      "Dstfoottype": 7,
+      "Overridemode": 2
+    },
+    {
+      "Id": 5,
+      "Convertreason": 0,
+      "Srcfoottype": 1,
+      "Dstfoottype": 8,
+      "Overridemode": 2
+    }
+  ]
+}

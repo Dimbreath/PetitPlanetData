@@ -1,0 +1,1215 @@
+{
+  "Rows": [
+    {
+      "Textgroupid": 1010100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810970005
+      }
+    },
+    {
+      "Textgroupid": 1010101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810969044
+      }
+    },
+    {
+      "Textgroupid": 1010101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810969043
+      }
+    },
+    {
+      "Textgroupid": 1010102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810968083
+      }
+    },
+    {
+      "Textgroupid": 1010102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810968082
+      }
+    },
+    {
+      "Textgroupid": 1010103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810967122
+      }
+    },
+    {
+      "Textgroupid": 1010103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1810967121
+      }
+    },
+    {
+      "Textgroupid": 1020100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923466324
+      }
+    },
+    {
+      "Textgroupid": 1020101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923465362
+      }
+    },
+    {
+      "Textgroupid": 1020101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923465363
+      }
+    },
+    {
+      "Textgroupid": 1020104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923462480
+      }
+    },
+    {
+      "Textgroupid": 1020104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923462479
+      }
+    },
+    {
+      "Textgroupid": 1020105,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923461519
+      }
+    },
+    {
+      "Textgroupid": 1020105,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923461518
+      }
+    },
+    {
+      "Textgroupid": 1020106,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923460558
+      }
+    },
+    {
+      "Textgroupid": 1020106,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923460557
+      }
+    },
+    {
+      "Textgroupid": 1020107,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923459597
+      }
+    },
+    {
+      "Textgroupid": 1020107,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -923459596
+      }
+    },
+    {
+      "Textgroupid": 1030100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35962643
+      }
+    },
+    {
+      "Textgroupid": 1030101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35961682
+      }
+    },
+    {
+      "Textgroupid": 1030101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35961681
+      }
+    },
+    {
+      "Textgroupid": 1030102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35960720
+      }
+    },
+    {
+      "Textgroupid": 1030102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35960721
+      }
+    },
+    {
+      "Textgroupid": 1030104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35958799
+      }
+    },
+    {
+      "Textgroupid": 1030104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35958798
+      }
+    },
+    {
+      "Textgroupid": 1030105,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35957838
+      }
+    },
+    {
+      "Textgroupid": 1030105,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -35957837
+      }
+    },
+    {
+      "Textgroupid": 1040100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851541038
+      }
+    },
+    {
+      "Textgroupid": 1040101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851541999
+      }
+    },
+    {
+      "Textgroupid": 1040101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851542000
+      }
+    },
+    {
+      "Textgroupid": 1040102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851542960
+      }
+    },
+    {
+      "Textgroupid": 1040102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851542961
+      }
+    },
+    {
+      "Textgroupid": 1040103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851543921
+      }
+    },
+    {
+      "Textgroupid": 1040103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851543922
+      }
+    },
+    {
+      "Textgroupid": 1040104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851544883
+      }
+    },
+    {
+      "Textgroupid": 1040104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 851544882
+      }
+    },
+    {
+      "Textgroupid": 1050100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739044719
+      }
+    },
+    {
+      "Textgroupid": 1050101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739045681
+      }
+    },
+    {
+      "Textgroupid": 1050101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739045680
+      }
+    },
+    {
+      "Textgroupid": 1050102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739046642
+      }
+    },
+    {
+      "Textgroupid": 1050102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739046641
+      }
+    },
+    {
+      "Textgroupid": 1050103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1739047602
+      }
+    },
+    {
+      "Textgroupid": 1060100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1668418896
+      }
+    },
+    {
+      "Textgroupid": 1060100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1668418895
+      }
+    },
+    {
+      "Textgroupid": 1070100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -780915215
+      }
+    },
+    {
+      "Textgroupid": 1080100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106588466
+      }
+    },
+    {
+      "Textgroupid": 1080101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106589427
+      }
+    },
+    {
+      "Textgroupid": 1080101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106589428
+      }
+    },
+    {
+      "Textgroupid": 1080102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106590389
+      }
+    },
+    {
+      "Textgroupid": 1080102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106590388
+      }
+    },
+    {
+      "Textgroupid": 1080103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106591349
+      }
+    },
+    {
+      "Textgroupid": 1080103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106591350
+      }
+    },
+    {
+      "Textgroupid": 1080104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106592310
+      }
+    },
+    {
+      "Textgroupid": 1080104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106592311
+      }
+    },
+    {
+      "Textgroupid": 1080105,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106593271
+      }
+    },
+    {
+      "Textgroupid": 1080105,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106593272
+      }
+    },
+    {
+      "Textgroupid": 1080106,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106594232
+      }
+    },
+    {
+      "Textgroupid": 1080106,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 106594233
+      }
+    },
+    {
+      "Textgroupid": 2000100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Textgroupid": 2000101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210959892
+      }
+    },
+    {
+      "Textgroupid": 2000101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210959891
+      }
+    },
+    {
+      "Textgroupid": 2000103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210957970
+      }
+    },
+    {
+      "Textgroupid": 2000103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210957969
+      }
+    },
+    {
+      "Textgroupid": 2000104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210957009
+      }
+    },
+    {
+      "Textgroupid": 2000104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210957008
+      }
+    },
+    {
+      "Textgroupid": 2000106,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210955087
+      }
+    },
+    {
+      "Textgroupid": 2000106,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210955086
+      }
+    },
+    {
+      "Textgroupid": 2000200,
+      "Textindex": 3,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210037330
+      }
+    },
+    {
+      "Textgroupid": 2000200,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210037331
+      }
+    },
+    {
+      "Textgroupid": 2000200,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210037332
+      }
+    },
+    {
+      "Textgroupid": 2000201,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210036371
+      }
+    },
+    {
+      "Textgroupid": 2000201,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210036370
+      }
+    },
+    {
+      "Textgroupid": 2000201,
+      "Textindex": 3,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210036369
+      }
+    },
+    {
+      "Textgroupid": 2000202,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210035409
+      }
+    },
+    {
+      "Textgroupid": 2000202,
+      "Textindex": 3,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210035408
+      }
+    },
+    {
+      "Textgroupid": 2000202,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -210035410
+      }
+    },
+    {
+      "Textgroupid": 2000300,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Textgroupid": 2000301,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209112850
+      }
+    },
+    {
+      "Textgroupid": 2000301,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209112849
+      }
+    },
+    {
+      "Textgroupid": 2000302,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209111889
+      }
+    },
+    {
+      "Textgroupid": 2000302,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209111888
+      }
+    },
+    {
+      "Textgroupid": 2000303,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209110928
+      }
+    },
+    {
+      "Textgroupid": 2000303,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -209110927
+      }
+    },
+    {
+      "Textgroupid": 3010100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130911635
+      }
+    },
+    {
+      "Textgroupid": 3010101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130910673
+      }
+    },
+    {
+      "Textgroupid": 3010101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130910674
+      }
+    },
+    {
+      "Textgroupid": 3010102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130909712
+      }
+    },
+    {
+      "Textgroupid": 3010102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130909713
+      }
+    },
+    {
+      "Textgroupid": 3010103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130908752
+      }
+    },
+    {
+      "Textgroupid": 3010103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1130908751
+      }
+    },
+    {
+      "Textgroupid": 10100100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -333244629
+      }
+    },
+    {
+      "Textgroupid": 10100101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -333243668
+      }
+    },
+    {
+      "Textgroupid": 10100102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -333242707
+      }
+    },
+    {
+      "Textgroupid": 10130100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965700882
+      }
+    },
+    {
+      "Textgroupid": 10130101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965699921
+      }
+    },
+    {
+      "Textgroupid": 10130102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965698960
+      }
+    },
+    {
+      "Textgroupid": 10130102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965698959
+      }
+    },
+    {
+      "Textgroupid": 10130103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965697999
+      }
+    },
+    {
+      "Textgroupid": 10130103,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965697998
+      }
+    },
+    {
+      "Textgroupid": 10130104,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965697037
+      }
+    },
+    {
+      "Textgroupid": 10130104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965697038
+      }
+    },
+    {
+      "Textgroupid": 10130105,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965696077
+      }
+    },
+    {
+      "Textgroupid": 10130105,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965696076
+      }
+    },
+    {
+      "Textgroupid": 10130106,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965695116
+      }
+    },
+    {
+      "Textgroupid": 10130106,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965695115
+      }
+    },
+    {
+      "Textgroupid": 10130107,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1965694155
+      }
+    },
+    {
+      "Textgroupid": 10150100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -190693520
+      }
+    },
+    {
+      "Textgroupid": 10160100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 696810161
+      }
+    },
+    {
+      "Textgroupid": 10230100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -222890546
+      }
+    },
+    {
+      "Textgroupid": 10230100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -222890547
+      }
+    },
+    {
+      "Textgroupid": 10230101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -222889585
+      }
+    },
+    {
+      "Textgroupid": 10230101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -222889586
+      }
+    },
+    {
+      "Textgroupid": 10240100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 664613135
+      }
+    },
+    {
+      "Textgroupid": 10240100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 664613134
+      }
+    },
+    {
+      "Textgroupid": 10240101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 664614095
+      }
+    },
+    {
+      "Textgroupid": 10240101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 664614096
+      }
+    },
+    {
+      "Textgroupid": 10250100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1552116815
+      }
+    },
+    {
+      "Textgroupid": 10260100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1855346800
+      }
+    },
+    {
+      "Textgroupid": 10260101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1855345839
+      }
+    },
+    {
+      "Textgroupid": 10280100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -80339438
+      }
+    },
+    {
+      "Textgroupid": 10280101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -80338477
+      }
+    },
+    {
+      "Textgroupid": 10280102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -80337516
+      }
+    },
+    {
+      "Textgroupid": 10290100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 807164243
+      }
+    },
+    {
+      "Textgroupid": 10290101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 807165204
+      }
+    },
+    {
+      "Textgroupid": 10290102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 807166165
+      }
+    },
+    {
+      "Textgroupid": 10310100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -255087574
+      }
+    },
+    {
+      "Textgroupid": 10320100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 632416107
+      }
+    },
+    {
+      "Textgroupid": 10340100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1887543827
+      }
+    },
+    {
+      "Textgroupid": 10350100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1000040146
+      }
+    },
+    {
+      "Textgroupid": 10360100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -112536465
+      }
+    },
+    {
+      "Textgroupid": 10380100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1662470897
+      }
+    },
+    {
+      "Textgroupid": 10380101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1662471858
+      }
+    },
+    {
+      "Textgroupid": 10390101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1744991757
+      }
+    },
+    {
+      "Textgroupid": 10390101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1744991756
+      }
+    },
+    {
+      "Textgroupid": 10390102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1744990796
+      }
+    },
+    {
+      "Textgroupid": 10390102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1744990795
+      }
+    },
+    {
+      "Textgroupid": 10400100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 600219080
+      }
+    },
+    {
+      "Textgroupid": 10400100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 600219081
+      }
+    },
+    {
+      "Textgroupid": 10410100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1487722761
+      }
+    },
+    {
+      "Textgroupid": 10410100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1487722762
+      }
+    },
+    {
+      "Textgroupid": 10420100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1919740853
+      }
+    },
+    {
+      "Textgroupid": 10420100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1919740854
+      }
+    },
+    {
+      "Textgroupid": 10430101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1032236212
+      }
+    },
+    {
+      "Textgroupid": 10430102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1032235251
+      }
+    },
+    {
+      "Textgroupid": 10440101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -144732531
+      }
+    },
+    {
+      "Textgroupid": 10440102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -144731570
+      }
+    },
+    {
+      "Textgroupid": 10450100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 742770190
+      }
+    },
+    {
+      "Textgroupid": 10450100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 742770189
+      }
+    },
+    {
+      "Textgroupid": 10460101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1630274831
+      }
+    },
+    {
+      "Textgroupid": 10460101,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1630274832
+      }
+    },
+    {
+      "Textgroupid": 10460102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1630275792
+      }
+    },
+    {
+      "Textgroupid": 10460102,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1630275793
+      }
+    },
+    {
+      "Textgroupid": 10470100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1777189745
+      }
+    },
+    {
+      "Textgroupid": 10470100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1777189744
+      }
+    },
+    {
+      "Textgroupid": 10480100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -889686064
+      }
+    },
+    {
+      "Textgroupid": 10480100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -889686063
+      }
+    },
+    {
+      "Textgroupid": 10490100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -2182383
+      }
+    },
+    {
+      "Textgroupid": 10490100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -2182382
+      }
+    },
+    {
+      "Textgroupid": 10500100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1951937881
+      }
+    },
+    {
+      "Textgroupid": 10500100,
+      "Textindex": 2,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1951937880
+      }
+    },
+    {
+      "Textgroupid": 20002099,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Textgroupid": 103000100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088339859
+      }
+    },
+    {
+      "Textgroupid": 103000101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088338898
+      }
+    },
+    {
+      "Textgroupid": 103000102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088337937
+      }
+    },
+    {
+      "Textgroupid": 103000103,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088336976
+      }
+    },
+    {
+      "Textgroupid": 103000104,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088336015
+      }
+    },
+    {
+      "Textgroupid": 103000105,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1088335054
+      }
+    },
+    {
+      "Textgroupid": 103010100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -200836178
+      }
+    },
+    {
+      "Textgroupid": 103020100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 686667503
+      }
+    },
+    {
+      "Textgroupid": 103020101,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 686668464
+      }
+    },
+    {
+      "Textgroupid": 103020102,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 686669425
+      }
+    },
+    {
+      "Textgroupid": 103030100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": 1574171184
+      }
+    },
+    {
+      "Textgroupid": 103040100,
+      "Textindex": 1,
+      "TextidLogtext": {
+        "A558629AC86B2EC8": -1833292431
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Rows": [
+    {
+      "Id": 3,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 0,
+      "Plantingareaz": 0
+    },
+    {
+      "Id": 4,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 2,
+      "Plantingareaz": 0
+    },
+    {
+      "Id": 5,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 6,
+      "Plantingareaz": 0
+    },
+    {
+      "Id": 6,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 8,
+      "Plantingareaz": 0
+    },
+    {
+      "Id": 7,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 0,
+      "Plantingareaz": 2
+    },
+    {
+      "Id": 8,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 2,
+      "Plantingareaz": 2
+    },
+    {
+      "Id": 9,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 6,
+      "Plantingareaz": 2
+    },
+    {
+      "Id": 10,
+      "Npcid": 1010,
+      "Planeid": 38,
+      "Plantingareax": 8,
+      "Plantingareaz": 2
+    }
+  ]
+}

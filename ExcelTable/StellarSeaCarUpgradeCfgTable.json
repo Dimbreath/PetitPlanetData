@@ -1,0 +1,254 @@
+{
+  "Rows": [
+    {
+      "Rank": 1,
+      "Parttype": "POWER_BARS",
+      "Typeparameter": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264102
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264861
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082747
+      },
+      "Targetgroupsparameter": 0,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Battery",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_BatteryUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 3,
+      "Moduleid": 3,
+      "Tutorialgroupid": 23,
+      "Effect": null,
+      "Parameter": "batterySum",
+      "Stride": 1
+    },
+    {
+      "Rank": 2,
+      "Parttype": "POWER_BARS",
+      "Typeparameter": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264101
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264862
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082746
+      },
+      "Targetgroupsparameter": 0,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Battery",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_BatteryUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 3,
+      "Moduleid": 3,
+      "Tutorialgroupid": 23,
+      "Effect": null,
+      "Parameter": "batterySum",
+      "Stride": 1
+    },
+    {
+      "Rank": 3,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264100
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264863
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082745
+      },
+      "Targetgroupsparameter": 1,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 1,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_Speed",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    },
+    {
+      "Rank": 4,
+      "Parttype": "POWER_BARS",
+      "Typeparameter": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264099
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264864
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082744
+      },
+      "Targetgroupsparameter": 0,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Battery",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_BatteryUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 23,
+      "Effect": null,
+      "Parameter": "batterySum",
+      "Stride": 1
+    },
+    {
+      "Rank": 5,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264098
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264865
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082743
+      },
+      "Targetgroupsparameter": 2,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_Speed",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    },
+    {
+      "Rank": 6,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264097
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264866
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082742
+      },
+      "Targetgroupsparameter": 2,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_SpeedUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    },
+    {
+      "Rank": 7,
+      "Parttype": "POWER_BARS",
+      "Typeparameter": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264096
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264867
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082741
+      },
+      "Targetgroupsparameter": 0,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Battery",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_BatteryUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 23,
+      "Effect": null,
+      "Parameter": "batterySum",
+      "Stride": 1
+    },
+    {
+      "Rank": 8,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264095
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264868
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082740
+      },
+      "Targetgroupsparameter": 2,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_SpeedUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 15,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    },
+    {
+      "Rank": 9,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -1494264094
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1982264869
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -1538082739
+      },
+      "Targetgroupsparameter": 2,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_Speed",
+      "Costitemid": 200000,
+      "Costnum": 5,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    },
+    {
+      "Rank": 10,
+      "Parttype": "NITRO_BOOSTS",
+      "Typeparameter": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": 922453142
+      },
+      "TextidDescrip": {
+        "A558629AC86B2EC8": 1320668595
+      },
+      "TextidUpgradedes": {
+        "A558629AC86B2EC8": -435924853
+      },
+      "Targetgroupsparameter": 2,
+      "Descripicon": "UISprite/Load/TVShopping/Icon_TVShopping_Des_Speed",
+      "Buttontype": 0,
+      "Icon": "UISprite/Load/TVShopping/Icon_TVShopping_Tree_SpeedUpgrade",
+      "Costitemid": 200000,
+      "Costnum": 15,
+      "Moduleid": 3,
+      "Tutorialgroupid": 24,
+      "Effect": null,
+      "Parameter": "SpeedNum",
+      "Stride": 1
+    }
+  ]
+}

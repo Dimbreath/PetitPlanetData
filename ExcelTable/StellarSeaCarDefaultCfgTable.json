@@ -1,0 +1,21 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Mould": "Assets/ART/Entity/Item/4_Car/26100_Item_4Car_huanxuexiaoche",
+      "Configid": 26100,
+      "Defaultspeed": 20,
+      "Boostedspeed": 45,
+      "Initnitroboosts": 0,
+      "Boostseconds": 30,
+      "Initpowerbars": 3,
+      "Powersperbar": 1333,
+      "Powercostpermeter": 1,
+      "Enterstarcostpowers": 2100,
+      "Initradars": 0,
+      "Initmaxreachablelayer": 3,
+      "Randomscanradius": 10,
+      "Randomscanangle": 45
+    }
+  ]
+}

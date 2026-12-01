@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Rewardtype": 1,
+      "Rewardtypeicon": "UISprite/Load/StarMap/Icon_StarMap_Dongzuoka"
+    },
+    {
+      "Rewardtype": 2,
+      "Rewardtypeicon": "UISprite/Load/StarMap/Icon_StarMap_Growth_Card"
+    },
+    {
+      "Rewardtype": 3,
+      "Rewardtypeicon": "UISprite/Load/StarMap/Icon_StarMap_Growth_Luca"
+    },
+    {
+      "Rewardtype": 4,
+      "Rewardtypeicon": "UISprite/Load/StarMap/Icon_StarMap_SuiQian"
+    }
+  ]
+}

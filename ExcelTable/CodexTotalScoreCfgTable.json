@@ -1,0 +1,132 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Needtotalscore": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855153
+      },
+      "Rewardrandompoolid": 10016
+    },
+    {
+      "Id": 2,
+      "Needtotalscore": 800,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855154
+      },
+      "Rewardrandompoolid": 10008
+    },
+    {
+      "Id": 3,
+      "Needtotalscore": 1800,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855155
+      },
+      "Rewardrandompoolid": 10009
+    },
+    {
+      "Id": 4,
+      "Needtotalscore": 3000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855156
+      },
+      "Rewardrandompoolid": 10010
+    },
+    {
+      "Id": 5,
+      "Needtotalscore": 4200,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855157
+      },
+      "Rewardrandompoolid": 10011
+    },
+    {
+      "Id": 6,
+      "Needtotalscore": 5800,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855158
+      },
+      "Rewardrandompoolid": 10012
+    },
+    {
+      "Id": 7,
+      "Needtotalscore": 8000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855159
+      },
+      "Rewardrandompoolid": 10013
+    },
+    {
+      "Id": 8,
+      "Needtotalscore": 11000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855160
+      },
+      "Rewardrandompoolid": 10014
+    },
+    {
+      "Id": 9,
+      "Needtotalscore": 14000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1305855161
+      },
+      "Rewardrandompoolid": 10015
+    },
+    {
+      "Id": 10,
+      "Needtotalscore": 17000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804127
+      },
+      "Rewardrandompoolid": 10039
+    },
+    {
+      "Id": 11,
+      "Needtotalscore": 21000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804128
+      },
+      "Rewardrandompoolid": 10040
+    },
+    {
+      "Id": 12,
+      "Needtotalscore": 25000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804129
+      },
+      "Rewardrandompoolid": 10041
+    },
+    {
+      "Id": 13,
+      "Needtotalscore": 30000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804130
+      },
+      "Rewardrandompoolid": 10042
+    },
+    {
+      "Id": 14,
+      "Needtotalscore": 35000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804131
+      },
+      "Rewardrandompoolid": 10043
+    },
+    {
+      "Id": 15,
+      "Needtotalscore": 40000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804132
+      },
+      "Rewardrandompoolid": 10044
+    },
+    {
+      "Id": 16,
+      "Needtotalscore": 48000,
+      "TextidName": {
+        "A558629AC86B2EC8": 1826804133
+      },
+      "Rewardrandompoolid": 10045
+    }
+  ]
+}

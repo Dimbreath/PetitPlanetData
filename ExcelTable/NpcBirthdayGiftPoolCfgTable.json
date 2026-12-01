@@ -1,0 +1,140 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 3,
+      "Npcgiftid": 10720,
+      "Npcgiftletter": 3503,
+      "Npcspecialgift": 2110338,
+      "Giftpoolid": 990321
+    },
+    {
+      "Id": 1,
+      "Npcid": 5,
+      "Npcgiftid": 10719,
+      "Npcgiftletter": 3502,
+      "Npcspecialgift": 2110337,
+      "Giftpoolid": 990521
+    },
+    {
+      "Id": 1,
+      "Npcid": 7,
+      "Npcgiftid": 10721,
+      "Npcgiftletter": 3504,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 990721
+    },
+    {
+      "Id": 1,
+      "Npcid": 11,
+      "Npcgiftid": 10723,
+      "Npcgiftletter": 3506,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 991121
+    },
+    {
+      "Id": 1,
+      "Npcid": 12,
+      "Npcgiftid": 10724,
+      "Npcgiftletter": 3507,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 991221
+    },
+    {
+      "Id": 1,
+      "Npcid": 16,
+      "Npcgiftid": 10722,
+      "Npcgiftletter": 3505,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 991621
+    },
+    {
+      "Id": 1,
+      "Npcid": 1007,
+      "Npcgiftid": 10718,
+      "Npcgiftletter": 3501,
+      "Npcspecialgift": 2110339,
+      "Giftpoolid": 100721
+    },
+    {
+      "Id": 1,
+      "Npcid": 1008,
+      "Npcgiftid": 10725,
+      "Npcgiftletter": 3508,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 100821
+    },
+    {
+      "Id": 1,
+      "Npcid": 1009,
+      "Npcgiftid": 10726,
+      "Npcgiftletter": 3509,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 991221
+    },
+    {
+      "Id": 1,
+      "Npcid": 1010,
+      "Npcgiftid": 10727,
+      "Npcgiftletter": 3510,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 991221
+    },
+    {
+      "Id": 1,
+      "Npcid": 1011,
+      "Npcgiftid": 10728,
+      "Npcgiftletter": 3511,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101121
+    },
+    {
+      "Id": 1,
+      "Npcid": 1013,
+      "Npcgiftid": 10729,
+      "Npcgiftletter": 3512,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101321
+    },
+    {
+      "Id": 1,
+      "Npcid": 1015,
+      "Npcgiftid": 10730,
+      "Npcgiftletter": 3513,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101521
+    },
+    {
+      "Id": 1,
+      "Npcid": 1017,
+      "Npcgiftid": 10731,
+      "Npcgiftletter": 3514,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101721
+    },
+    {
+      "Id": 1,
+      "Npcid": 1018,
+      "Npcgiftid": 10732,
+      "Npcgiftletter": 3515,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101821
+    },
+    {
+      "Id": 1,
+      "Npcid": 1019,
+      "Npcgiftid": 10733,
+      "Npcgiftletter": 3516,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101921
+    },
+    {
+      "Id": 2,
+      "Npcid": 1019,
+      "Npcgiftid": 10733,
+      "Npcgiftletter": 3516,
+      "Npcspecialgift": 0,
+      "Giftpoolid": 101921
+    }
+  ]
+}

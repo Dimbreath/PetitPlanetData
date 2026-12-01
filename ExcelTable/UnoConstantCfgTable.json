@@ -1,0 +1,50 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cardnum": 7,
+      "Winnerreact": [
+        7,
+        1,
+        8
+      ],
+      "Otherreact": 2,
+      "Jumpcardwait": 0,
+      "Addcardplay": 0,
+      "Addcardwait": 0,
+      "Changewait": [],
+      "Rollwait": [
+        4,
+        4
+      ],
+      "Starseawait": [
+        4,
+        4
+      ],
+      "Playwait": 0,
+      "Addcard": 0,
+      "Wincoin": 40,
+      "Losecoin": 30,
+      "Startcardtime": 10,
+      "Readystarttips": 4,
+      "Starttipsdelay": 3,
+      "Bigtips": 2,
+      "Smalltips": 1.5,
+      "Overwindowtime": 5,
+      "Amiratime": 3,
+      "Overreacttime": 9,
+      "Turnstartdurationms": 1500,
+      "Turnenddurationms": 2000,
+      "Judgemaxtimeoutms": 6000,
+      "Missdisplayms": 6000,
+      "Penaltydisplayms": 0,
+      "Skippresentdurationms": 3000,
+      "Stackeddrawdisplayms": 5000,
+      "Starseadrawdisplayms": 5000,
+      "Tableentityconfigid": [
+        2197,
+        2199
+      ]
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Croptag": "小麦",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 30215,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        30214,
+        30215,
+        30216,
+        30217,
+        30218,
+        121057,
+        121058,
+        121059,
+        121060
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2
+    },
+    {
+      "Id": 2,
+      "Croptag": "番茄",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 30220,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        30219,
+        30220,
+        30221,
+        30222,
+        30223,
+        121061,
+        121062,
+        121063,
+        121064
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 3,
+      "Croptag": "甜瓜",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120008,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120007,
+        120008,
+        120009,
+        120010,
+        120011,
+        121001,
+        121002,
+        121003,
+        121004
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 4,
+      "Croptag": "水稻",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120027,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120026,
+        120027,
+        120028,
+        120029,
+        120030,
+        121005,
+        121006,
+        121007,
+        121008
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2
+    },
+    {
+      "Id": 5,
+      "Croptag": "百香果",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 30261,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        30260,
+        30261,
+        30262,
+        30263,
+        30264,
+        121065,
+        121066,
+        121067,
+        121068
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 6,
+      "Croptag": "土豆",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120040,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120039,
+        120040,
+        120041,
+        120042,
+        120043,
+        121009,
+        121010,
+        121011,
+        121012
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 7,
+      "Croptag": "菠萝",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120054,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120053,
+        120054,
+        120055,
+        120056,
+        120057,
+        121013,
+        121014,
+        121015,
+        121016
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 8,
+      "Croptag": "卷心菜",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120068,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120067,
+        120068,
+        120069,
+        120070,
+        120071,
+        121017,
+        121018,
+        121019,
+        121020
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 9,
+      "Croptag": "辣椒",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120082,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120081,
+        120082,
+        120083,
+        120084,
+        120085,
+        121021,
+        121022,
+        121023,
+        121024
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2
+    },
+    {
+      "Id": 10,
+      "Croptag": "玉米",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120096,
+      "Randomlower": 100,
+      "Randomupper": 300,
+      "Fruitidlist": [
+        120095,
+        120096,
+        120097,
+        120098,
+        120099,
+        121025,
+        121026,
+        121027,
+        121028
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 11,
+      "Croptag": "草莓",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120110,
+      "Randomlower": 0,
+      "Randomupper": 0,
+      "Fruitidlist": [
+        120109,
+        120110,
+        120111,
+        120112,
+        120113,
+        121029,
+        121030,
+        121031,
+        121032
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 12,
+      "Croptag": "黄瓜",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120124,
+      "Randomlower": 0,
+      "Randomupper": 0,
+      "Fruitidlist": [
+        120123,
+        120124,
+        120125,
+        120126,
+        120127,
+        121033,
+        121034,
+        121035,
+        121036
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 13,
+      "Croptag": "胡萝卜",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120138,
+      "Randomlower": 0,
+      "Randomupper": 0,
+      "Fruitidlist": [
+        120137,
+        120138,
+        120139,
+        120140,
+        120141,
+        121037,
+        121038,
+        121039,
+        121040
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    },
+    {
+      "Id": 14,
+      "Croptag": "茄子",
+      "Selllimit": 50,
+      "Friendselllimit": 50,
+      "Price": 120152,
+      "Randomlower": 0,
+      "Randomupper": 0,
+      "Fruitidlist": [
+        120151,
+        120152,
+        120153,
+        120154,
+        120155,
+        121041,
+        121042,
+        121043,
+        121044
+      ],
+      "Unlockcondition": null,
+      "Changefactor": 2.5
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 1018,
+      "Randomweedingcountmax": 10,
+      "Randomweedingcountmin": 5,
+      "Selfweedingcountmax": 10,
+      "Grassboxcountmax": 100
+    }
+  ]
+}

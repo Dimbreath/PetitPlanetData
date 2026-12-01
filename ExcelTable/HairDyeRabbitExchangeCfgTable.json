@@ -1,0 +1,17 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Consumerarity": [
+        3
+      ],
+      "Consumecount": 10,
+      "Rewarditemid": 200021,
+      "Rewardcount": 1,
+      "Exchange": 1,
+      "Time": 4,
+      "Starttime": "2026-12-02 05:59:59",
+      "Exchangeul": 2
+    }
+  ]
+}

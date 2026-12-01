@@ -1,0 +1,132 @@
+{
+  "Rows": [
+    {
+      "Type": 1,
+      "Placecfgid": 104
+    },
+    {
+      "Type": 3,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 7,
+      "Placecfgid": 2
+    },
+    {
+      "Type": 9,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 15,
+      "Placecfgid": 103
+    },
+    {
+      "Type": 21,
+      "Placecfgid": 102
+    },
+    {
+      "Type": 26,
+      "Placecfgid": 2
+    },
+    {
+      "Type": 27,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 32,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 35,
+      "Placecfgid": 106
+    },
+    {
+      "Type": 44,
+      "Placecfgid": 2
+    },
+    {
+      "Type": 50,
+      "Placecfgid": 2
+    },
+    {
+      "Type": 66,
+      "Placecfgid": 2
+    },
+    {
+      "Type": 69,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 73,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 74,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 75,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 76,
+      "Placecfgid": 101
+    },
+    {
+      "Type": 101,
+      "Placecfgid": 100
+    },
+    {
+      "Type": 203,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 204,
+      "Placecfgid": 201
+    },
+    {
+      "Type": 205,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 801,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 901,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 902,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 903,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 904,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 905,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 906,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 907,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 908,
+      "Placecfgid": 200
+    },
+    {
+      "Type": 909,
+      "Placecfgid": 200
+    }
+  ]
+}

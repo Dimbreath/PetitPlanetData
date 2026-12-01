@@ -1,0 +1,407 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 1390508973
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 1390538764
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 1390628137
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 2,
+      "Tag2level": 2,
+      "Tag3level": 0,
+      "Tag4level": 0,
+      "Tag5level": 1,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": 2045173307
+      },
+      "Onselectanimation": "Perform_Clenchedfists"
+    },
+    {
+      "Npcid": 12,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 1390538765
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 1390598347
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 1390657929
+      },
+      "Tag1level": 0,
+      "Tag2level": 1,
+      "Tag3level": 0,
+      "Tag4level": 1,
+      "Tag5level": 0,
+      "Tag6level": 2,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": 2045173308
+      },
+      "Onselectanimation": "Reaction_Like"
+    },
+    {
+      "Npcid": 1005,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923728
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552879
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182030
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811181
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 0,
+      "Tag2level": 1,
+      "Tag3level": 1,
+      "Tag4level": 2,
+      "Tag5level": -1,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472961
+      },
+      "Onselectanimation": "Perform_HuanxueDaze"
+    },
+    {
+      "Npcid": 1008,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294580
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552882
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811184
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440335
+      },
+      "Tag1level": 2,
+      "Tag2level": 0,
+      "Tag3level": 1,
+      "Tag4level": 0,
+      "Tag5level": 1,
+      "Tag6level": -1,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472958
+      },
+      "Onselectanimation": "Reaction_Proud"
+    },
+    {
+      "Npcid": 1009,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294581
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923732
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552883
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182034
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 1,
+      "Tag2level": 1,
+      "Tag3level": -1,
+      "Tag4level": 2,
+      "Tag5level": 0,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472957
+      },
+      "Onselectanimation": "Reaction_Sympathy1"
+    },
+    {
+      "Npcid": 1010,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182056
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440358
+      },
+      "Tag1level": 0,
+      "Tag2level": 0,
+      "Tag3level": 0,
+      "Tag4level": 1,
+      "Tag5level": 0,
+      "Tag6level": 2,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472935
+      },
+      "Onselectanimation": "Reaction_SuperShy"
+    },
+    {
+      "Npcid": 1011,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923755
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552906
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182057
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811208
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 0,
+      "Tag2level": 2,
+      "Tag3level": 1,
+      "Tag4level": -1,
+      "Tag5level": 2,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472934
+      },
+      "Onselectanimation": "Reaction_LookAtMe"
+    },
+    {
+      "Npcid": 1012,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294605
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923756
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552907
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811209
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 2,
+      "Tag2level": 1,
+      "Tag3level": 1,
+      "Tag4level": 0,
+      "Tag5level": 1,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472933
+      },
+      "Onselectanimation": "Reaction_SayHi04Passionately"
+    },
+    {
+      "Npcid": 1013,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294606
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923757
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552908
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182059
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tag1level": 1,
+      "Tag2level": 2,
+      "Tag3level": 2,
+      "Tag4level": 1,
+      "Tag5level": 0,
+      "Tag6level": 0,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472932
+      },
+      "Onselectanimation": "Reaction_Sympathy1"
+    },
+    {
+      "Npcid": 1015,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294608
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552910
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182061
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440363
+      },
+      "Tag1level": -1,
+      "Tag2level": 0,
+      "Tag3level": 1,
+      "Tag4level": 1,
+      "Tag5level": 0,
+      "Tag6level": 1,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472930
+      },
+      "Onselectanimation": "Reaction_Smile"
+    },
+    {
+      "Npcid": 1017,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552912
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182063
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811214
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440365
+      },
+      "Tag1level": 0,
+      "Tag2level": 0,
+      "Tag3level": -1,
+      "Tag4level": 2,
+      "Tag5level": 1,
+      "Tag6level": 1,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472928
+      },
+      "Onselectanimation": "Reaction_LookAtMe"
+    },
+    {
+      "Npcid": 1018,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552913
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182064
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811215
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440366
+      },
+      "Tag1level": 0,
+      "Tag2level": 0,
+      "Tag3level": 1,
+      "Tag4level": 1,
+      "Tag5level": 2,
+      "Tag6level": 2,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472927
+      },
+      "Onselectanimation": "Reaction_Celebrate"
+    },
+    {
+      "Npcid": 1019,
+      "TextidTag1": {
+        "A558629AC86B2EC8": 544294612
+      },
+      "TextidTag2": {
+        "A558629AC86B2EC8": 572923763
+      },
+      "TextidTag3": {
+        "A558629AC86B2EC8": 601552914
+      },
+      "TextidTag4": {
+        "A558629AC86B2EC8": 630182065
+      },
+      "TextidTag5": {
+        "A558629AC86B2EC8": 658811216
+      },
+      "TextidTag6": {
+        "A558629AC86B2EC8": 687440367
+      },
+      "Tag1level": 1,
+      "Tag2level": 1,
+      "Tag3level": -1,
+      "Tag4level": -1,
+      "Tag5level": -1,
+      "Tag6level": 2,
+      "TextidOnselectbubbletexts": {
+        "A558629AC86B2EC8": -1683472926
+      },
+      "Onselectanimation": "Reaction_Smile"
+    }
+  ]
+}

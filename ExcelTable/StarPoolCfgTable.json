@@ -1,0 +1,48 @@
+{
+  "Rows": [
+    {
+      "Starpoolid": 1,
+      "TextidStarpoolname": {
+        "A558629AC86B2EC8": 272591252
+      },
+      "Pooltype": 1,
+      "Mapnnumbered": 1,
+      "Assetpath": "SceneObj/Galaxy/Galaxy01",
+      "Description": null,
+      "Starpoolicon": "UISprite/Load/Social/Img_Galaxy_Hexia_S.png"
+    },
+    {
+      "Starpoolid": 2,
+      "TextidStarpoolname": {
+        "A558629AC86B2EC8": 272591253
+      },
+      "Pooltype": 1,
+      "Mapnnumbered": 2,
+      "Assetpath": "SceneObj/Galaxy/Galaxy02",
+      "Description": null,
+      "Starpoolicon": "UISprite/Load/Social/Img_Galaxy_Taffeh_S.png"
+    },
+    {
+      "Starpoolid": 3,
+      "TextidStarpoolname": {
+        "A558629AC86B2EC8": 272591254
+      },
+      "Pooltype": 1,
+      "Mapnnumbered": 3,
+      "Assetpath": "SceneObj/Galaxy/Galaxy03",
+      "Description": null,
+      "Starpoolicon": "UISprite/Load/Social/Img_Galaxy_Norvanya_S.png"
+    },
+    {
+      "Starpoolid": 4,
+      "TextidStarpoolname": {
+        "A558629AC86B2EC8": 272591255
+      },
+      "Pooltype": 1,
+      "Mapnnumbered": 4,
+      "Assetpath": "SceneObj/Galaxy/Galaxy04",
+      "Description": null,
+      "Starpoolicon": "UISprite/Load/Social/Img_Galaxy_Pashah_S.png"
+    }
+  ]
+}

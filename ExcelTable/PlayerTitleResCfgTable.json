@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Titleid": 89,
+      "Titlebg": null,
+      "Titlebgcolor": null,
+      "Hastitlebgtexture": true,
+      "Titleprefabpath": null
+    },
+    {
+      "Titleid": 115,
+      "Titlebg": "UISprite/Load/StarFriend/Img_StarFirend_LevelThreeTitleStyle1.png",
+      "Titlebgcolor": null,
+      "Hastitlebgtexture": true,
+      "Titleprefabpath": "UI/Title/LevelThreeTitleTree_S1"
+    }
+  ]
+}

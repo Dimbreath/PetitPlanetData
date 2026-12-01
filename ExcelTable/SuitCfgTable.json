@@ -1,0 +1,262 @@
+{
+  "Rows": [
+    {
+      "Id": 401,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 402,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 403,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 404,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 405,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 406,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 407,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 408,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 410,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 411,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 412,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 413,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 414,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 415,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 416,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 417,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 418,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 419,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 420,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 421,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 422,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 423,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 424,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 425,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 426,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 427,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 428,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 429,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 430,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 431,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 433,
+      "Suitdisplay": "ATLState_Avatar_Reaction_XunMengXingHe_XunMengXingHeDisplay",
+      "Suitpose": "ATLState_Avatar_Reaction_XunMengXingHe_XunMengXingHePose",
+      "Suitmagic": 433
+    },
+    {
+      "Id": 434,
+      "Suitdisplay": "ATLState_Avatar_Reaction_XunMengXingChen_XunMengXingChenDisplay",
+      "Suitpose": "ATLState_Avatar_Reaction_XunMengXingChen_XunMengXingChenPose",
+      "Suitmagic": 434
+    },
+    {
+      "Id": 435,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 436,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_BasicPerform_IdleAction",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 437,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 438,
+      "Suitdisplay": "ATLState_Avatar_Reaction_HuaYeManBu_HuaYeManBuDisplay",
+      "Suitpose": "ATLState_Avatar_Reaction_HuaYeManBu_HuaYeManBuPose",
+      "Suitmagic": 438
+    },
+    {
+      "Id": 439,
+      "Suitdisplay": "ATLState_Avatar_Reaction_HuaYeYouYou_HuaYeYouYouReaction",
+      "Suitpose": "ATLState_Avatar_Reaction_HuaYeYouYou_HuaYeYouYouPose",
+      "Suitmagic": 439
+    },
+    {
+      "Id": 440,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 448,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_DressSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 449,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 451,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 452,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    },
+    {
+      "Id": 453,
+      "Suitdisplay": "null",
+      "Suitpose": "ATLState_Avatar_ClothPose_PantsSuitDisplay",
+      "Suitmagic": 0
+    }
+  ]
+}

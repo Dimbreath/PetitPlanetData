@@ -1,0 +1,112 @@
+{
+  "Rows": [
+    {
+      "Groupid": 1001,
+      "Isspecial": 0,
+      "Trackerid": 13001,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_13",
+      "Contenttext": "limitContent_13"
+    },
+    {
+      "Groupid": 1001,
+      "Isspecial": 0,
+      "Trackerid": 13002,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_12",
+      "Contenttext": "limitContent_12"
+    },
+    {
+      "Groupid": 1001,
+      "Isspecial": 0,
+      "Trackerid": 13003,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_29",
+      "Contenttext": "limitContent_29"
+    },
+    {
+      "Groupid": 1001,
+      "Isspecial": 0,
+      "Trackerid": 13004,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "dailyText_24",
+      "Contenttext": "dailyContet_24"
+    },
+    {
+      "Groupid": 1002,
+      "Isspecial": 0,
+      "Trackerid": 13005,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_30",
+      "Contenttext": "limitContent_30"
+    },
+    {
+      "Groupid": 1002,
+      "Isspecial": 0,
+      "Trackerid": 13006,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_31",
+      "Contenttext": "limitContent_31"
+    },
+    {
+      "Groupid": 1002,
+      "Isspecial": 0,
+      "Trackerid": 13007,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "dailyText_42",
+      "Contenttext": "dailyContet_42"
+    },
+    {
+      "Groupid": 1002,
+      "Isspecial": 0,
+      "Trackerid": 13008,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "dailyText_24",
+      "Contenttext": "dailyContet_24"
+    },
+    {
+      "Groupid": 1003,
+      "Isspecial": 0,
+      "Trackerid": 13009,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_15",
+      "Contenttext": "limitContent_15"
+    },
+    {
+      "Groupid": 1003,
+      "Isspecial": 0,
+      "Trackerid": 13010,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_26",
+      "Contenttext": "limitContent_26"
+    },
+    {
+      "Groupid": 1003,
+      "Isspecial": 0,
+      "Trackerid": 13011,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "limitText_25",
+      "Contenttext": "limitContent_25"
+    },
+    {
+      "Groupid": 1003,
+      "Isspecial": 0,
+      "Trackerid": 13012,
+      "Rewardid": 10020,
+      "Missionicon": "UISprite/Load/LeMi/Tab_Icon_LeMiAchieve_Daily_09",
+      "Titletext": "dailyText_24",
+      "Contenttext": "dailyContet_24"
+    }
+  ]
+}

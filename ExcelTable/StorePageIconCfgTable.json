@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Iconpath": "Assets/MoleRes/Rel/SRes/UISprite/Load/LayerIcon/LayoutIcon_box.png",
+      "Level": "1,2,3"
+    },
+    {
+      "Id": 2,
+      "Iconpath": "Assets/MoleRes/Rel/SRes/UISprite/Load/LayerIcon/LayoutIcon_12.png",
+      "Level": "1"
+    },
+    {
+      "Id": 3,
+      "Iconpath": "Assets/MoleRes/Rel/SRes/UISprite/Load/LayerIcon/LayoutIcon_16.png",
+      "Level": "1"
+    },
+    {
+      "Id": 4,
+      "Iconpath": "Assets/MoleRes/Rel/SRes/UISprite/Load/LayerIcon/LayoutIcon_11.png",
+      "Level": "2,3"
+    }
+  ]
+}

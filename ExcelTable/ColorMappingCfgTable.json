@@ -1,0 +1,114 @@
+{
+  "Rows": [
+    {
+      "Colorid": 1,
+      "Colorname": "White",
+      "Headareaid": 1
+    },
+    {
+      "Colorid": 2,
+      "Colorname": "Red",
+      "Headareaid": 1
+    },
+    {
+      "Colorid": 3,
+      "Colorname": "Brown",
+      "Headareaid": 1
+    },
+    {
+      "Colorid": 4,
+      "Colorname": "Dark",
+      "Headareaid": 1
+    },
+    {
+      "Colorid": 1000,
+      "Colorname": "Brown",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1001,
+      "Colorname": "Yellow",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1002,
+      "Colorname": "Green",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1003,
+      "Colorname": "Blue",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1004,
+      "Colorname": "Orange",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1005,
+      "Colorname": "Red",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1006,
+      "Colorname": "Pink",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1007,
+      "Colorname": "DarkBlue",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1008,
+      "Colorname": "Purple",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1009,
+      "Colorname": "JingLv",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1010,
+      "Colorname": "Grey",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 1011,
+      "Colorname": "QiZi",
+      "Headareaid": 2
+    },
+    {
+      "Colorid": 2000,
+      "Colorname": "Black",
+      "Headareaid": 7
+    },
+    {
+      "Colorid": 2001,
+      "Colorname": "Brown",
+      "Headareaid": 7
+    },
+    {
+      "Colorid": 2002,
+      "Colorname": "Yellow",
+      "Headareaid": 7
+    },
+    {
+      "Colorid": 2003,
+      "Colorname": "Red",
+      "Headareaid": 7
+    },
+    {
+      "Colorid": 2004,
+      "Colorname": "White",
+      "Headareaid": 7
+    },
+    {
+      "Colorid": 2005,
+      "Colorname": "Blue",
+      "Headareaid": 7
+    }
+  ]
+}

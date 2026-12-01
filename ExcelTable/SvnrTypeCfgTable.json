@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Svnrtypeid": 1,
+      "Name": "固定槽位"
+    },
+    {
+      "Svnrtypeid": 2,
+      "Name": "随机槽位"
+    },
+    {
+      "Svnrtypeid": 3,
+      "Name": "未开放槽位"
+    }
+  ]
+}

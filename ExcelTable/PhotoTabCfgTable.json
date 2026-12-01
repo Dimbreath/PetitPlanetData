@@ -1,0 +1,36 @@
+{
+  "Rows": [
+    {
+      "Phototabid": 1,
+      "TextidPhototabname": {
+        "A558629AC86B2EC8": 761206782
+      },
+      "Phototabicon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Local.png",
+      "Datasorting": 1
+    },
+    {
+      "Phototabid": 2,
+      "TextidPhototabname": {
+        "A558629AC86B2EC8": 761206783
+      },
+      "Phototabicon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Share.png",
+      "Datasorting": 2
+    },
+    {
+      "Phototabid": 3,
+      "TextidPhototabname": {
+        "A558629AC86B2EC8": 761206784
+      },
+      "Phototabicon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Collection.png",
+      "Datasorting": 4
+    },
+    {
+      "Phototabid": 4,
+      "TextidPhototabname": {
+        "A558629AC86B2EC8": 761206785
+      },
+      "Phototabicon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Quest.png",
+      "Datasorting": 3
+    }
+  ]
+}

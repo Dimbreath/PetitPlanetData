@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Sizescale": 1,
+      "Weight": 87
+    },
+    {
+      "Id": 2,
+      "Sizescale": 50,
+      "Weight": 10
+    },
+    {
+      "Id": 3,
+      "Sizescale": 99.99,
+      "Weight": 3
+    }
+  ]
+}

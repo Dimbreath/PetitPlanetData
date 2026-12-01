@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610508
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_24h"
+    },
+    {
+      "Id": 2,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610509
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_Day"
+    },
+    {
+      "Id": 3,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610510
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_Night"
+    },
+    {
+      "Id": 4,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610511
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_Midday"
+    },
+    {
+      "Id": 5,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610512
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_NoRainy"
+    },
+    {
+      "Id": 6,
+      "TextidHabitsname": {
+        "A558629AC86B2EC8": 1071610513
+      },
+      "Icon": "UISprite/Load/GalleryHandbook/CreatureHabit_Rainy"
+    }
+  ]
+}

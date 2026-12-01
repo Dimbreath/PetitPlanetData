@@ -1,0 +1,23 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Fukubagid": "160000, 160001, 160002, 160003, 160004",
+      "Droprateup": 150,
+      "Droprateuptime": 80001,
+      "Streetmarketdroptime": 80007,
+      "Tasselid": 200088,
+      "Fukubagtotassel": 20088,
+      "Starid": "900004,900001",
+      "Streetmarketdroplimit": 15,
+      "Beachdropids": "42014,42015,42016",
+      "Ecologyidtofukubag": "40011000,40011001,40011020,40011100,40011120,40012000,40012001,40012020,40012100,40012120,40021000,40022000",
+      "Goldid": "22010;22052,90088,90091",
+      "Silverid": "22011;22052",
+      "Copperid": "22012;90075,90072",
+      "Xiweigift": "22017,22018,22019",
+      "Activityrewardlist": "90068,90069,90070,90071,90072,90073,90074,90075",
+      "Exchangenum": 3
+    }
+  ]
+}

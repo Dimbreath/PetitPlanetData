@@ -1,0 +1,147 @@
+{
+  "Rows": [
+    {
+      "Effectid": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912614
+      },
+      "Effecttype": 0,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 0,
+      "Categoryid": 1
+    },
+    {
+      "Effectid": 2,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912613
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 1,
+      "Categoryid": 3
+    },
+    {
+      "Effectid": 3,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912612
+      },
+      "Effecttype": 0,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 2,
+      "Categoryid": 2
+    },
+    {
+      "Effectid": 4,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912611
+      },
+      "Effecttype": 0,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 3,
+      "Categoryid": 4
+    },
+    {
+      "Effectid": 5,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912610
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 4,
+      "Categoryid": 2
+    },
+    {
+      "Effectid": 6,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912609
+      },
+      "Effecttype": 0,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 3,
+      "Categoryid": 2
+    },
+    {
+      "Effectid": 7,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912608
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 1,
+      "Lucahearttype2": 0,
+      "Categoryid": 5
+    },
+    {
+      "Effectid": 8,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912607
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 4,
+      "Categoryid": 0
+    },
+    {
+      "Effectid": 9,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1717912606
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 1,
+      "Lucahearttype2": 2,
+      "Categoryid": 5
+    },
+    {
+      "Effectid": 10,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1715683434
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 1,
+      "Lucahearttype2": 1,
+      "Categoryid": 5
+    },
+    {
+      "Effectid": 11,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1715683433
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 2,
+      "Categoryid": 0
+    },
+    {
+      "Effectid": 12,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1715683432
+      },
+      "Effecttype": 0,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 0,
+      "Categoryid": 1
+    },
+    {
+      "Effectid": 13,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1715683431
+      },
+      "Effecttype": 1,
+      "Effectspace": 1,
+      "Lucahearttype1": 0,
+      "Lucahearttype2": 0,
+      "Categoryid": 0
+    }
+  ]
+}

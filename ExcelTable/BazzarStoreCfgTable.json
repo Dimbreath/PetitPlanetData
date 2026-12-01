@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Storegroupid": 81
+    },
+    {
+      "Id": 2,
+      "Storegroupid": 82
+    },
+    {
+      "Id": 3,
+      "Storegroupid": 83
+    },
+    {
+      "Id": 4,
+      "Storegroupid": 84
+    }
+  ]
+}

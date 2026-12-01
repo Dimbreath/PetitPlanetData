@@ -1,0 +1,130 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "默认花纹（以免报错）",
+      "Featuretype": 1,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 2,
+      "Name": "河道默认",
+      "Featuretype": 2,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 3,
+      "Name": "默认沙滩",
+      "Featuretype": 3,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_ShaTan/Prefab/10093_StarFriends_Luka_ShaTan",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_ShaTan/Prefab/10094_StarFriends_Luka_ShaTan"
+    },
+    {
+      "Id": 4,
+      "Name": "默认悬崖",
+      "Featuretype": 4,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 5,
+      "Name": "默认海浪",
+      "Featuretype": 5,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Sea/Prefab/10093_StarFriends_Luka_GanHai",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Sea/Prefab/10094_StarFriends_Luka_GanHai"
+    },
+    {
+      "Id": 6,
+      "Name": "默认礁石",
+      "Featuretype": 6,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/LuKa_JiaoShi/10093_StarFriends_JiaoShi/10093_StarFriends_JiaoShi",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Luka_JiaoShi/10094_StarFriends_JiaoShi/10094_StarFriends_JiaoShi"
+    },
+    {
+      "Id": 101,
+      "Name": "禾夏默认草地",
+      "Featuretype": 12,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Grass/Prefab/10093_StarFriends_Part1_HeXia_BaseGrass",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Grass/Prefab/10094_StarFriends_Part1_HeXia_BaseGrass"
+    },
+    {
+      "Id": 102,
+      "Name": "塔法默认草地",
+      "Featuretype": 12,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Grass/Prefab/10093_StarFriends_Part1_TaFa_BaseGrass",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Grass/Prefab/10094_StarFriends_Part1_TaFa_BaseGrass"
+    },
+    {
+      "Id": 201000,
+      "Name": "星纹草地",
+      "Featuretype": 1,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Grass/Prefab/10093_StarFriends_Part2_Luka_Grass_XingWenCaoDi",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Grass/Prefab/10094_StarFriends_Part2_Luka_Grass_XingWenCaoDi"
+    },
+    {
+      "Id": 201001,
+      "Name": "一叶竹溪",
+      "Featuretype": 2,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 201002,
+      "Name": "云霞织崖",
+      "Featuretype": 4,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 201003,
+      "Name": "樱盐沙滩",
+      "Featuretype": 3,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_ShaTan/Prefab/10093_StarFriends_Luka_ShaTan_Fense",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_ShaTan/Prefab/10094_StarFriends_Luka_ShaTan_Fense"
+    },
+    {
+      "Id": 201006,
+      "Name": "微光海浪",
+      "Featuretype": 5,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Sea/Prefab/10093_StarFriends_Luka_GanHai_Yingguanghailang",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Sea/Prefab/10094_StarFriends_Luka_GanHai_Yingguanghailang"
+    },
+    {
+      "Id": 201007,
+      "Name": "蓝色礁石",
+      "Featuretype": 6,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/LuKa_JiaoShi/10093_StarFriends_Luka_JiaoShi/10093_StarFriends_Luka_JiaoShi",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Luka_JiaoShi/10094_StarFriends_Luka_JiaoShi/10094_StarFriends_Luka_JiaoShi"
+    },
+    {
+      "Id": 201010,
+      "Name": "星纹草地",
+      "Featuretype": 1,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Grass/Prefab/10093_StarFriends_Part2_Luka_Grass_XingWenCaoDiCaiSe",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Grass/Prefab/10094_StarFriends_Part2_Luka_Grass_XingWenCaoDiCaiSe"
+    },
+    {
+      "Id": 201012,
+      "Name": "牵牛花纹草地",
+      "Featuretype": 1,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/LuKa_Grass/Prefab/10093_StarFriends_Part2_Luka_Grass_QianNiuHua",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/LuKa_Grass/Prefab/10094_StarFriends_Part2_Luka_Grass_QianNiuHuaCaoDi"
+    },
+    {
+      "Id": 201013,
+      "Name": "萤泽石崖",
+      "Featuretype": 4,
+      "Assetpath": "Entity/Item/99_Prop/0_emptyEntity",
+      "Highpercisionassetpath": "Entity/Item/99_Prop/0_emptyEntity"
+    },
+    {
+      "Id": 201022,
+      "Name": "茸茸绿礁",
+      "Featuretype": 6,
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/LuKa_JiaoShi/10093_StarFriends_JiaoShi_qingtai/10093_StarFriends_JiaoShi_qingtai",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Luka_JiaoShi/10094_StarFriends_JiaoShi_qingtai/10094_StarFriends_JiaoShi_qingtai"
+    }
+  ]
+}

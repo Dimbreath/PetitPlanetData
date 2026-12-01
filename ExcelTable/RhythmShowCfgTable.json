@@ -1,0 +1,76 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1324802933
+      },
+      "Level": 0,
+      "Practicetime": 20625,
+      "Gametime": 64375,
+      "Practicebpm": 90,
+      "Totalpoints": 45,
+      "Totalscore": 1500,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 120,
+      "Gamemusic": "632612328,1341346788",
+      "Gametimejson": "Data/Json/RhythmShow/EasyRhythmGameTime.json",
+      "Endmusic": "632612328,1229979071"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1324802932
+      },
+      "Level": 0,
+      "Practicetime": 20625,
+      "Gametime": 64375,
+      "Practicebpm": 90,
+      "Totalpoints": 24,
+      "Totalscore": 3500,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 110,
+      "Gamemusic": "632612328,1273938234",
+      "Gametimejson": "Data/Json/RhythmShow/1_EasyRhythmGameTime.json",
+      "Endmusic": "632612328,1229979071"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1324802931
+      },
+      "Level": 1,
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 41,
+      "Totalscore": 5000,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 150,
+      "Gamemusic": "632612328,1839845258",
+      "Gametimejson": "Data/Json/RhythmShow/2_MediumRhythmGameTime.json",
+      "Endmusic": "632612328,1229979071"
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1324802930
+      },
+      "Level": 2,
+      "Practicetime": 20625,
+      "Gametime": 85500,
+      "Practicebpm": 90,
+      "Totalpoints": 46,
+      "Totalscore": 5500,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1820555457",
+      "Gametimejson": "Data/Json/RhythmShow/3_HardRhythmGameTime.json",
+      "Endmusic": "632612328,1229979071"
+    }
+  ]
+}

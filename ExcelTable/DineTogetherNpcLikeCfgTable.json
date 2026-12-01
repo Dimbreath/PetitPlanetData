@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Cookstar": 1,
+      "Npclikescore": 20,
+      "Npclikepower": 50
+    },
+    {
+      "Cookstar": 2,
+      "Npclikescore": 25,
+      "Npclikepower": 50
+    },
+    {
+      "Cookstar": 3,
+      "Npclikescore": 30,
+      "Npclikepower": 50
+    }
+  ]
+}

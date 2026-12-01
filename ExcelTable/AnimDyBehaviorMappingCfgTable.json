@@ -1,0 +1,96 @@
+{
+  "Rows": [
+    {
+      "Id": "ATLState_Avatar_Action_PerformHoldable_Broom_SweepLoop",
+      "Behaviorid": "Behavior_LifeActivity_Sweep"
+    },
+    {
+      "Id": "ATLState_Avatar_Action_PerformHoldable_PuLaTiQuan_Use",
+      "Behaviorid": "Behavior_LifeActivity_Plati"
+    },
+    {
+      "Id": "ATLState_Avatar_Default_GrowthLevel_YongChun",
+      "Behaviorid": "Behavior_LifeActivity_YongChun"
+    },
+    {
+      "Id": "ATLState_Avatar_Default_PerformItem_DusterCrouchUseLoop",
+      "Behaviorid": "Behavior_LifeActivity_Wipe"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_BaDuanJin",
+      "Behaviorid": "Behavior_LifeActivity_Taichi"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_Dance",
+      "Behaviorid": "Behavior_LifeActivity_Dancing"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_Dance2",
+      "Behaviorid": "Behavior_LifeActivity_Dancing"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_Exercise",
+      "Behaviorid": "Behavior_LifeActivity_Exercise"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_FakeLyingLeft",
+      "Behaviorid": "Behavior_LifeActivity_FakeLyingLeft"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_FakeLyingRight",
+      "Behaviorid": "Behavior_LifeActivity_FakeLyingRight"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_GoProne",
+      "Behaviorid": "Behavior_LifeActivity_SitOnTheFloor_GoProne"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_JiXiangWu",
+      "Behaviorid": "Behavior_LifeActivity_Dancing"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_LookUp",
+      "Behaviorid": "Behavior_LifeActivity_LookUpToSky"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_PlayJianzi",
+      "Behaviorid": "Behavior_LifeActivity_PlayJianzi"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_RelaxLyingOnTheFloor",
+      "Behaviorid": "Behavior_LifeActivity_RelaxLyingOnTheFloor"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_Sing",
+      "Behaviorid": "Behavior_LifeActivity_Singing"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_SitInMeditation",
+      "Behaviorid": "Behavior_LifeActivity_SitInMeditation"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_SitInMeditationOpenEyes",
+      "Behaviorid": "Behavior_LifeActivity_SitInMeditation"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_SitOnTheFloorDizzy",
+      "Behaviorid": "Behavior_LifeActivity_SitOnTheFloor_Dizzy"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_Taichi",
+      "Behaviorid": "Behavior_LifeActivity_Taichi"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_WarmUp",
+      "Behaviorid": "Behavior_LifeActivity_WarmUp"
+    },
+    {
+      "Id": "ATLState_Avatar_Perform_WarmUp2",
+      "Behaviorid": "Behavior_LifeActivity_WarmUp"
+    },
+    {
+      "Id": "ATLState_Avatar_Reaction_AoWu",
+      "Behaviorid": "Behavior_LifeActivity_Singing"
+    }
+  ]
+}

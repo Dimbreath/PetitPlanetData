@@ -1,0 +1,1200 @@
+{
+  "Rows": [
+    {
+      "Id": 4,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.miyoushe.com/planet/",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 178934120
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 5,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://xhslink.com/m/2O5xw5kTQ6a",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Xiaohongshu.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 178934121
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 6,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://v.douyin.com/eiCVmh3hXwg",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 178934122
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 7,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://space.bilibili.com/3546622923377024",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Bizhan.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 178934123
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 9,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://weibo.com/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Weibo.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 178934125
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 10,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://v.kuaishou.com/KJXKT5Dz",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Kuaishou.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990379
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 12,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://mp.weixin.qq.com/s/Ap0v_G8JAUof45Id1V1K-w",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Weixin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990381
+      },
+      "Domestic": true
+    },
+    {
+      "Id": 13,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://x.com/PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990382
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 14,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.facebook.com/PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990383
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 15,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990384
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 16,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990385
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 17,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990386
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 18,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.reddit.com/r/PetitPlanet/",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Reddit.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990387
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 19,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 8,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990388
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 20,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990410
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 21,
+      "Activityid": 80052,
+      "Countrycode": null,
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 9,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990411
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 22,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://x.com/PetitPlanet_JP",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990412
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 23,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://www.youtube.com/@PetitPlanet_JP",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990413
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 24,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://www.tiktok.com/@petitplanet_jp",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990414
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 25,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://www.instagram.com/petitplanet.jp/",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990415
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 26,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990416
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 27,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990417
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 28,
+      "Activityid": 80052,
+      "Countrycode": "JP",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990418
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 29,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://www.facebook.com/PetitPlanetCHT/",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990419
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 30,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://www.youtube.com/@PetitPlanet_CHT",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990441
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 31,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://x.com/PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990442
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 32,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990443
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 33,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990444
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 34,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990445
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 35,
+      "Activityid": 80052,
+      "Countrycode": "TW",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990446
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 36,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.facebook.com/PetitPlanetID",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990447
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 37,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990448
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 38,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990449
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 39,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990450
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 40,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990472
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 41,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990473
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 42,
+      "Activityid": 80052,
+      "Countrycode": "ID",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990474
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 43,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.facebook.com/PetitPlanetTH/",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990475
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 44,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990476
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 45,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990477
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 46,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990478
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 47,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990479
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 48,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990480
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 49,
+      "Activityid": 80052,
+      "Countrycode": "TH",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990481
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 50,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://x.com/PetitPlanet_FR",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990503
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 51,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990504
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 52,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990505
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 53,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990506
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 54,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990507
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 55,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990508
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 56,
+      "Activityid": 80052,
+      "Countrycode": "FR",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990509
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 57,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://vk.com/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_VK.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990510
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 58,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990511
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 59,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990512
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 60,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990534
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 61,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990535
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 62,
+      "Activityid": 80052,
+      "Countrycode": "RU",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990536
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 63,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://cafe.naver.com/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_NaverCafe.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990537
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 64,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://x.com/PetitPlanet_KR",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990538
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 65,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://www.youtube.com/@PetitPlanet_KR",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990539
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 66,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990540
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 67,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990541
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 68,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990542
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 69,
+      "Activityid": 80052,
+      "Countrycode": "KR",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990543
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 70,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.facebook.com/PetitPlanetVN",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990565
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 71,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990566
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 72,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990567
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 73,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990568
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 74,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990569
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 75,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990570
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 76,
+      "Activityid": 80052,
+      "Countrycode": "VN",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990571
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 77,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://x.com/PetitPlanet_ES",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990572
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 78,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990573
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 79,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://www.tiktok.com/@petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990574
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 80,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://www.youtube.com/@PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990596
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 81,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990597
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 82,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990598
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 83,
+      "Activityid": 80052,
+      "Countrycode": "ES",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990599
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 84,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://www.facebook.com/PetitPlanetCHT/",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990600
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 85,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://www.youtube.com/@PetitPlanet_CHT",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990601
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 86,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://x.com/PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990602
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 87,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990603
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 88,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990604
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 89,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990605
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 90,
+      "Activityid": 80052,
+      "Countrycode": "HK",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990627
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 91,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://www.facebook.com/PetitPlanetCHT/",
+      "Rewardpoolid": 5,
+      "Displayorder": 1,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990628
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 92,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://www.youtube.com/@PetitPlanet_CHT",
+      "Rewardpoolid": 5,
+      "Displayorder": 2,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Youtube.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990629
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 93,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://x.com/PetitPlanetGame",
+      "Rewardpoolid": 5,
+      "Displayorder": 3,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990630
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 94,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://www.instagram.com/petitplanetgame",
+      "Rewardpoolid": 5,
+      "Displayorder": 4,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990631
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 95,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://www.twitch.tv/petitplanet",
+      "Rewardpoolid": 5,
+      "Displayorder": 6,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Twitch.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990632
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 96,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://discord.com/invite/petitplanetofficial",
+      "Rewardpoolid": 5,
+      "Displayorder": 5,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990633
+      },
+      "Domestic": false
+    },
+    {
+      "Id": 97,
+      "Activityid": 80052,
+      "Countrycode": "MO",
+      "Url": "https://www.hoyolab.com/circles/10/",
+      "Rewardpoolid": 5,
+      "Displayorder": 7,
+      "Socialmediaiconpath": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "TextidSocialmedianame": {
+        "A558629AC86B2EC8": 1251990634
+      },
+      "Domestic": false
+    }
+  ]
+}

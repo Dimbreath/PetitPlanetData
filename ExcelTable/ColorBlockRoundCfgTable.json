@@ -1,0 +1,44 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Round": 1,
+      "Blocknum": 3,
+      "Ablocklength": 0.05,
+      "Bblocklength": 0.15,
+      "Cblocklength": 0.2
+    },
+    {
+      "Id": 2,
+      "Round": 3,
+      "Blocknum": 3,
+      "Ablocklength": 0.05,
+      "Bblocklength": 0.1,
+      "Cblocklength": 0.15
+    },
+    {
+      "Id": 3,
+      "Round": 5,
+      "Blocknum": 2,
+      "Ablocklength": 0.05,
+      "Bblocklength": 0.1,
+      "Cblocklength": 0.1
+    },
+    {
+      "Id": 4,
+      "Round": 8,
+      "Blocknum": 1,
+      "Ablocklength": 0.05,
+      "Bblocklength": 0.05,
+      "Cblocklength": 0.05
+    },
+    {
+      "Id": 5,
+      "Round": 10,
+      "Blocknum": 1,
+      "Ablocklength": 0.025,
+      "Bblocklength": 0.025,
+      "Cblocklength": 0.025
+    }
+  ]
+}

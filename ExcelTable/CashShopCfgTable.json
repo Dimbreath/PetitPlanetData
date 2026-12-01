@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Nametext": "Battle_Pass_Mall_Buy_Goods_Name_1",
+      "Pic": "UISprite/Load/BattlePasss/Icon_BattlePasss_Card_2",
+      "Isbpcard": 0,
+      "Itemid": 200008,
+      "Itemcount": 2000,
+      "Moneytype": 200010,
+      "Price": 1000,
+      "Rewarditemid": 0,
+      "Rewarditemcount": 0
+    },
+    {
+      "Id": 2,
+      "Nametext": "Battle_Pass_Mall_Buy_Goods_Name_2",
+      "Pic": "UISprite/Load/BattlePasss/Icon_BattlePasss_Card_3",
+      "Isbpcard": 0,
+      "Itemid": 200008,
+      "Itemcount": 4200,
+      "Moneytype": 200010,
+      "Price": 2000,
+      "Rewarditemid": 0,
+      "Rewarditemcount": 0
+    },
+    {
+      "Id": 3,
+      "Nametext": "Battle_Pass_Mall_Buy_Goods_Name_3",
+      "Pic": "UISprite/Load/BattlePasss/Icon_BattlePasss_Card_4",
+      "Isbpcard": 0,
+      "Itemid": 200008,
+      "Itemcount": 6400,
+      "Moneytype": 200010,
+      "Price": 3000,
+      "Rewarditemid": 0,
+      "Rewarditemcount": 0
+    },
+    {
+      "Id": 4,
+      "Nametext": "Battle_Pass_Mall_Buy_Goods_Name_4",
+      "Pic": "UISprite/Load/BattlePasss/Icon_BattlePasss_Card_1",
+      "Isbpcard": 1,
+      "Itemid": 200008,
+      "Itemcount": 2500,
+      "Moneytype": 200010,
+      "Price": 500,
+      "Rewarditemid": 200008,
+      "Rewarditemcount": 2500
+    }
+  ]
+}

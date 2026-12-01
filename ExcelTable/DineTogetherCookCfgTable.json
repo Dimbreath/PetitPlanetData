@@ -1,0 +1,43 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cooktime": 10,
+      "Minurgencycookcd": 4,
+      "Maxurgencycookcd": 6,
+      "Urgencycookwindowphase": 4,
+      "Urgencycooktime": 3,
+      "Cookscore": 300,
+      "Urgencycookscore": 4000,
+      "Urgencycooklosescore": 2000,
+      "Cookupprobability": 100,
+      "Maxcookupprobability": 10000
+    },
+    {
+      "Id": 2,
+      "Cooktime": 10,
+      "Minurgencycookcd": 4,
+      "Maxurgencycookcd": 6,
+      "Urgencycookwindowphase": 4,
+      "Urgencycooktime": 3,
+      "Cookscore": 300,
+      "Urgencycookscore": 4000,
+      "Urgencycooklosescore": 2000,
+      "Cookupprobability": 100,
+      "Maxcookupprobability": 10000
+    },
+    {
+      "Id": 3,
+      "Cooktime": 10,
+      "Minurgencycookcd": 5,
+      "Maxurgencycookcd": 6,
+      "Urgencycookwindowphase": 4,
+      "Urgencycooktime": 3,
+      "Cookscore": 300,
+      "Urgencycookscore": 4000,
+      "Urgencycooklosescore": 2000,
+      "Cookupprobability": 100,
+      "Maxcookupprobability": 10000
+    }
+  ]
+}

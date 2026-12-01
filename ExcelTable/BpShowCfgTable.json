@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Tagid": 2,
+      "TextidBptitle": {
+        "A558629AC86B2EC8": 1381787511
+      },
+      "Bpadvpic": "UISprite/Load/BigPic/LittleCornerBigPic/Img_LittleCorner_Screen_Bg_1004.png",
+      "TextidBpadvdes": {
+        "A558629AC86B2EC8": 1039421574
+      },
+      "Rewardshow": [
+        2411,
+        61389,
+        201018
+      ]
+    }
+  ]
+}

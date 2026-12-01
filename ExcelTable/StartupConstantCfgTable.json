@@ -1,0 +1,11 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Boardtracker": 4018,
+      "Dailytasktabicon": "UISprite/Load/GalacticBazaar/Icon_GalacticBazaar_Bulletin_Tag_003",
+      "Startuptabicon": "UISprite/Load/GalacticBazaar/Icon_GalacticBazaar_Bulletin_Tag_001",
+      "Alaitabicon": "UISprite/Load/GalacticBazaar/Icon_GalacticBazaar_Bulletin_Tag_002"
+    }
+  ]
+}

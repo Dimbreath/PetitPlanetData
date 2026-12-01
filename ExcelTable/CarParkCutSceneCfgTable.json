@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Carid": 0,
+      "Cutsceneid": 0
+    },
+    {
+      "Carid": 1,
+      "Cutsceneid": 1
+    },
+    {
+      "Carid": 2,
+      "Cutsceneid": 2
+    },
+    {
+      "Carid": 3,
+      "Cutsceneid": 3
+    },
+    {
+      "Carid": 4,
+      "Cutsceneid": 4
+    },
+    {
+      "Carid": 5,
+      "Cutsceneid": 5
+    },
+    {
+      "Carid": 6,
+      "Cutsceneid": 6
+    },
+    {
+      "Carid": 7,
+      "Cutsceneid": 7
+    },
+    {
+      "Carid": 8,
+      "Cutsceneid": 8
+    }
+  ]
+}

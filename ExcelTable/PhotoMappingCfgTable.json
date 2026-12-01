@@ -1,0 +1,109 @@
+{
+  "Rows": [
+    {
+      "PhotoCfgId": 1,
+      "Onlinepermission": 0,
+      "CfgId": 130002
+    },
+    {
+      "PhotoCfgId": 2,
+      "Onlinepermission": 0,
+      "CfgId": 130003
+    },
+    {
+      "PhotoCfgId": 3,
+      "Onlinepermission": 0,
+      "CfgId": 130004
+    },
+    {
+      "PhotoCfgId": 4,
+      "Onlinepermission": 1,
+      "CfgId": 130005
+    },
+    {
+      "PhotoCfgId": 5,
+      "Onlinepermission": 1,
+      "CfgId": 130006
+    },
+    {
+      "PhotoCfgId": 6,
+      "Onlinepermission": 1,
+      "CfgId": 130007
+    },
+    {
+      "PhotoCfgId": 7,
+      "Onlinepermission": 0,
+      "CfgId": 150051
+    },
+    {
+      "PhotoCfgId": 8,
+      "Onlinepermission": 0,
+      "CfgId": 150052
+    },
+    {
+      "PhotoCfgId": 9,
+      "Onlinepermission": 0,
+      "CfgId": 150053
+    },
+    {
+      "PhotoCfgId": 10,
+      "Onlinepermission": 0,
+      "CfgId": 150054
+    },
+    {
+      "PhotoCfgId": 11,
+      "Onlinepermission": 0,
+      "CfgId": 150055
+    },
+    {
+      "PhotoCfgId": 12,
+      "Onlinepermission": 0,
+      "CfgId": 150061
+    },
+    {
+      "PhotoCfgId": 13,
+      "Onlinepermission": 0,
+      "CfgId": 150062
+    },
+    {
+      "PhotoCfgId": 14,
+      "Onlinepermission": 0,
+      "CfgId": 150063
+    },
+    {
+      "PhotoCfgId": 15,
+      "Onlinepermission": 0,
+      "CfgId": 150064
+    },
+    {
+      "PhotoCfgId": 16,
+      "Onlinepermission": 0,
+      "CfgId": 150067
+    },
+    {
+      "PhotoCfgId": 130008,
+      "Onlinepermission": 0,
+      "CfgId": 130008
+    },
+    {
+      "PhotoCfgId": 130009,
+      "Onlinepermission": 0,
+      "CfgId": 130009
+    },
+    {
+      "PhotoCfgId": 2043021,
+      "Onlinepermission": 0,
+      "CfgId": 150171
+    },
+    {
+      "PhotoCfgId": 2043022,
+      "Onlinepermission": 0,
+      "CfgId": 150172
+    },
+    {
+      "PhotoCfgId": 2043023,
+      "Onlinepermission": 0,
+      "CfgId": 150173
+    }
+  ]
+}

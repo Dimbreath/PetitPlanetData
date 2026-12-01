@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Pricestrategyid": 1,
+      "Index": 1,
+      "Price": 1,
+      "Cointype": 200020
+    },
+    {
+      "Pricestrategyid": 3,
+      "Index": 1,
+      "Price": 1,
+      "Cointype": 200029
+    }
+  ]
+}

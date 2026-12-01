@@ -1,0 +1,124 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Probability": 0,
+      "Num": 0,
+      "Drop": 40012
+    },
+    {
+      "Id": 1,
+      "Probability": 0,
+      "Num": 3,
+      "Drop": 40012
+    },
+    {
+      "Id": 2,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40012
+    },
+    {
+      "Id": 2,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40012
+    },
+    {
+      "Id": 2,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40012
+    },
+    {
+      "Id": 4,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40011
+    },
+    {
+      "Id": 4,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40011
+    },
+    {
+      "Id": 4,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40011
+    },
+    {
+      "Id": 5,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40009
+    },
+    {
+      "Id": 5,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40009
+    },
+    {
+      "Id": 5,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40009
+    },
+    {
+      "Id": 6,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40010
+    },
+    {
+      "Id": 6,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40010
+    },
+    {
+      "Id": 6,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40010
+    },
+    {
+      "Id": 7,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40023
+    },
+    {
+      "Id": 7,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40023
+    },
+    {
+      "Id": 7,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40023
+    },
+    {
+      "Id": 8,
+      "Probability": 1,
+      "Num": 0,
+      "Drop": 40025
+    },
+    {
+      "Id": 8,
+      "Probability": 0.75,
+      "Num": 3,
+      "Drop": 40025
+    },
+    {
+      "Id": 8,
+      "Probability": 0.1,
+      "Num": 6,
+      "Drop": 40025
+    }
+  ]
+}

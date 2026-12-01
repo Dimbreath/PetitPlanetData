@@ -1,0 +1,373 @@
+{
+  "Rows": [
+    {
+      "Bagtypeid": 1,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042210
+      },
+      "Datasorting": 1,
+      "Intobag": 10,
+      "Showitemtag": [
+        "赶海生物分类"
+      ],
+      "Showitemdetailstag": [
+        "栖息地"
+      ]
+    },
+    {
+      "Bagtypeid": 2,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042211
+      },
+      "Datasorting": 3,
+      "Intobag": 9,
+      "Showitemtag": [
+        "颜色",
+        "材质",
+        "艺术风格"
+      ],
+      "Showitemdetailstag": [
+        "家具",
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 3,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042212
+      },
+      "Datasorting": 4,
+      "Intobag": 9,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "家具"
+      ]
+    },
+    {
+      "Bagtypeid": 4,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042213
+      },
+      "Datasorting": 5,
+      "Intobag": 9,
+      "Showitemtag": [
+        "颜色",
+        "材质",
+        "艺术风格"
+      ],
+      "Showitemdetailstag": [
+        "家具",
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 5,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042214
+      },
+      "Datasorting": 1,
+      "Intobag": 2,
+      "Showitemtag": [
+        "颜色",
+        "材质",
+        "艺术风格"
+      ],
+      "Showitemdetailstag": [
+        "服装",
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 6,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042215
+      },
+      "Datasorting": 1,
+      "Intobag": 6,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 9,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": 1899042218
+      },
+      "Datasorting": 3,
+      "Intobag": 15,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 10,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233586
+      },
+      "Datasorting": 4,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 11,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233585
+      },
+      "Datasorting": 7,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 12,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233584
+      },
+      "Datasorting": 6,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 13,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233583
+      },
+      "Datasorting": 9,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 14,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233582
+      },
+      "Datasorting": 10,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": [
+        "产区分类"
+      ]
+    },
+    {
+      "Bagtypeid": 15,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233581
+      },
+      "Datasorting": 10,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 16,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233580
+      },
+      "Datasorting": 5,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 17,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233579
+      },
+      "Datasorting": 2,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 18,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233578
+      },
+      "Datasorting": 1,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 19,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233577
+      },
+      "Datasorting": 3,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 20,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233555
+      },
+      "Datasorting": 1,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 21,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233554
+      },
+      "Datasorting": 1,
+      "Intobag": 15,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 22,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233553
+      },
+      "Datasorting": 2,
+      "Intobag": 15,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 23,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233552
+      },
+      "Datasorting": 3,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 24,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233551
+      },
+      "Datasorting": 8,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 25,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233550
+      },
+      "Datasorting": 2,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 26,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233549
+      },
+      "Datasorting": 4,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 27,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233548
+      },
+      "Datasorting": 11,
+      "Intobag": 3,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 28,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233547
+      },
+      "Datasorting": 3,
+      "Intobag": 9,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 29,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233546
+      },
+      "Datasorting": 1,
+      "Intobag": 14,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 30,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233524
+      },
+      "Datasorting": 2,
+      "Intobag": 6,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 31,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233523
+      },
+      "Datasorting": 1,
+      "Intobag": 5,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 99,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -1259233329
+      },
+      "Datasorting": 1,
+      "Intobag": 5,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 100,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -381535454
+      },
+      "Datasorting": 1,
+      "Intobag": 8,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 101,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -381535453
+      },
+      "Datasorting": 1,
+      "Intobag": 12,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    },
+    {
+      "Bagtypeid": 102,
+      "TextidBagtypename": {
+        "A558629AC86B2EC8": -381535452
+      },
+      "Datasorting": 1,
+      "Intobag": 11,
+      "Showitemtag": [],
+      "Showitemdetailstag": []
+    }
+  ]
+}

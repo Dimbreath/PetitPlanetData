@@ -1,0 +1,84 @@
+{
+  "Rows": [
+    {
+      "Cheflevel": 1,
+      "Normalweight": 1000,
+      "Perfectweight": 0,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 2,
+      "Normalweight": 990,
+      "Perfectweight": 10,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 3,
+      "Normalweight": 989,
+      "Perfectweight": 11,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 4,
+      "Normalweight": 988,
+      "Perfectweight": 12,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 5,
+      "Normalweight": 987,
+      "Perfectweight": 13,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 6,
+      "Normalweight": 986,
+      "Perfectweight": 14,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 7,
+      "Normalweight": 985,
+      "Perfectweight": 15,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 8,
+      "Normalweight": 984,
+      "Perfectweight": 16,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 9,
+      "Normalweight": 982,
+      "Perfectweight": 18,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    },
+    {
+      "Cheflevel": 10,
+      "Normalweight": 980,
+      "Perfectweight": 20,
+      "Saltyweight": 0,
+      "Spicyweight": 0,
+      "Sweetweight": 0
+    }
+  ]
+}

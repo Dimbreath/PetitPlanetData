@@ -1,0 +1,58 @@
+{
+  "Rows": [
+    {
+      "Socialactivitylevel": 1,
+      "Levelscore": 50,
+      "Levelicon": "UISprite/Load/FamilyComment/10743_GameplayEntity_Station_lighthouse_star1_b.png",
+      "Levelmodel": "Scene/Model/Station/10743_GameplayEntity_Station_lighthouse_star1"
+    },
+    {
+      "Socialactivitylevel": 2,
+      "Levelscore": 50,
+      "Levelicon": "UISprite/Load/FamilyComment/10743_GameplayEntity_Station_lighthouse_star2_b.png",
+      "Levelmodel": "Scene/Model/Station/10743_GameplayEntity_Station_lighthouse_star2"
+    },
+    {
+      "Socialactivitylevel": 3,
+      "Levelscore": 100,
+      "Levelicon": "UISprite/Load/FamilyComment/10743_GameplayEntity_Station_lighthouse_star3_b.png",
+      "Levelmodel": "Scene/Model/Station/10743_GameplayEntity_Station_lighthouse_star3"
+    },
+    {
+      "Socialactivitylevel": 4,
+      "Levelscore": 200,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_moon1_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_moon1"
+    },
+    {
+      "Socialactivitylevel": 5,
+      "Levelscore": 400,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_moon2_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_moon2"
+    },
+    {
+      "Socialactivitylevel": 6,
+      "Levelscore": 600,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_moon3_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_moon3"
+    },
+    {
+      "Socialactivitylevel": 7,
+      "Levelscore": 800,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_sun1_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_sun1"
+    },
+    {
+      "Socialactivitylevel": 8,
+      "Levelscore": 1300,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_sun2_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_sun2"
+    },
+    {
+      "Socialactivitylevel": 9,
+      "Levelscore": 99999999,
+      "Levelicon": "UISprite/Load/FamilyComment/GameplayEntity_Station_lighthouse_sun3_b.png",
+      "Levelmodel": "Scene/Model/Station/GameplayEntity_Station_lighthouse_sun3"
+    }
+  ]
+}

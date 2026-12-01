@@ -1,0 +1,202 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Weathermode": "FINE",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Clear.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Clear_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 1
+    },
+    {
+      "Id": 2,
+      "Weathermode": "CLOUD",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Cloudy.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Cloudy_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 2
+    },
+    {
+      "Id": 3,
+      "Weathermode": "RAINCLOUD",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_RainClouds.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_RainClouds_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 3
+    },
+    {
+      "Id": 4,
+      "Weathermode": "RAIN",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Rain.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Rain_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 1187414506
+      },
+      "Descriptionpriority": 4
+    },
+    {
+      "Id": 5,
+      "Weathermode": "FINECLOUD",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Cloudy.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Cloudy_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 5
+    },
+    {
+      "Id": 6,
+      "Weathermode": "CLOUDFINE",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Clear.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Clear_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 6
+    },
+    {
+      "Id": 7,
+      "Weathermode": "FINERAIN",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Rain.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Rain_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 1187414509
+      },
+      "Descriptionpriority": 4
+    },
+    {
+      "Id": 8,
+      "Weathermode": "CLOUDRAIN",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Rain.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Rain_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 1187414510
+      },
+      "Descriptionpriority": 4
+    },
+    {
+      "Id": 9,
+      "Weathermode": "COMMON",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Sunny.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Sunny_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 9
+    },
+    {
+      "Id": 10,
+      "Weathermode": "EVENT_DAY",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Sunny.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Sunny_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 10
+    },
+    {
+      "Id": 11,
+      "Weathermode": "SNOW",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Snow.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Snow_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": -1844856022
+      },
+      "Descriptionpriority": 4
+    },
+    {
+      "Id": 1001,
+      "Weathermode": "RAINBOW",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Rainbow.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Rainbow_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 11
+    },
+    {
+      "Id": 1002,
+      "Weathermode": "FOGGY",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Sunny.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Sunny_B.png",
+      "Hideicon": 1,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 12
+    },
+    {
+      "Id": 1003,
+      "Weathermode": "METEORSHOWER",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_MeteorShower.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_MeteorShower_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 914856684
+      },
+      "Descriptionpriority": 13
+    },
+    {
+      "Id": 1004,
+      "Weathermode": "MAJORMETEORSHOWER",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_MeteorShower.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_MeteorShower_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 914856685
+      },
+      "Descriptionpriority": 13
+    },
+    {
+      "Id": 1005,
+      "Weathermode": "SURFACESNOW",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Sunny.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Sunny_B.png",
+      "Hideicon": 1,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 15
+    },
+    {
+      "Id": 1006,
+      "Weathermode": "SURFACEFROST",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Sunny.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Sunny_B.png",
+      "Hideicon": 1,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 16
+    },
+    {
+      "Id": 1007,
+      "Weathermode": "AURORA",
+      "Icon": "UISprite/Load/Weather/Icon_Weather_Aurora.png",
+      "Iconbig": "UISprite/Load/Weather/Icon_Weather_Aurora_B.png",
+      "Hideicon": 0,
+      "TextidDescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descriptionpriority": 17
+    }
+  ]
+}

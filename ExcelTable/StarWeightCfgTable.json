@@ -1,0 +1,235 @@
+{
+  "Rows": [
+    {
+      "Id": 0,
+      "Idtype": 7,
+      "Rank": 0,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 7,
+      "Rank": 1,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 7,
+      "Rank": 2,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 7,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 26,
+      "Rank": 2,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 26,
+      "Rank": 1,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 26,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 26,
+      "Rank": 0,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 50,
+      "Rank": 0,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 50,
+      "Rank": 1,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 50,
+      "Rank": 2,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 50,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 57,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 63,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 63,
+      "Rank": 1,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 63,
+      "Rank": 0,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 63,
+      "Rank": 2,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 66,
+      "Rank": 1,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 66,
+      "Rank": 2,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 66,
+      "Rank": 3,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    },
+    {
+      "Id": 0,
+      "Idtype": 66,
+      "Rank": 0,
+      "Level1": 70,
+      "Level2": 25,
+      "Level3": 5,
+      "Level4": 0,
+      "Level5": 0,
+      "Level6": 0
+    }
+  ]
+}

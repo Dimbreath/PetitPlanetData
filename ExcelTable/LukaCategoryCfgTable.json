@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Effectid": 1,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1362955034
+      },
+      "Lukacategoryicon": "UISprite/Load/PlanetTree/Icon_PlaneTree_Grass.png"
+    },
+    {
+      "Effectid": 2,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1362955033
+      },
+      "Lukacategoryicon": "UISprite/Load/PlanetTree/Icon_PlaneTree_Coastal.png"
+    },
+    {
+      "Effectid": 3,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1362955032
+      },
+      "Lukacategoryicon": "UISprite/Load/PlanetTree/Icon_PlaneTree_River.png"
+    },
+    {
+      "Effectid": 4,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1362955031
+      },
+      "Lukacategoryicon": "UISprite/Load/PlanetTree/Icon_PlaneTree_Cliff.png"
+    },
+    {
+      "Effectid": 5,
+      "TextidEffectname": {
+        "A558629AC86B2EC8": -1362955030
+      },
+      "Lukacategoryicon": "UISprite/Load/PlanetTree/Icon_PlaneTree_Sky.png"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 1,
+      "Rewardid": 10058,
+      "Iconpath": "UISprite/Load/Item/90046_Item_3PerformItem_shouchipaizi_s.png"
+    },
+    {
+      "Id": 2,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 2,
+      "Rewardid": 10059,
+      "Iconpath": "UISprite/Load/Item/200007_FortuneWheel_Ticket_s.png"
+    },
+    {
+      "Id": 3,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 3,
+      "Rewardid": 10060,
+      "Iconpath": "UISprite/Load/StarMarket/Icon_Coin_GalacticBazzar.png"
+    },
+    {
+      "Id": 4,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 4,
+      "Rewardid": 10061,
+      "Iconpath": "UISprite/Load/Item/200007_FortuneWheel_Ticket_s.png"
+    },
+    {
+      "Id": 5,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 5,
+      "Rewardid": 10062,
+      "Iconpath": "UISprite/Load/StarMarket/Icon_Coin_GalacticBazzar.png"
+    },
+    {
+      "Id": 6,
+      "Description": "初见任务奖励",
+      "Needtaskcount": 6,
+      "Rewardid": 10063,
+      "Iconpath": "UISprite/Load/Item/15081_Qianpo_GiftBox_s.png"
+    }
+  ]
+}

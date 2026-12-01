@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Carid": 1,
+      "Customizationid": 1,
+      "Customizationtype": "CAR_CUSTOMIZATION_TYPE_COLOR",
+      "Optiontype": "CAR_CUSTOMIZATION_OPTION_TYPE_REPLACE"
+    },
+    {
+      "Carid": 1,
+      "Customizationid": 2,
+      "Customizationtype": "CAR_CUSTOMIZATION_TYPE_FUEL_CAPACITY",
+      "Optiontype": "CAR_CUSTOMIZATION_OPTION_TYPE_UPGRADE"
+    }
+  ]
+}

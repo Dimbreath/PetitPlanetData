@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Marktype": "SCENE_ENTITY_MARK_GADGET",
+      "Sceneid": 2,
+      "Idlist": [
+        1101
+      ]
+    },
+    {
+      "Id": 2,
+      "Marktype": "SCENE_ENTITY_MARK_GADGET",
+      "Sceneid": 2,
+      "Idlist": [
+        1450
+      ]
+    },
+    {
+      "Id": 3,
+      "Marktype": "SCENE_ENTITY_MARK_NPC",
+      "Sceneid": 2,
+      "Idlist": [
+        5
+      ]
+    },
+    {
+      "Id": 4,
+      "Marktype": "SCENE_ENTITY_MARK_GADGET",
+      "Sceneid": 10021,
+      "Idlist": [
+        10213
+      ]
+    },
+    {
+      "Id": 5,
+      "Marktype": "SCENE_ENTITY_MARK_GADGET",
+      "Sceneid": 2,
+      "Idlist": [
+        26001
+      ]
+    },
+    {
+      "Id": 6,
+      "Marktype": "SCENE_ENTITY_MARK_GADGET",
+      "Sceneid": 2,
+      "Idlist": [
+        26000
+      ]
+    }
+  ]
+}

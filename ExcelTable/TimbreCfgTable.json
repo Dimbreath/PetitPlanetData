@@ -1,0 +1,463 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "Mobai",
+      "Ownertype": 0,
+      "Ownerid": 1007,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Big.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigB.json",
+      "Ttsspeaker": "diluc"
+    },
+    {
+      "Id": 2,
+      "Name": "Esassani",
+      "Ownertype": 0,
+      "Ownerid": 5,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": "mona"
+    },
+    {
+      "Id": 3,
+      "Name": "Frostia",
+      "Ownertype": 0,
+      "Ownerid": 1005,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": "qin"
+    },
+    {
+      "Id": 4,
+      "Name": "Glenn",
+      "Ownertype": 0,
+      "Ownerid": 3,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 5,
+      "Name": "Mors",
+      "Ownertype": 0,
+      "Ownerid": 7,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 6,
+      "Name": "Manna",
+      "Ownertype": 0,
+      "Ownerid": 11,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 8,
+      "Name": "Rebella",
+      "Ownertype": 0,
+      "Ownerid": 1008,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 9,
+      "Name": "Lauffie",
+      "Ownertype": 0,
+      "Ownerid": 1003,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 10,
+      "Name": "Suye",
+      "Ownertype": 0,
+      "Ownerid": 1004,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 11,
+      "Name": "Zeer",
+      "Ownertype": 0,
+      "Ownerid": 10,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 12,
+      "Name": "Laiyin",
+      "Ownertype": 0,
+      "Ownerid": 8,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": "venti"
+    },
+    {
+      "Id": 13,
+      "Name": "Tala",
+      "Ownertype": 0,
+      "Ownerid": 1006,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 14,
+      "Name": "Yunguo",
+      "Ownertype": 0,
+      "Ownerid": 1010,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 15,
+      "Name": "Isaki",
+      "Ownertype": 0,
+      "Ownerid": 1009,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 16,
+      "Name": "Msafiri",
+      "Ownertype": 0,
+      "Ownerid": 1013,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 17,
+      "Name": "Tuta",
+      "Ownertype": 0,
+      "Ownerid": 1014,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 18,
+      "Name": "Harpeno",
+      "Ownertype": 0,
+      "Ownerid": 1017,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 19,
+      "Name": "Caro",
+      "Ownertype": 0,
+      "Ownerid": 1016,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 20,
+      "Name": "Nerina",
+      "Ownertype": 0,
+      "Ownerid": 1015,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 21,
+      "Name": "Medowlyn",
+      "Ownertype": 0,
+      "Ownerid": 12,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 22,
+      "Name": "Dorjelang",
+      "Ownertype": 0,
+      "Ownerid": 1011,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Big.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigB.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 23,
+      "Name": "Nalo",
+      "Ownertype": 0,
+      "Ownerid": 14,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 24,
+      "Name": "Bhadra",
+      "Ownertype": 0,
+      "Ownerid": 1012,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 25,
+      "Name": "Aleo",
+      "Ownertype": 0,
+      "Ownerid": 78001,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 26,
+      "Name": "Civilla",
+      "Ownertype": 0,
+      "Ownerid": 78002,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 27,
+      "Name": "Goodman",
+      "Ownertype": 0,
+      "Ownerid": 78004,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 28,
+      "Name": "Roofus",
+      "Ownertype": 0,
+      "Ownerid": 505,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 29,
+      "Name": "Trixie",
+      "Ownertype": 0,
+      "Ownerid": 16,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 30,
+      "Name": "Kookoo",
+      "Ownertype": 0,
+      "Ownerid": 501,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 31,
+      "Name": "Quipu",
+      "Ownertype": 0,
+      "Ownerid": 2,
+      "Liptemplatepath": null,
+      "Multilantemplatepath": null,
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 32,
+      "Name": "Tika",
+      "Ownertype": 0,
+      "Ownerid": 1018,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Small.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigS.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 33,
+      "Name": "Heyu",
+      "Ownertype": 0,
+      "Ownerid": 1019,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/Medium.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigM.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 34,
+      "Name": "Miles",
+      "Ownertype": 0,
+      "Ownerid": 79005,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 35,
+      "Name": "Fella",
+      "Ownertype": 0,
+      "Ownerid": 80006,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 36,
+      "Name": "Riffe",
+      "Ownertype": 0,
+      "Ownerid": 80008,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 37,
+      "Name": "Matteo",
+      "Ownertype": 0,
+      "Ownerid": 78011,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 38,
+      "Name": "Olivia",
+      "Ownertype": 0,
+      "Ownerid": 80010,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 39,
+      "Name": "Oliver",
+      "Ownertype": 0,
+      "Ownerid": 80011,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 40,
+      "Name": "Kathy",
+      "Ownertype": 0,
+      "Ownerid": 78009,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 41,
+      "Name": "Kate",
+      "Ownertype": 0,
+      "Ownerid": 78007,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 42,
+      "Name": "Melon",
+      "Ownertype": 0,
+      "Ownerid": 78010,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 43,
+      "Name": "Iara",
+      "Ownertype": 0,
+      "Ownerid": 1020,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 44,
+      "Name": "Kauri",
+      "Ownertype": 0,
+      "Ownerid": 1021,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 45,
+      "Name": "Aleo",
+      "Ownertype": 0,
+      "Ownerid": 80001,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 46,
+      "Name": "Civilla",
+      "Ownertype": 0,
+      "Ownerid": 80002,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 47,
+      "Name": "Goodman",
+      "Ownertype": 0,
+      "Ownerid": 80003,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 48,
+      "Name": "Fella",
+      "Ownertype": 0,
+      "Ownerid": 78006,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 49,
+      "Name": "Nimue",
+      "Ownertype": 0,
+      "Ownerid": 80012,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 50,
+      "Name": "Maxwell",
+      "Ownertype": 0,
+      "Ownerid": 78012,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 51,
+      "Name": "Kylie",
+      "Ownertype": 0,
+      "Ownerid": 78013,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    },
+    {
+      "Id": 52,
+      "Name": "Pablo",
+      "Ownertype": 0,
+      "Ownerid": 78014,
+      "Liptemplatepath": "EditorRes/Performance/LipTemplateConfig/SmallRabbit.json",
+      "Multilantemplatepath": "EditorRes/Performance/LipLanguageConfig/LipLanguageConfigSRabbit.json",
+      "Ttsspeaker": null
+    }
+  ]
+}

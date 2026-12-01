@@ -1,0 +1,555 @@
+{
+  "Rows": [
+    {
+      "Lucaid": 201000,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042672
+      },
+      "Lucaitem": "201000",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201000_GameplayEntity_LucaHeart_XingWenCaoDi_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792528
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/2201000_GameplayEntity_LucaHeart_xingwencaodi_Img",
+      "Lucapreviewvideo": 11019,
+      "Lucaowner": 1007,
+      "Effect": "1",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar0007_Mors",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 1,
+      "Blockpt2": 0,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 4,
+      "Lucaunlocktafalevel": 20,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201001,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042671
+      },
+      "Lucaitem": "201001",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201001_GameplayEntity_LucaHeart_YunduoHeDao_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792529
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201001_GameplayEntity_LucaHeart_yiyezhuxi_Img",
+      "Lucapreviewvideo": 11020,
+      "Lucaowner": 1010,
+      "Effect": "2",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1010_Yunguo",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415045
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201002,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042670
+      },
+      "Lucaitem": "201002",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201002_GameplayEntity_LucaHeart_DuoJieLang_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792530
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/1003_GameplayEntity_LucaHeart_danxiashanya_Img",
+      "Lucapreviewvideo": 11003,
+      "Lucaowner": 1011,
+      "Effect": "4",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1011_Duojielang",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415046
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201003,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042669
+      },
+      "Lucaitem": "201003",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201003_GameplayEntity_LucaHeart_AiShaShaTan_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792531
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/1004_GameplayEntity_LucaHeart_fenseshatan_Img",
+      "Lucapreviewvideo": 11004,
+      "Lucaowner": 5,
+      "Effect": "3",
+      "Lucastarprefab": "Scene/Map/3_PartnerStar/NpcStar0012_Mianduo",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 15,
+      "Lucaunlocktafalevel": 15,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090006
+    },
+    {
+      "Lucaid": 201004,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042668
+      },
+      "Lucaitem": "201004",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201004_GameplayEntity_LucaHeart_yizuoqi_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792532
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201004_GameplayEntity_LucaHeart_zhuajixingyin_Img",
+      "Lucapreviewvideo": 11021,
+      "Lucaowner": 1009,
+      "Effect": "7",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415048
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": "5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201007,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042665
+      },
+      "Lucaitem": "201007",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201007_GameplayEntity_LucaHeart_MoersiJiaoShi_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792535
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201007_GameplayEntity_LucaHeart_chenjilongjiao_Img",
+      "Lucapreviewvideo": 11012,
+      "Lucaowner": 7,
+      "Effect": "6",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar0007_Mors",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 7,
+      "Lucaunlocktafalevel": 7,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090007
+    },
+    {
+      "Lucaid": 201008,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042664
+      },
+      "Lucaitem": "201008",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201008_GameplayEntity_LucaHeart_GeLianXingZuo_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792536
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201008_GameplayEntity_LucaHeart_songtaxingzuo_Img",
+      "Lucapreviewvideo": 11013,
+      "Lucaowner": 3,
+      "Effect": "9",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1010_Yunguo",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 10,
+      "Lucaunlocktafalevel": 10,
+      "Weatherdetecttype": "5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201009,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042663
+      },
+      "Lucaitem": "201009",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201009_GameplayEntity_LucaHeart_MianDuo_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792537
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201009_GameplayEntity_LucaHeart_mianjiaoluoyun_Img",
+      "Lucapreviewvideo": 11014,
+      "Lucaowner": 12,
+      "Effect": "10",
+      "Lucastarprefab": "Scene/Map/3_PartnerStar/NpcStar0012_Mianduo",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415053
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": "1,5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201010,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042641
+      },
+      "Lucaitem": "201010",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201010_GameplayEntity_LucaHeart_MoBai_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792559
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201010_GameplayEntity_LucaHeart_xingleicaodi_Img",
+      "Lucapreviewvideo": 11023,
+      "Lucaowner": 1007,
+      "Effect": "1",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1011_Duojielang",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 1,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 20,
+      "Lucaunlocktafalevel": 4,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201011,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042640
+      },
+      "Lucaitem": "201011",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201011_GameplayEntity_LucaHeart_MaoErXing_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792560
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201011_GameplayEntity_LucaHeart_lvzhoushenjing_Img",
+      "Lucapreviewvideo": 11022,
+      "Lucaowner": 1013,
+      "Effect": "7",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1012_Bayan",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415076
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": "5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201012,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042639
+      },
+      "Lucaitem": "201012",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201012_GameplayEntity_LucaHeart_ZhaoYanCaoDi_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792561
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201012_GameplayEntity_LucaHeart_zhaoyancaodi_Img",
+      "Lucapreviewvideo": 11032,
+      "Lucaowner": 16,
+      "Effect": "1",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_02",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 2,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 25,
+      "Lucaunlocktafalevel": 25,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201013,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042638
+      },
+      "Lucaitem": "201013",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201013_GameplayEntity_LucaHeart_YingZeShiYa_Pass_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792562
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201013_GameplayEntity_LucaHeart_yingzeshiya_Img",
+      "Lucapreviewvideo": 11029,
+      "Lucaowner": 1008,
+      "Effect": "4",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415078
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201014,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042637
+      },
+      "Lucaitem": "201014",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201014_GameplayEntity_LucaHeart_HuiYuLianXing_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792563
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201014_GameplayEntity_LucaHeart_huiyulianxing_Img",
+      "Lucapreviewvideo": 11026,
+      "Lucaowner": 1017,
+      "Effect": "9",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415079
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": "5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201015,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042636
+      },
+      "Lucaitem": "201015",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201015_GameplayEntity_LucaHeart_HeXiaCao_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792564
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201015_GameplayEntity_LucaHeart_hexiacaopi_Img",
+      "Lucapreviewvideo": 11027,
+      "Lucaowner": 1007,
+      "Effect": "12",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_03",
+      "Lucagalaxyid": 1,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 3,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201016,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042635
+      },
+      "Lucaitem": "201016",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201016_GameplayEntity_LucaHeart_TaFaCao_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792565
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201016_GameplayEntity_LucaHeart_tafacaopi_Img",
+      "Lucapreviewvideo": 11028,
+      "Lucaowner": 1007,
+      "Effect": "12",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_03",
+      "Lucagalaxyid": 2,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 3,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201018,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042633
+      },
+      "Lucaitem": "201018",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201018_GameplayEntity_LucaHeart_FenSeWenQuan_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792567
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201018_GameplayEntity_LucaHeart_wenquanshui_Img",
+      "Lucapreviewvideo": 11033,
+      "Lucaowner": 1007,
+      "Effect": "2",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_04",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 4,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 0
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201020,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042610
+      },
+      "Lucaitem": "201020",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201020_GameplayEntity_LucaHeart_HeYuYun_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792590
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201020_GameplayEntity_LucaHeart_xianhelinyun_Img",
+      "Lucapreviewvideo": 11034,
+      "Lucaowner": 1019,
+      "Effect": "10",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415106
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": "5,6,7,8,9",
+      "Performanceid": 3000090008
+    },
+    {
+      "Lucaid": 201021,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042609
+      },
+      "Lucaitem": "201021",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201021_GameplayEntity_LucaHeart_TaoHuaHeDao_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792591
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201021_GameplayEntity_LucaHeart_yongchunliushui_Img",
+      "Lucapreviewvideo": 11035,
+      "Lucaowner": 11,
+      "Effect": "2",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415107
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090004
+    },
+    {
+      "Lucaid": 201022,
+      "TextidLucaname": {
+        "A558629AC86B2EC8": -1227042608
+      },
+      "Lucaitem": "201022",
+      "Unlockdialoggroupid": 0,
+      "Lucaicon": "UISprite/Load/Item/201022_GameplayEntity_LucaHeart_LvRongJiaoShi_b",
+      "TextidLucadescribe": {
+        "A558629AC86B2EC8": 1108792592
+      },
+      "Lucapreview": "UISprite/Load/LucaHeart/201022_GameplayEntity_LucaHeart_rongronglvjiao_Img",
+      "Lucapreviewvideo": 11036,
+      "Lucaowner": 1018,
+      "Effect": "6",
+      "Lucastarprefab": "Scene/Map/PartnerStar/NpcStar1009_Isaki",
+      "Lucaunlocktip": "Luca_UnlockTip_01",
+      "Lucagalaxyid": 0,
+      "Blockpt1": 0,
+      "Blockpt2": 0,
+      "Lucafromtype": 1,
+      "TextidLucanpcreview": {
+        "A558629AC86B2EC8": 1866415108
+      },
+      "Lucaunlockhexialevel": 0,
+      "Lucaunlocktafalevel": 0,
+      "Weatherdetecttype": null,
+      "Performanceid": 3000090007
+    }
+  ]
+}

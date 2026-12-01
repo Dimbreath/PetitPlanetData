@@ -1,0 +1,949 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Index": 1,
+      "Actionlist": "1"
+    },
+    {
+      "Id": 1001,
+      "Index": 2,
+      "Actionlist": "2"
+    },
+    {
+      "Id": 1001,
+      "Index": 3,
+      "Actionlist": "3"
+    },
+    {
+      "Id": 2001,
+      "Index": 1,
+      "Actionlist": "1,1"
+    },
+    {
+      "Id": 2001,
+      "Index": 2,
+      "Actionlist": "2,2"
+    },
+    {
+      "Id": 2001,
+      "Index": 3,
+      "Actionlist": "3,3"
+    },
+    {
+      "Id": 2002,
+      "Index": 1,
+      "Actionlist": "1,2"
+    },
+    {
+      "Id": 2002,
+      "Index": 2,
+      "Actionlist": "1,3"
+    },
+    {
+      "Id": 2002,
+      "Index": 3,
+      "Actionlist": "2,1"
+    },
+    {
+      "Id": 2002,
+      "Index": 4,
+      "Actionlist": "2,3"
+    },
+    {
+      "Id": 2002,
+      "Index": 5,
+      "Actionlist": "3,1"
+    },
+    {
+      "Id": 2002,
+      "Index": 6,
+      "Actionlist": "3,2"
+    },
+    {
+      "Id": 2003,
+      "Index": 1,
+      "Actionlist": "1,1"
+    },
+    {
+      "Id": 2003,
+      "Index": 2,
+      "Actionlist": "2,2"
+    },
+    {
+      "Id": 2003,
+      "Index": 3,
+      "Actionlist": "3,3"
+    },
+    {
+      "Id": 2003,
+      "Index": 4,
+      "Actionlist": "1,2"
+    },
+    {
+      "Id": 2003,
+      "Index": 5,
+      "Actionlist": "1,3"
+    },
+    {
+      "Id": 2003,
+      "Index": 6,
+      "Actionlist": "2,1"
+    },
+    {
+      "Id": 2003,
+      "Index": 7,
+      "Actionlist": "2,3"
+    },
+    {
+      "Id": 2003,
+      "Index": 8,
+      "Actionlist": "3,1"
+    },
+    {
+      "Id": 2003,
+      "Index": 9,
+      "Actionlist": "3,2"
+    },
+    {
+      "Id": 3001,
+      "Index": 1,
+      "Actionlist": "1,1,1"
+    },
+    {
+      "Id": 3001,
+      "Index": 2,
+      "Actionlist": "2,2,2"
+    },
+    {
+      "Id": 3001,
+      "Index": 3,
+      "Actionlist": "3,3,3"
+    },
+    {
+      "Id": 3002,
+      "Index": 1,
+      "Actionlist": "1,1,2"
+    },
+    {
+      "Id": 3002,
+      "Index": 2,
+      "Actionlist": "1,1,3"
+    },
+    {
+      "Id": 3002,
+      "Index": 3,
+      "Actionlist": "2,2,1"
+    },
+    {
+      "Id": 3002,
+      "Index": 4,
+      "Actionlist": "2,2,3"
+    },
+    {
+      "Id": 3002,
+      "Index": 5,
+      "Actionlist": "3,3,1"
+    },
+    {
+      "Id": 3002,
+      "Index": 6,
+      "Actionlist": "3,3,2"
+    },
+    {
+      "Id": 3003,
+      "Index": 1,
+      "Actionlist": "1,2,2"
+    },
+    {
+      "Id": 3003,
+      "Index": 2,
+      "Actionlist": "1,3,3"
+    },
+    {
+      "Id": 3003,
+      "Index": 3,
+      "Actionlist": "2,1,1"
+    },
+    {
+      "Id": 3003,
+      "Index": 4,
+      "Actionlist": "2,3,3"
+    },
+    {
+      "Id": 3003,
+      "Index": 5,
+      "Actionlist": "3,1,1"
+    },
+    {
+      "Id": 3003,
+      "Index": 6,
+      "Actionlist": "3,2,2"
+    },
+    {
+      "Id": 3004,
+      "Index": 1,
+      "Actionlist": "1,2,1"
+    },
+    {
+      "Id": 3004,
+      "Index": 2,
+      "Actionlist": "1,3,1"
+    },
+    {
+      "Id": 3004,
+      "Index": 3,
+      "Actionlist": "2,1,2"
+    },
+    {
+      "Id": 3004,
+      "Index": 4,
+      "Actionlist": "2,3,2"
+    },
+    {
+      "Id": 3004,
+      "Index": 5,
+      "Actionlist": "3,1,3"
+    },
+    {
+      "Id": 3004,
+      "Index": 6,
+      "Actionlist": "3,2,3"
+    },
+    {
+      "Id": 3005,
+      "Index": 1,
+      "Actionlist": "1,2,3"
+    },
+    {
+      "Id": 3005,
+      "Index": 2,
+      "Actionlist": "1,3,2"
+    },
+    {
+      "Id": 3005,
+      "Index": 3,
+      "Actionlist": "2,1,3"
+    },
+    {
+      "Id": 3005,
+      "Index": 4,
+      "Actionlist": "2,3,1"
+    },
+    {
+      "Id": 3005,
+      "Index": 5,
+      "Actionlist": "3,2,1"
+    },
+    {
+      "Id": 3005,
+      "Index": 6,
+      "Actionlist": "3,1,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 1,
+      "Actionlist": "1,1,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 2,
+      "Actionlist": "1,1,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 3,
+      "Actionlist": "2,2,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 4,
+      "Actionlist": "2,2,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 5,
+      "Actionlist": "3,3,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 6,
+      "Actionlist": "3,3,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 7,
+      "Actionlist": "1,2,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 8,
+      "Actionlist": "1,3,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 9,
+      "Actionlist": "2,1,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 10,
+      "Actionlist": "2,3,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 11,
+      "Actionlist": "3,1,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 12,
+      "Actionlist": "3,2,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 13,
+      "Actionlist": "1,2,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 14,
+      "Actionlist": "1,3,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 15,
+      "Actionlist": "2,1,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 16,
+      "Actionlist": "2,3,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 17,
+      "Actionlist": "3,1,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 18,
+      "Actionlist": "3,2,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 19,
+      "Actionlist": "1,2,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 20,
+      "Actionlist": "1,3,2"
+    },
+    {
+      "Id": 3101,
+      "Index": 21,
+      "Actionlist": "2,1,3"
+    },
+    {
+      "Id": 3101,
+      "Index": 22,
+      "Actionlist": "2,3,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 23,
+      "Actionlist": "3,2,1"
+    },
+    {
+      "Id": 3101,
+      "Index": 24,
+      "Actionlist": "3,1,2"
+    },
+    {
+      "Id": 3102,
+      "Index": 1,
+      "Actionlist": "1,1,2"
+    },
+    {
+      "Id": 3102,
+      "Index": 2,
+      "Actionlist": "1,1,3"
+    },
+    {
+      "Id": 3102,
+      "Index": 3,
+      "Actionlist": "2,2,1"
+    },
+    {
+      "Id": 3102,
+      "Index": 4,
+      "Actionlist": "2,2,3"
+    },
+    {
+      "Id": 3102,
+      "Index": 5,
+      "Actionlist": "3,3,1"
+    },
+    {
+      "Id": 3102,
+      "Index": 6,
+      "Actionlist": "3,3,2"
+    },
+    {
+      "Id": 3102,
+      "Index": 7,
+      "Actionlist": "1,2,2"
+    },
+    {
+      "Id": 3102,
+      "Index": 8,
+      "Actionlist": "1,3,3"
+    },
+    {
+      "Id": 3102,
+      "Index": 9,
+      "Actionlist": "2,1,1"
+    },
+    {
+      "Id": 3102,
+      "Index": 10,
+      "Actionlist": "2,3,3"
+    },
+    {
+      "Id": 3102,
+      "Index": 11,
+      "Actionlist": "3,1,1"
+    },
+    {
+      "Id": 3102,
+      "Index": 12,
+      "Actionlist": "3,2,2"
+    },
+    {
+      "Id": 4001,
+      "Index": 1,
+      "Actionlist": "1,1,1,1"
+    },
+    {
+      "Id": 4001,
+      "Index": 2,
+      "Actionlist": "2,2,2,2"
+    },
+    {
+      "Id": 4001,
+      "Index": 3,
+      "Actionlist": "3,3,3,3"
+    },
+    {
+      "Id": 4002,
+      "Index": 1,
+      "Actionlist": "1,1,1,2"
+    },
+    {
+      "Id": 4002,
+      "Index": 2,
+      "Actionlist": "1,1,1,3"
+    },
+    {
+      "Id": 4002,
+      "Index": 3,
+      "Actionlist": "2,2,2,1"
+    },
+    {
+      "Id": 4002,
+      "Index": 4,
+      "Actionlist": "2,2,2,3"
+    },
+    {
+      "Id": 4002,
+      "Index": 5,
+      "Actionlist": "3,3,3,1"
+    },
+    {
+      "Id": 4002,
+      "Index": 6,
+      "Actionlist": "3,3,3,2"
+    },
+    {
+      "Id": 4003,
+      "Index": 1,
+      "Actionlist": "1,2,2,2"
+    },
+    {
+      "Id": 4003,
+      "Index": 2,
+      "Actionlist": "1,3,3,3"
+    },
+    {
+      "Id": 4003,
+      "Index": 3,
+      "Actionlist": "2,1,1,1"
+    },
+    {
+      "Id": 4003,
+      "Index": 4,
+      "Actionlist": "2,3,3,3"
+    },
+    {
+      "Id": 4003,
+      "Index": 5,
+      "Actionlist": "3,1,1,1"
+    },
+    {
+      "Id": 4003,
+      "Index": 6,
+      "Actionlist": "3,2,2,2"
+    },
+    {
+      "Id": 4004,
+      "Index": 1,
+      "Actionlist": "1,1,2,2"
+    },
+    {
+      "Id": 4004,
+      "Index": 2,
+      "Actionlist": "1,1,3,3"
+    },
+    {
+      "Id": 4004,
+      "Index": 3,
+      "Actionlist": "2,2,1,1"
+    },
+    {
+      "Id": 4004,
+      "Index": 4,
+      "Actionlist": "2,2,3,3"
+    },
+    {
+      "Id": 4004,
+      "Index": 5,
+      "Actionlist": "3,3,1,1"
+    },
+    {
+      "Id": 4004,
+      "Index": 6,
+      "Actionlist": "3,3,2,2"
+    },
+    {
+      "Id": 4005,
+      "Index": 1,
+      "Actionlist": "1,1,2,3"
+    },
+    {
+      "Id": 4005,
+      "Index": 2,
+      "Actionlist": "1,1,3,2"
+    },
+    {
+      "Id": 4005,
+      "Index": 3,
+      "Actionlist": "2,2,1,3"
+    },
+    {
+      "Id": 4005,
+      "Index": 4,
+      "Actionlist": "2,2,3,1"
+    },
+    {
+      "Id": 4005,
+      "Index": 5,
+      "Actionlist": "3,3,1,2"
+    },
+    {
+      "Id": 4005,
+      "Index": 6,
+      "Actionlist": "3,3,2,1"
+    },
+    {
+      "Id": 4006,
+      "Index": 1,
+      "Actionlist": "1,2,3,3"
+    },
+    {
+      "Id": 4006,
+      "Index": 2,
+      "Actionlist": "1,3,2,2"
+    },
+    {
+      "Id": 4006,
+      "Index": 3,
+      "Actionlist": "2,1,3,3"
+    },
+    {
+      "Id": 4006,
+      "Index": 4,
+      "Actionlist": "2,3,1,1"
+    },
+    {
+      "Id": 4006,
+      "Index": 5,
+      "Actionlist": "3,2,1,1"
+    },
+    {
+      "Id": 4006,
+      "Index": 6,
+      "Actionlist": "3,1,2,2"
+    },
+    {
+      "Id": 4007,
+      "Index": 1,
+      "Actionlist": "1,2,2,1"
+    },
+    {
+      "Id": 4007,
+      "Index": 2,
+      "Actionlist": "1,3,3,1"
+    },
+    {
+      "Id": 4007,
+      "Index": 3,
+      "Actionlist": "2,1,1,2"
+    },
+    {
+      "Id": 4007,
+      "Index": 4,
+      "Actionlist": "2,3,3,2"
+    },
+    {
+      "Id": 4007,
+      "Index": 5,
+      "Actionlist": "3,1,1,3"
+    },
+    {
+      "Id": 4007,
+      "Index": 6,
+      "Actionlist": "1,3,3,1"
+    },
+    {
+      "Id": 4008,
+      "Index": 1,
+      "Actionlist": "1,2,1,2"
+    },
+    {
+      "Id": 4008,
+      "Index": 2,
+      "Actionlist": "1,3,1,3"
+    },
+    {
+      "Id": 4008,
+      "Index": 3,
+      "Actionlist": "2,1,2,1"
+    },
+    {
+      "Id": 4008,
+      "Index": 4,
+      "Actionlist": "2,3,2,3"
+    },
+    {
+      "Id": 4008,
+      "Index": 5,
+      "Actionlist": "3,1,3,1"
+    },
+    {
+      "Id": 4008,
+      "Index": 6,
+      "Actionlist": "3,2,3,2"
+    },
+    {
+      "Id": 4009,
+      "Index": 1,
+      "Actionlist": "1,2,1,3"
+    },
+    {
+      "Id": 4009,
+      "Index": 2,
+      "Actionlist": "1,3,1,2"
+    },
+    {
+      "Id": 4009,
+      "Index": 3,
+      "Actionlist": "2,1,2,3"
+    },
+    {
+      "Id": 4009,
+      "Index": 4,
+      "Actionlist": "2,3,2,1"
+    },
+    {
+      "Id": 4009,
+      "Index": 5,
+      "Actionlist": "3,1,3,2"
+    },
+    {
+      "Id": 4009,
+      "Index": 6,
+      "Actionlist": "3,2,3,1"
+    },
+    {
+      "Id": 4010,
+      "Index": 1,
+      "Actionlist": "1,2,3,2"
+    },
+    {
+      "Id": 4010,
+      "Index": 2,
+      "Actionlist": "3,2,1,2"
+    },
+    {
+      "Id": 4010,
+      "Index": 3,
+      "Actionlist": "2,1,3,1"
+    },
+    {
+      "Id": 4010,
+      "Index": 4,
+      "Actionlist": "3,1,2,1"
+    },
+    {
+      "Id": 4010,
+      "Index": 5,
+      "Actionlist": "1,3,2,3"
+    },
+    {
+      "Id": 4010,
+      "Index": 6,
+      "Actionlist": "2,3,1,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 1,
+      "Actionlist": "1,1,2,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 2,
+      "Actionlist": "1,1,3,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 3,
+      "Actionlist": "2,2,1,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 4,
+      "Actionlist": "2,2,3,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 5,
+      "Actionlist": "3,3,1,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 6,
+      "Actionlist": "3,3,2,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 7,
+      "Actionlist": "1,2,3,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 8,
+      "Actionlist": "1,3,2,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 9,
+      "Actionlist": "2,1,3,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 10,
+      "Actionlist": "2,3,1,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 11,
+      "Actionlist": "3,2,1,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 12,
+      "Actionlist": "3,1,2,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 13,
+      "Actionlist": "1,2,2,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 14,
+      "Actionlist": "1,3,3,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 15,
+      "Actionlist": "2,1,1,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 16,
+      "Actionlist": "2,3,3,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 17,
+      "Actionlist": "3,1,1,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 18,
+      "Actionlist": "1,3,3,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 19,
+      "Actionlist": "1,2,1,2"
+    },
+    {
+      "Id": 4101,
+      "Index": 20,
+      "Actionlist": "1,3,1,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 21,
+      "Actionlist": "2,1,2,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 22,
+      "Actionlist": "2,3,2,3"
+    },
+    {
+      "Id": 4101,
+      "Index": 23,
+      "Actionlist": "3,1,3,1"
+    },
+    {
+      "Id": 4101,
+      "Index": 24,
+      "Actionlist": "3,2,3,2"
+    },
+    {
+      "Id": 5001,
+      "Index": 1,
+      "Actionlist": "1,1,1,2,3"
+    },
+    {
+      "Id": 5001,
+      "Index": 2,
+      "Actionlist": "1,1,1,3,2"
+    },
+    {
+      "Id": 5001,
+      "Index": 3,
+      "Actionlist": "2,2,2,1,3"
+    },
+    {
+      "Id": 5001,
+      "Index": 4,
+      "Actionlist": "2,2,2,3,1"
+    },
+    {
+      "Id": 5001,
+      "Index": 5,
+      "Actionlist": "3,3,3,1,2"
+    },
+    {
+      "Id": 5001,
+      "Index": 6,
+      "Actionlist": "3,3,3,2,1"
+    },
+    {
+      "Id": 5002,
+      "Index": 1,
+      "Actionlist": "1,2,2,2,3"
+    },
+    {
+      "Id": 5002,
+      "Index": 2,
+      "Actionlist": "1,3,3,3,2"
+    },
+    {
+      "Id": 5002,
+      "Index": 3,
+      "Actionlist": "2,1,1,1,3"
+    },
+    {
+      "Id": 5002,
+      "Index": 4,
+      "Actionlist": "2,3,3,3,1"
+    },
+    {
+      "Id": 5002,
+      "Index": 5,
+      "Actionlist": "3,1,1,1,2"
+    },
+    {
+      "Id": 5002,
+      "Index": 6,
+      "Actionlist": "3,2,2,2,1"
+    },
+    {
+      "Id": 5003,
+      "Index": 1,
+      "Actionlist": "1,2,3,3,3"
+    },
+    {
+      "Id": 5003,
+      "Index": 2,
+      "Actionlist": "2,1,3,3,3"
+    },
+    {
+      "Id": 5003,
+      "Index": 3,
+      "Actionlist": "2,3,1,1,1"
+    },
+    {
+      "Id": 5003,
+      "Index": 4,
+      "Actionlist": "3,2,1,1,1"
+    },
+    {
+      "Id": 5003,
+      "Index": 5,
+      "Actionlist": "1,3,2,2,2"
+    },
+    {
+      "Id": 5003,
+      "Index": 6,
+      "Actionlist": "3,1,2,2,2"
+    },
+    {
+      "Id": 5004,
+      "Index": 1,
+      "Actionlist": "1,1,2,1,1"
+    },
+    {
+      "Id": 5004,
+      "Index": 2,
+      "Actionlist": "1,1,3,1,1"
+    },
+    {
+      "Id": 5004,
+      "Index": 3,
+      "Actionlist": "2,2,1,2,2"
+    },
+    {
+      "Id": 5004,
+      "Index": 4,
+      "Actionlist": "2,2,3,2,2"
+    },
+    {
+      "Id": 5004,
+      "Index": 5,
+      "Actionlist": "3,3,1,3,3"
+    },
+    {
+      "Id": 5004,
+      "Index": 6,
+      "Actionlist": "3,3,2,3,3"
+    }
+  ]
+}

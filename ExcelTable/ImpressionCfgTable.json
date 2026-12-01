@@ -1,0 +1,32 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidImpressionname": {
+        "A558629AC86B2EC8": -1776639798
+      },
+      "Impressionicon": "UISprite/Load/SociaRecordInfo/Icon_Socia_StarSelect_1001"
+    },
+    {
+      "Id": 2,
+      "TextidImpressionname": {
+        "A558629AC86B2EC8": -1776639797
+      },
+      "Impressionicon": "UISprite/Load/SociaRecordInfo/Icon_Socia_StarSelect_1003"
+    },
+    {
+      "Id": 3,
+      "TextidImpressionname": {
+        "A558629AC86B2EC8": -1776639796
+      },
+      "Impressionicon": "UISprite/Load/SociaRecordInfo/Icon_Socia_StarSelect_1002"
+    },
+    {
+      "Id": 4,
+      "TextidImpressionname": {
+        "A558629AC86B2EC8": -1776639795
+      },
+      "Impressionicon": "UISprite/Load/SociaRecordInfo/Icon_Socia_StarSelect_1004"
+    }
+  ]
+}

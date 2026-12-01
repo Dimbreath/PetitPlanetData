@@ -1,0 +1,529 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "植物"
+    },
+    {
+      "Id": 2,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "水果"
+    },
+    {
+      "Id": 3,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "种子袋"
+    },
+    {
+      "Id": 4,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "作物种子"
+    },
+    {
+      "Id": 5,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "作物植株"
+    },
+    {
+      "Id": 6,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "植物种子"
+    },
+    {
+      "Id": 7,
+      "Bagtypeid": 1,
+      "Bagfilterid": 2,
+      "Bagfiltername": "植物",
+      "Itemtag": "植物植株"
+    },
+    {
+      "Id": 8,
+      "Bagtypeid": 1,
+      "Bagfilterid": 3,
+      "Bagfiltername": "素材",
+      "Itemtag": "矿石"
+    },
+    {
+      "Id": 9,
+      "Bagtypeid": 1,
+      "Bagfilterid": 3,
+      "Bagfiltername": "素材",
+      "Itemtag": "树枝"
+    },
+    {
+      "Id": 10,
+      "Bagtypeid": 1,
+      "Bagfilterid": 3,
+      "Bagfiltername": "素材",
+      "Itemtag": "素材"
+    },
+    {
+      "Id": 11,
+      "Bagtypeid": 1,
+      "Bagfilterid": 4,
+      "Bagfiltername": "食物",
+      "Itemtag": "食物"
+    },
+    {
+      "Id": 12,
+      "Bagtypeid": 1,
+      "Bagfilterid": 5,
+      "Bagfiltername": "烹饪",
+      "Itemtag": "炉灶"
+    },
+    {
+      "Id": 13,
+      "Bagtypeid": 1,
+      "Bagfilterid": 5,
+      "Bagfiltername": "烹饪",
+      "Itemtag": "厨具"
+    },
+    {
+      "Id": 14,
+      "Bagtypeid": 1,
+      "Bagfilterid": 5,
+      "Bagfiltername": "烹饪",
+      "Itemtag": "菜谱"
+    },
+    {
+      "Id": 15,
+      "Bagtypeid": 1,
+      "Bagfilterid": 6,
+      "Bagfiltername": "建造",
+      "Itemtag": "建筑"
+    },
+    {
+      "Id": 16,
+      "Bagtypeid": 1,
+      "Bagfilterid": 6,
+      "Bagfiltername": "建造",
+      "Itemtag": "伸缩板"
+    },
+    {
+      "Id": 17,
+      "Bagtypeid": 1,
+      "Bagfilterid": 6,
+      "Bagfiltername": "建造",
+      "Itemtag": "房屋"
+    },
+    {
+      "Id": 18,
+      "Bagtypeid": 1,
+      "Bagfilterid": 7,
+      "Bagfiltername": "其他",
+      "Itemtag": "纸飞机"
+    },
+    {
+      "Id": 19,
+      "Bagtypeid": 1,
+      "Bagfilterid": 7,
+      "Bagfiltername": "其他",
+      "Itemtag": "漂流箱"
+    },
+    {
+      "Id": 20,
+      "Bagtypeid": 1,
+      "Bagfilterid": 7,
+      "Bagfiltername": "其他",
+      "Itemtag": "动作卡"
+    },
+    {
+      "Id": 21,
+      "Bagtypeid": 1,
+      "Bagfilterid": 7,
+      "Bagfiltername": "其他",
+      "Itemtag": "NPC照片"
+    },
+    {
+      "Id": 22,
+      "Bagtypeid": 1,
+      "Bagfilterid": 8,
+      "Bagfiltername": "学习",
+      "Itemtag": "创想卡"
+    },
+    {
+      "Id": 23,
+      "Bagtypeid": 1,
+      "Bagfilterid": 8,
+      "Bagfiltername": "学习",
+      "Itemtag": "动作卡"
+    },
+    {
+      "Id": 24,
+      "Bagtypeid": 2,
+      "Bagfilterid": 1,
+      "Bagfiltername": "上装",
+      "Itemtag": "上装"
+    },
+    {
+      "Id": 25,
+      "Bagtypeid": 2,
+      "Bagfilterid": 2,
+      "Bagfiltername": "下装",
+      "Itemtag": "下装"
+    },
+    {
+      "Id": 26,
+      "Bagtypeid": 2,
+      "Bagfilterid": 3,
+      "Bagfiltername": "套装",
+      "Itemtag": "连衣裙"
+    },
+    {
+      "Id": 27,
+      "Bagtypeid": 2,
+      "Bagfilterid": 3,
+      "Bagfiltername": "套装",
+      "Itemtag": "连体裤"
+    },
+    {
+      "Id": 28,
+      "Bagtypeid": 2,
+      "Bagfilterid": 3,
+      "Bagfiltername": "套装",
+      "Itemtag": "套装"
+    },
+    {
+      "Id": 29,
+      "Bagtypeid": 2,
+      "Bagfilterid": 4,
+      "Bagfiltername": "鞋袜",
+      "Itemtag": "鞋子"
+    },
+    {
+      "Id": 30,
+      "Bagtypeid": 2,
+      "Bagfilterid": 4,
+      "Bagfiltername": "鞋袜",
+      "Itemtag": "袜子"
+    },
+    {
+      "Id": 31,
+      "Bagtypeid": 2,
+      "Bagfilterid": 5,
+      "Bagfiltername": "饰品",
+      "Itemtag": "手套"
+    },
+    {
+      "Id": 32,
+      "Bagtypeid": 2,
+      "Bagfilterid": 5,
+      "Bagfiltername": "饰品",
+      "Itemtag": "头戴物"
+    },
+    {
+      "Id": 33,
+      "Bagtypeid": 3,
+      "Bagfilterid": 5,
+      "Bagfiltername": "饰品",
+      "Itemtag": "面饰"
+    },
+    {
+      "Id": 34,
+      "Bagtypeid": 3,
+      "Bagfilterid": 5,
+      "Bagfiltername": "饰品",
+      "Itemtag": "眼镜"
+    },
+    {
+      "Id": 35,
+      "Bagtypeid": 4,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 36,
+      "Bagtypeid": 4,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 37,
+      "Bagtypeid": 4,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 38,
+      "Bagtypeid": 5,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 39,
+      "Bagtypeid": 6,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 40,
+      "Bagtypeid": 7,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 41,
+      "Bagtypeid": 8,
+      "Bagfilterid": 0,
+      "Bagfiltername": null,
+      "Itemtag": null
+    },
+    {
+      "Id": 42,
+      "Bagtypeid": 9,
+      "Bagfilterid": 1,
+      "Bagfiltername": "起居",
+      "Itemtag": "床"
+    },
+    {
+      "Id": 43,
+      "Bagtypeid": 9,
+      "Bagfilterid": 1,
+      "Bagfiltername": "起居",
+      "Itemtag": "沙发"
+    },
+    {
+      "Id": 44,
+      "Bagtypeid": 9,
+      "Bagfilterid": 1,
+      "Bagfiltername": "起居",
+      "Itemtag": "座椅"
+    },
+    {
+      "Id": 45,
+      "Bagtypeid": 9,
+      "Bagfilterid": 1,
+      "Bagfiltername": "起居",
+      "Itemtag": "餐桌"
+    },
+    {
+      "Id": 46,
+      "Bagtypeid": 9,
+      "Bagfilterid": 1,
+      "Bagfiltername": "起居",
+      "Itemtag": "置物桌"
+    },
+    {
+      "Id": 47,
+      "Bagtypeid": 9,
+      "Bagfilterid": 2,
+      "Bagfiltername": "柜架",
+      "Itemtag": "置物柜"
+    },
+    {
+      "Id": 48,
+      "Bagtypeid": 9,
+      "Bagfilterid": 2,
+      "Bagfiltername": "柜架",
+      "Itemtag": "厨浴柜"
+    },
+    {
+      "Id": 49,
+      "Bagtypeid": 9,
+      "Bagfilterid": 2,
+      "Bagfiltername": "柜架",
+      "Itemtag": "储物箱"
+    },
+    {
+      "Id": 50,
+      "Bagtypeid": 9,
+      "Bagfilterid": 2,
+      "Bagfiltername": "柜架",
+      "Itemtag": "置物架"
+    },
+    {
+      "Id": 51,
+      "Bagtypeid": 9,
+      "Bagfilterid": 3,
+      "Bagfiltername": "硬装",
+      "Itemtag": "地板"
+    },
+    {
+      "Id": 52,
+      "Bagtypeid": 9,
+      "Bagfilterid": 3,
+      "Bagfiltername": "硬装",
+      "Itemtag": "墙面"
+    },
+    {
+      "Id": 53,
+      "Bagtypeid": 9,
+      "Bagfilterid": 3,
+      "Bagfiltername": "硬装",
+      "Itemtag": "窗户"
+    },
+    {
+      "Id": 54,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "隔断"
+    },
+    {
+      "Id": 55,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "工艺品"
+    },
+    {
+      "Id": 56,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "装饰画"
+    },
+    {
+      "Id": 57,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "学术用品"
+    },
+    {
+      "Id": 58,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "盆栽"
+    },
+    {
+      "Id": 59,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "餐饮用品"
+    },
+    {
+      "Id": 60,
+      "Bagtypeid": 9,
+      "Bagfilterid": 4,
+      "Bagfiltername": "装饰物",
+      "Itemtag": "家居用品"
+    },
+    {
+      "Id": 61,
+      "Bagtypeid": 9,
+      "Bagfilterid": 5,
+      "Bagfiltername": "功能家具",
+      "Itemtag": "照明家具"
+    },
+    {
+      "Id": 62,
+      "Bagtypeid": 9,
+      "Bagfilterid": 5,
+      "Bagfiltername": "功能家具",
+      "Itemtag": "家居电器"
+    },
+    {
+      "Id": 63,
+      "Bagtypeid": 9,
+      "Bagfilterid": 5,
+      "Bagfiltername": "功能家具",
+      "Itemtag": "娱乐家具"
+    },
+    {
+      "Id": 64,
+      "Bagtypeid": 9,
+      "Bagfilterid": 5,
+      "Bagfiltername": "功能家具",
+      "Itemtag": "厨房电器"
+    },
+    {
+      "Id": 65,
+      "Bagtypeid": 9,
+      "Bagfilterid": 5,
+      "Bagfiltername": "功能家具",
+      "Itemtag": "洗浴"
+    },
+    {
+      "Id": 66,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "建筑景观"
+    },
+    {
+      "Id": 67,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "水景"
+    },
+    {
+      "Id": 68,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "石景"
+    },
+    {
+      "Id": 69,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "草木景观"
+    },
+    {
+      "Id": 70,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "机械景观"
+    },
+    {
+      "Id": 71,
+      "Bagtypeid": 9,
+      "Bagfilterid": 6,
+      "Bagfiltername": "户外布设",
+      "Itemtag": "户外装饰"
+    },
+    {
+      "Id": 72,
+      "Bagtypeid": 10,
+      "Bagfilterid": 1,
+      "Bagfiltername": "淡水鱼",
+      "Itemtag": "淡水鱼"
+    },
+    {
+      "Id": 73,
+      "Bagtypeid": 10,
+      "Bagfilterid": 2,
+      "Bagfiltername": "海鱼",
+      "Itemtag": "海鱼"
+    },
+    {
+      "Id": 74,
+      "Bagtypeid": 10,
+      "Bagfilterid": 3,
+      "Bagfiltername": "昆虫",
+      "Itemtag": "昆虫"
+    },
+    {
+      "Id": 75,
+      "Bagtypeid": 10,
+      "Bagfilterid": 4,
+      "Bagfiltername": "赶海生物",
+      "Itemtag": "潮汐生物"
+    }
+  ]
+}

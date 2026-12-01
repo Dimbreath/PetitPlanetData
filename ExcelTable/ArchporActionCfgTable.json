@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Archporgroup": 0,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_Idle",
+      "Randomtime": null,
+      "Randomsecond": null
+    },
+    {
+      "Archporgroup": 1,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlay1",
+      "Randomtime": "1,3",
+      "Randomsecond": "5,10"
+    },
+    {
+      "Archporgroup": 2,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlay2",
+      "Randomtime": "1,3",
+      "Randomsecond": "5,10"
+    },
+    {
+      "Archporgroup": 3,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlay3",
+      "Randomtime": "1,3",
+      "Randomsecond": "5,10"
+    },
+    {
+      "Archporgroup": 4,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlayTogether1A",
+      "Randomtime": null,
+      "Randomsecond": null
+    },
+    {
+      "Archporgroup": 4,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlayTogether1B",
+      "Randomtime": null,
+      "Randomsecond": null
+    },
+    {
+      "Archporgroup": 4,
+      "Archporplanetactiontag": "ATLState_Gadget_Atchpor_PlanetPlayTogether1C",
+      "Randomtime": null,
+      "Randomsecond": null
+    }
+  ]
+}

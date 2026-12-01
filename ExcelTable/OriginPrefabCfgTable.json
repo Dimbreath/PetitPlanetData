@@ -1,0 +1,189 @@
+{
+  "Rows": [
+    {
+      "Tag": "Bath",
+      "Name": "浴缸",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/204_XiYu/yugangOrigin.prefab"
+    },
+    {
+      "Tag": "ChangeCloth",
+      "Name": "打开换装APP时装界面",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/UseDressUpMirrorOrigin.prefab"
+    },
+    {
+      "Tag": "ChangeFace",
+      "Name": "打开换装APP梳妆界面",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/UseMakeUpMirrorOrigin.prefab"
+    },
+    {
+      "Tag": "Clock",
+      "Name": "时钟",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/4_Hang/401_BiGua/ClockOrigin.prefab"
+    },
+    {
+      "Tag": "DiaoYi",
+      "Name": "吊椅",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/1_Furn/102_ZuoYi/diaoyiOrigin.prefab"
+    },
+    {
+      "Tag": "OpenClose",
+      "Name": "常规双次交互改状态",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/OpenCloseOrigin.prefab"
+    },
+    {
+      "Tag": "Pingmudonghua",
+      "Name": "显示屏序列帧动画播放",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/202_DianQi/screenHolderorigin.prefab"
+    },
+    {
+      "Tag": "PushPullDoor",
+      "Name": "推拉门",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/PushPullDoorOrigin.prefab"
+    },
+    {
+      "Tag": "Recation",
+      "Name": "单次交互播动画",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/IdleRunningOrigin.prefab"
+    },
+    {
+      "Tag": "Rotation",
+      "Name": "旋转（风扇）",
+      "Originasset": "Assets/MoleRes/Rel/SRes/Entity/Furniture/2_Func/205_QingJie/fanOrigin.prefab"
+    },
+    {
+      "Tag": "Stool",
+      "Name": "马桶",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/204_XiYu/stoolOrigin.prefab"
+    },
+    {
+      "Tag": "Swing",
+      "Name": "秋千",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/1_Furn/102_ZuoYi/qiuqianOrigin.prefab"
+    },
+    {
+      "Tag": "TangYi",
+      "Name": "躺椅",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/11_BasicFurn/1101_Chuang/tangyiOrigin.prefab"
+    },
+    {
+      "Tag": "WaterWheel",
+      "Name": "水车",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/OpenCloseRotaterOrigin.prefab"
+    },
+    {
+      "Tag": "Wenquan",
+      "Name": "温泉",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/11_BasicFurn/102_ZuoYi/wenquanOrigin.prefab"
+    },
+    {
+      "Tag": "Window",
+      "Name": "壁挂物挖孔",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/5_Hdec/504_ChuangHu/window_origin.prefab"
+    },
+    {
+      "Tag": "XiaoYaoYi",
+      "Name": "小摇椅（摇摇木马）",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/11_BasicFurn/102_ZuoYi/xiaoyaoyiOrigin.prefab"
+    },
+    {
+      "Tag": "Xishouchi",
+      "Name": "洗手池",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/204_XiYu/xishoutaiOrigin1.prefab"
+    },
+    {
+      "Tag": "YaoYi",
+      "Name": "摇椅",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/11_BasicFurn/1101_Chuang/yaoyiOrigin.prefab"
+    },
+    {
+      "Tag": "减速地砖",
+      "Name": "减速地砖",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/texiaodizhuanOrigin.prefab"
+    },
+    {
+      "Tag": "单边秋千",
+      "Name": "单边秋千",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/1_Furn/102_ZuoYi/danbianqiuqianOrigin"
+    },
+    {
+      "Tag": "双人热气球",
+      "Name": "双人热气球",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/1_Furn/102_ZuoYi/shuangrenzuoyiOrigin.prefab"
+    },
+    {
+      "Tag": "大鼓",
+      "Name": "新春打鼓，双面",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/16_DecorFurn/1606_Dimian/DaGuOrigin.prefab"
+    },
+    {
+      "Tag": "守卫桩",
+      "Name": "自有节奏开关门",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/shouweizhuangOrigin.prefab"
+    },
+    {
+      "Tag": "工具台",
+      "Name": "工具台",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/1_Furn/106_Gongjutai/gongjutai_origin.prefab"
+    },
+    {
+      "Tag": "房屋",
+      "Name": "房屋",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Environment/9_Building/Houseorigin.prefab"
+    },
+    {
+      "Tag": "旋转",
+      "Name": "旋转（随转随停）",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/Common/OpenCloseRotaterOrigin.prefab"
+    },
+    {
+      "Tag": "生态缸",
+      "Name": "生态缸",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/3_Deco/301_XiaoBaiJian/shengtaigangOrigin.prefab"
+    },
+    {
+      "Tag": "磨石机",
+      "Name": "热贝尔磨石机专用",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/3_Deco/302_DaBaiJian/2140_Furn_302dabaijian_yingxueyanjiagongtai_origin.prefab"
+    },
+    {
+      "Tag": "跷跷板",
+      "Name": "跷跷板",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/17_OutdFurn/1701_Yule/qiaoqiaobanOrigin"
+    },
+    {
+      "Tag": "闸机",
+      "Name": "单向门",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/zhajiOrigin.prefab"
+    },
+    {
+      "Tag": "非交互窗",
+      "Name": "非交互窗",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/5_Hdec/504_ChuangHu/window_normal_origin.prefab"
+    },
+    {
+      "Tag": "音乐地砖",
+      "Name": "音乐地砖",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/yinyuedizhuanOrigin.prefab"
+    },
+    {
+      "Tag": "领奖台1号",
+      "Name": "领奖台20",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/1haolingjiangtaiOrigin.prefab"
+    },
+    {
+      "Tag": "领奖台2号",
+      "Name": "领奖台30",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/2haolingjiangtaiOrigin.prefab"
+    },
+    {
+      "Tag": "领奖台3号",
+      "Name": "领奖台40",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/3haolingjiangtaiOrigin.prefab"
+    },
+    {
+      "Tag": "鱼沙包",
+      "Name": "伊佐奇特殊鱼沙包",
+      "Originasset": "Assets/EditorRes/OriginPrefab/Entity/Furniture/2_Func/206_YuLe/yushabaoOrigin.prefab"
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 12,
+      "Favorlevel": 2,
+      "Giftpool1": 991202,
+      "Giftpool2": 991202,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 2,
+      "Npcid": 12,
+      "Favorlevel": 99,
+      "Giftpool1": 991202,
+      "Giftpool2": 991202,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 3,
+      "Npcid": 1005,
+      "Favorlevel": 2,
+      "Giftpool1": 1002,
+      "Giftpool2": 1002,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 4,
+      "Npcid": 1005,
+      "Favorlevel": 99,
+      "Giftpool1": 1002,
+      "Giftpool2": 1002,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 5,
+      "Npcid": 1009,
+      "Favorlevel": 2,
+      "Giftpool1": 100902,
+      "Giftpool2": 100902,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 6,
+      "Npcid": 1009,
+      "Favorlevel": 99,
+      "Giftpool1": 100902,
+      "Giftpool2": 100902,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 7,
+      "Npcid": 1010,
+      "Favorlevel": 2,
+      "Giftpool1": 101002,
+      "Giftpool2": 101002,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 8,
+      "Npcid": 1010,
+      "Favorlevel": 99,
+      "Giftpool1": 101002,
+      "Giftpool2": 101002,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 9,
+      "Npcid": 1011,
+      "Favorlevel": 2,
+      "Giftpool1": 101102,
+      "Giftpool2": 101102,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 10,
+      "Npcid": 1011,
+      "Favorlevel": 99,
+      "Giftpool1": 101102,
+      "Giftpool2": 101102,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 11,
+      "Npcid": 1012,
+      "Favorlevel": 2,
+      "Giftpool1": 101202,
+      "Giftpool2": 101202,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 12,
+      "Npcid": 1012,
+      "Favorlevel": 99,
+      "Giftpool1": 101202,
+      "Giftpool2": 101202,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 13,
+      "Npcid": 1013,
+      "Favorlevel": 2,
+      "Giftpool1": 101302,
+      "Giftpool2": 101302,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 14,
+      "Npcid": 1013,
+      "Favorlevel": 99,
+      "Giftpool1": 101302,
+      "Giftpool2": 101302,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 15,
+      "Npcid": 1008,
+      "Favorlevel": 2,
+      "Giftpool1": 100802,
+      "Giftpool2": 100802,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 16,
+      "Npcid": 1008,
+      "Favorlevel": 99,
+      "Giftpool1": 100802,
+      "Giftpool2": 100802,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 17,
+      "Npcid": 1015,
+      "Favorlevel": 2,
+      "Giftpool1": 1025,
+      "Giftpool2": 1025,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 18,
+      "Npcid": 1015,
+      "Favorlevel": 99,
+      "Giftpool1": 1025,
+      "Giftpool2": 1025,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 19,
+      "Npcid": 1017,
+      "Favorlevel": 2,
+      "Giftpool1": 101702,
+      "Giftpool2": 101702,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 20,
+      "Npcid": 1017,
+      "Favorlevel": 99,
+      "Giftpool1": 101702,
+      "Giftpool2": 101702,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 21,
+      "Npcid": 11,
+      "Favorlevel": 2,
+      "Giftpool1": 991102,
+      "Giftpool2": 991102,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 22,
+      "Npcid": 11,
+      "Favorlevel": 99,
+      "Giftpool1": 991102,
+      "Giftpool2": 991102,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 23,
+      "Npcid": 1018,
+      "Favorlevel": 2,
+      "Giftpool1": 101802,
+      "Giftpool2": 101802,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 24,
+      "Npcid": 1018,
+      "Favorlevel": 99,
+      "Giftpool1": 101802,
+      "Giftpool2": 101802,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 25,
+      "Npcid": 1019,
+      "Favorlevel": 2,
+      "Giftpool1": 101902,
+      "Giftpool2": 101902,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 26,
+      "Npcid": 1019,
+      "Favorlevel": 99,
+      "Giftpool1": 101902,
+      "Giftpool2": 101902,
+      "Giftpool3": 1001
+    },
+    {
+      "Id": 9999,
+      "Npcid": 0,
+      "Favorlevel": 99,
+      "Giftpool1": 1000,
+      "Giftpool2": 1000,
+      "Giftpool3": 1001
+    }
+  ]
+}

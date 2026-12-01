@@ -1,0 +1,59 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "车",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Car"
+    },
+    {
+      "Id": 2,
+      "Name": "商店",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Shopping"
+    },
+    {
+      "Id": 3,
+      "Name": "房屋升级",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_HouseUpgrade"
+    },
+    {
+      "Id": 4,
+      "Name": "聊一聊",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Chat"
+    },
+    {
+      "Id": 5,
+      "Name": "生态球",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_EcoBall"
+    },
+    {
+      "Id": 6,
+      "Name": "礼物",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Gift"
+    },
+    {
+      "Id": 7,
+      "Name": "邀请NPC上岛",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_InviteSettle"
+    },
+    {
+      "Id": 8,
+      "Name": "好友邀请或拜访",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Move"
+    },
+    {
+      "Id": 9,
+      "Name": "出售",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Sell"
+    },
+    {
+      "Id": 10,
+      "Name": "购物",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Shopping"
+    },
+    {
+      "Id": 11,
+      "Name": "车站",
+      "Icon": "UISprite/Load/Icon/DialogIcon/DialogIcon_Station"
+    }
+  ]
+}

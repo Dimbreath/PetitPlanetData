@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Droplimittype": 2,
+      "Number": 2
+    },
+    {
+      "Id": 2,
+      "Droplimittype": 2,
+      "Number": 2
+    },
+    {
+      "Id": 3,
+      "Droplimittype": 1,
+      "Number": 1
+    },
+    {
+      "Id": 4,
+      "Droplimittype": 2,
+      "Number": 2
+    },
+    {
+      "Id": 5,
+      "Droplimittype": 2,
+      "Number": 1
+    },
+    {
+      "Id": 6,
+      "Droplimittype": 2,
+      "Number": 3
+    },
+    {
+      "Id": 7,
+      "Droplimittype": 2,
+      "Number": 5
+    }
+  ]
+}

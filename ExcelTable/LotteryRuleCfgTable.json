@@ -1,0 +1,13 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Lotteryid": 1,
+      "Accumulatethreshold": 3,
+      "Tagettag": "帽子",
+      "Accumulateconditiontype": "DRAWN_AND_MATCH_TAG",
+      "Ispoolfilterbytargettag": 1,
+      "Ispoolfilteroutobtained": 1
+    }
+  ]
+}

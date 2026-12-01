@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spinteractionid": 8,
+      "Insecttag": 33,
+      "Insectgap": 0,
+      "Playerwinrate": 100,
+      "TextidRatetext": {
+        "A558629AC86B2EC8": -1974722718
+      }
+    },
+    {
+      "Id": 2,
+      "Spinteractionid": 8,
+      "Insecttag": 33,
+      "Insectgap": -0.5,
+      "Playerwinrate": 50,
+      "TextidRatetext": {
+        "A558629AC86B2EC8": -1974722717
+      }
+    },
+    {
+      "Id": 3,
+      "Spinteractionid": 8,
+      "Insecttag": 33,
+      "Insectgap": -10000,
+      "Playerwinrate": 10,
+      "TextidRatetext": {
+        "A558629AC86B2EC8": -1974722716
+      }
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "Rows": [
+    {
+      "Goalindex": 0,
+      "Goaltype": "Default"
+    },
+    {
+      "Goalindex": 1,
+      "Goaltype": "广播体操"
+    },
+    {
+      "Goalindex": 2,
+      "Goaltype": "看书"
+    },
+    {
+      "Goalindex": 3,
+      "Goaltype": "吃吃喝喝"
+    },
+    {
+      "Goalindex": 4,
+      "Goaltype": "浇花"
+    },
+    {
+      "Goalindex": 5,
+      "Goaltype": "捕虫"
+    },
+    {
+      "Goalindex": 6,
+      "Goaltype": "钓鱼"
+    },
+    {
+      "Goalindex": 7,
+      "Goaltype": "观察（自然系）"
+    },
+    {
+      "Goalindex": 8,
+      "Goaltype": "观察（家具系）"
+    },
+    {
+      "Goalindex": 9,
+      "Goaltype": "拍照（自然系）"
+    },
+    {
+      "Goalindex": 10,
+      "Goaltype": "看风景"
+    },
+    {
+      "Goalindex": 11,
+      "Goaltype": "看电视"
+    },
+    {
+      "Goalindex": 12,
+      "Goaltype": "坐着休息"
+    },
+    {
+      "Goalindex": 13,
+      "Goaltype": "冲刺"
+    },
+    {
+      "Goalindex": 14,
+      "Goaltype": "跳舞"
+    },
+    {
+      "Goalindex": 15,
+      "Goaltype": "热身"
+    },
+    {
+      "Goalindex": 16,
+      "Goaltype": "踢毽子"
+    },
+    {
+      "Goalindex": 17,
+      "Goaltype": "太极拳"
+    },
+    {
+      "Goalindex": 18,
+      "Goaltype": "唱歌"
+    },
+    {
+      "Goalindex": 19,
+      "Goaltype": "赶海"
+    },
+    {
+      "Goalindex": 20,
+      "Goaltype": "观察天空"
+    },
+    {
+      "Goalindex": 21,
+      "Goaltype": "打扫卫生"
+    },
+    {
+      "Goalindex": 22,
+      "Goaltype": "前往万象馆"
+    },
+    {
+      "Goalindex": 23,
+      "Goaltype": "在万象馆里闲逛"
+    },
+    {
+      "Goalindex": 24,
+      "Goaltype": "前往水族馆"
+    },
+    {
+      "Goalindex": 25,
+      "Goaltype": "在水族馆里闲逛"
+    },
+    {
+      "Goalindex": 26,
+      "Goaltype": "从水族馆出门到万象馆"
+    },
+    {
+      "Goalindex": 27,
+      "Goaltype": "从万象馆出门"
+    },
+    {
+      "Goalindex": 28,
+      "Goaltype": "去小星球商店"
+    },
+    {
+      "Goalindex": 29,
+      "Goaltype": "在小星球商店闲逛"
+    },
+    {
+      "Goalindex": 30,
+      "Goaltype": "从小星球商店出门"
+    },
+    {
+      "Goalindex": 31,
+      "Goaltype": "回家"
+    },
+    {
+      "Goalindex": 32,
+      "Goaltype": "散步（在家）"
+    },
+    {
+      "Goalindex": 33,
+      "Goaltype": "打扫卫生（在家）"
+    },
+    {
+      "Goalindex": 34,
+      "Goaltype": "出家门"
+    },
+    {
+      "Goalindex": 35,
+      "Goaltype": "去自然馆"
+    },
+    {
+      "Goalindex": 36,
+      "Goaltype": "在自然馆闲逛"
+    },
+    {
+      "Goalindex": 37,
+      "Goaltype": "从自然馆出门到万象馆"
+    },
+    {
+      "Goalindex": 38,
+      "Goaltype": "雨中漫步"
+    },
+    {
+      "Goalindex": 39,
+      "Goaltype": "回家小憩"
+    },
+    {
+      "Goalindex": 40,
+      "Goaltype": "发呆"
+    },
+    {
+      "Goalindex": 41,
+      "Goaltype": "躺地上晒太阳"
+    },
+    {
+      "Goalindex": 42,
+      "Goaltype": "坐着乘凉"
+    },
+    {
+      "Goalindex": 43,
+      "Goaltype": "使用烟花筒"
+    },
+    {
+      "Goalindex": 44,
+      "Goaltype": "普拉提"
+    },
+    {
+      "Goalindex": 45,
+      "Goaltype": "写写画画"
+    },
+    {
+      "Goalindex": 46,
+      "Goaltype": "擦拭"
+    },
+    {
+      "Goalindex": 47,
+      "Goaltype": "深呼吸"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Pagetype": 1,
+      "Tabstype": 0,
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_700.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1047321468
+      },
+      "TextidTabname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storegroupid": 81,
+      "Goodsnum": 0
+    },
+    {
+      "Id": 2,
+      "Pagetype": 2,
+      "Tabstype": 1,
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_16.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1047321469
+      },
+      "TextidTabname": {
+        "A558629AC86B2EC8": 527525027
+      },
+      "Storegroupid": 82,
+      "Goodsnum": 0
+    },
+    {
+      "Id": 3,
+      "Pagetype": 2,
+      "Tabstype": 2,
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_16.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1047321470
+      },
+      "TextidTabname": {
+        "A558629AC86B2EC8": 527525028
+      },
+      "Storegroupid": 83,
+      "Goodsnum": 0
+    },
+    {
+      "Id": 4,
+      "Pagetype": 3,
+      "Tabstype": 0,
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_12.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1047321471
+      },
+      "TextidTabname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Storegroupid": 84,
+      "Goodsnum": 0
+    }
+  ]
+}

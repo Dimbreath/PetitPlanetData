@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Activity": "高度活跃",
+      "Point": 100
+    },
+    {
+      "Id": 2,
+      "Activity": "活跃",
+      "Point": 80
+    },
+    {
+      "Id": 3,
+      "Activity": "一般",
+      "Point": 60
+    },
+    {
+      "Id": 4,
+      "Activity": "挂机",
+      "Point": 0
+    }
+  ]
+}

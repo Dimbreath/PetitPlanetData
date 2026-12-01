@@ -1,0 +1,174 @@
+{
+  "Rows": [
+    {
+      "Galleryid": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1080554358
+      },
+      "Sceneid": 7,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": null,
+      "Isdonateentry": 1,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1080554357
+      },
+      "Sceneid": 7,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": null,
+      "Isdonateentry": 1,
+      "Donaterange": "7,22,26,42,50"
+    },
+    {
+      "Galleryid": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1080554356
+      },
+      "Sceneid": 2,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": null,
+      "Isdonateentry": 1,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1080554355
+      },
+      "Sceneid": 7,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": null,
+      "Isdonateentry": 1,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 11,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553319
+      },
+      "Sceneid": 10017,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": -914307697
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": "UISprite/Load/GalleryHandbookIcon/GalleryHandbookIcon_Star",
+      "Isdonateentry": 0,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 12,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553320
+      },
+      "Sceneid": 10015,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": -914307696
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": "UISprite/Load/GalleryHandbookIcon/GalleryHandbookIcon_Treasure",
+      "Isdonateentry": 0,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 13,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553321
+      },
+      "Sceneid": 10009,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": -914307695
+      },
+      "Bookletlogo": "UISprite/Load/Icon/GallerySlotIcon/GalleryIcon_101",
+      "Bookletcover": "UISprite/PrefabRef/WanXiangHandbook/Img_Wanxiang_Water",
+      "Bookletbg": "UISprite/Load/BigPic/Bg_GalleryHandbook_Fish",
+      "Bookletdetailbg": "UISprite/Load/BigPic/Bg_GalleryHandbook_Fish",
+      "Bookleticon": "UISprite/Load/GalleryHandbookIcon/GalleryHandbookIcon_Water",
+      "Isdonateentry": 0,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 14,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553322
+      },
+      "Sceneid": 10011,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": -914307694
+      },
+      "Bookletlogo": "UISprite/Load/Icon/GallerySlotIcon/GalleryIcon_201",
+      "Bookletcover": "UISprite/PrefabRef/WanXiangHandbook/Img_Wanxiang_Land",
+      "Bookletbg": "UISprite/Load/BigPic/Bg_GalleryHandbook_Insect",
+      "Bookletdetailbg": "UISprite/Load/BigPic/Bg_GalleryHandbook_Insect",
+      "Bookleticon": "UISprite/Load/GalleryHandbookIcon/GalleryHandbookIcon_Land",
+      "Isdonateentry": 0,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 15,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553323
+      },
+      "Sceneid": 10008,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": -914307693
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": "UISprite/Load/GalleryHandbookIcon/GalleryHandbookIcon_Boguan",
+      "Isdonateentry": 0,
+      "Donaterange": null
+    },
+    {
+      "Galleryid": 20,
+      "TextidName": {
+        "A558629AC86B2EC8": 862553349
+      },
+      "Sceneid": 10008,
+      "TextidBookletname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Bookletlogo": null,
+      "Bookletcover": null,
+      "Bookletbg": null,
+      "Bookletdetailbg": null,
+      "Bookleticon": null,
+      "Isdonateentry": 1,
+      "Donaterange": "7,22,26,42,50"
+    }
+  ]
+}

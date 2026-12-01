@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Coinid": 200010,
+      "Exchangecoinid": 200019
+    },
+    {
+      "Coinid": 200020,
+      "Exchangecoinid": 200010
+    },
+    {
+      "Coinid": 200029,
+      "Exchangecoinid": 200010
+    }
+  ]
+}

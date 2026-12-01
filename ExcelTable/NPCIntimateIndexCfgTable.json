@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Behaviorid": 1,
+      "Behaviorname": "行为1"
+    },
+    {
+      "Behaviorid": 2,
+      "Behaviorname": "行为2"
+    },
+    {
+      "Behaviorid": 3,
+      "Behaviorname": "行为3"
+    },
+    {
+      "Behaviorid": 4,
+      "Behaviorname": "行为4"
+    }
+  ]
+}

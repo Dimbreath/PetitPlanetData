@@ -1,0 +1,88 @@
+{
+  "Rows": [
+    {
+      "Colorid": 1,
+      "Colorname": "Green_lv2",
+      "Colorvalue": "#74d3c7",
+      "Materialpath": "Materials/Env_901PlayerBldg_minixiaowawu_wuding_green",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_minixiaowawu_door_white"
+    },
+    {
+      "Colorid": 2,
+      "Colorname": "Green_lv3",
+      "Colorvalue": "#74d3c7",
+      "Materialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_wuding_green",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_door_white"
+    },
+    {
+      "Colorid": 3,
+      "Colorname": "Green_lv4",
+      "Colorvalue": "#74d3c7",
+      "Materialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_wuding_green",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_door_white"
+    },
+    {
+      "Colorid": 4,
+      "Colorname": "yello_lv2",
+      "Colorvalue": "#e4bc40",
+      "Materialpath": "Materials/Env_901PlayerBldg_minixiaowawu_wuding_yellow",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_minixiaowawu_door_yellow"
+    },
+    {
+      "Colorid": 5,
+      "Colorname": "yello_lv3",
+      "Colorvalue": "#e4bc40",
+      "Materialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_wuding_yellow",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_door_yellow"
+    },
+    {
+      "Colorid": 6,
+      "Colorname": "yello_lv4",
+      "Colorvalue": "#e4bc40",
+      "Materialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_wuding_yellow",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_door_yellow"
+    },
+    {
+      "Colorid": 7,
+      "Colorname": "Black_lv2",
+      "Colorvalue": "#4a4732",
+      "Materialpath": "Materials/Env_901PlayerBldg_minixiaowawu_wuding_black",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_minixiaowawu_door_black"
+    },
+    {
+      "Colorid": 8,
+      "Colorname": "Black_lv3",
+      "Colorvalue": "#4a4732",
+      "Materialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_wuding_black",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_biaozhixiaofangwu_door_black"
+    },
+    {
+      "Colorid": 9,
+      "Colorname": "Black_lv4",
+      "Colorvalue": "#4a4732",
+      "Materialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_wuding_black",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_mingjingxiaofangwu_door_black"
+    },
+    {
+      "Colorid": 10,
+      "Colorname": "Green_lv5",
+      "Colorvalue": "#74d3c7",
+      "Materialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_wuding_green",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_door_white"
+    },
+    {
+      "Colorid": 11,
+      "Colorname": "yello_lv5",
+      "Colorvalue": "#e4bc40",
+      "Materialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_wuding_yellow",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_door_yellow"
+    },
+    {
+      "Colorid": 12,
+      "Colorname": "Black_lv5",
+      "Colorvalue": "#4a4732",
+      "Materialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_wuding_black",
+      "Doormaterialpath": "Materials/Env_901PlayerBldg_wenxinxiaobieshu_door_black"
+    }
+  ]
+}

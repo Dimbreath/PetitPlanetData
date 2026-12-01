@@ -1,0 +1,1196 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542750
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1001.png",
+      "Sortid": 1,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146500
+      },
+      "Referentity": "1,1636,1;1,1752,1",
+      "Requirementid": [
+        1,
+        2
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1002,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542751
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1002.png",
+      "Sortid": 5,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146501
+      },
+      "Referentity": "1,花株,6:52000,6",
+      "Requirementid": [
+        1,
+        3
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1003,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542752
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1003.png",
+      "Sortid": 9,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_10x10/GameplayEntity_BlueprintRoad_Grass_10x10.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146502
+      },
+      "Referentity": "1,1837,1;1,座椅,1:1636,1;1,树,2:50295,2;1,盆栽,2:1740,2",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        19.5,
+        2.9,
+        87
+      ],
+      "Cameralookatpos": [
+        19,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1004,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542753
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1004.png",
+      "Sortid": 10,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146503
+      },
+      "Referentity": "1,1843,1;1,作物果实,2:120054,2",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1005,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542754
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1005.png",
+      "Sortid": 11,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146504
+      },
+      "Referentity": "1,1515,1;2,置物桌,奇特果实,1:120113,1;1,1590,1;1,1844,1;1,座椅,1:1525,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1006,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542755
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1006.png",
+      "Sortid": 12,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_10x10/GameplayEntity_BlueprintRoad_Grass_10x10.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146505
+      },
+      "Referentity": "1,置物桌,2,2*2:1516,2;1,座椅,4,2*2:1546,4;2,置物桌,食物,2:2010054,2;1,1835,1;1,1851,1;1,栅栏,4:1847,4;1,盆栽,1:1752,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1007,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542756
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1007.png",
+      "Sortid": 13,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146506
+      },
+      "Referentity": "1,2098,1;1,2094,1;1,座椅,2:1862,2;1,2099,1;1,2096,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1008,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542757
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1008.png",
+      "Sortid": 14,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Sand_12x12.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146507
+      },
+      "Referentity": "1,2175,1;1,2529,1;1,2530,1;1,2531,1;1,2532,1;1,1525,5;1,盆栽,2:1752,2",
+      "Requirementid": [
+        1,
+        10
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 1009,
+      "TextidName": {
+        "A558629AC86B2EC8": 655542758
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_1009.png",
+      "Sortid": 99,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482146508
+      },
+      "Referentity": "1,1688,1;1,生日蛋糕,1:2010337,1,2010338,1,2010339,1;1,1546,1;1,2451,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2001,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572541
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2001.png",
+      "Sortid": 6,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_WaterNGrass_8x8/GameplayEntity_BlueprintRoad_WaterNGrass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176291
+      },
+      "Referentity": "1,灌木,4:50232,4",
+      "Requirementid": [
+        1,
+        9,
+        4
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2002,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572542
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2002.png",
+      "Sortid": 7,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176292
+      },
+      "Referentity": "1,树,1:50295,1;1,灌木,3:50232,3",
+      "Requirementid": [
+        1,
+        3
+      ],
+      "Showitemrotate": 90,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2003,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572543
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2003.png",
+      "Sortid": 8,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_WaterNGrass_8x8/GameplayEntity_BlueprintRoad_WaterNGrass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176293
+      },
+      "Referentity": "1,花株,2:50202,2;1,灌木,2:50232,2",
+      "Requirementid": [
+        1,
+        9,
+        5
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2004,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572544
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2004.png",
+      "Sortid": 15,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_WaterNGrass_8x8/GameplayEntity_BlueprintRoad_WaterNGrass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176294
+      },
+      "Referentity": "1,树,1:50295,1;1,置物桌,1:1516,1;1,2180,1;1,烧烤,1:2010305,1",
+      "Requirementid": [
+        1,
+        9
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2005,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572545
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2005.png",
+      "Sortid": 99,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176295
+      },
+      "Referentity": "1,白色&花株,1:52036,1;1,紫色&花株,1:52039,1;1,红色&花株,1:56039,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 2006,
+      "TextidName": {
+        "A558629AC86B2EC8": 655572546
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_2006.png",
+      "Sortid": 16,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Sand_6x6/GameplayEntity_BlueprintRoad_Sand_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482176296
+      },
+      "Referentity": "1,1835,1;1,1489,1;1,置物桌,1:1257,1;1,照明家具,1:1526,1",
+      "Requirementid": [
+        1,
+        10
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3001,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602332
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3001.png",
+      "Sortid": 17,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206082
+      },
+      "Referentity": "1,作物株膳食分类,4:50165,4;1,1411,1;1,置物桌,1:1953,1;1,1844,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3002,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602333
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3002.png",
+      "Sortid": 18,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206083
+      },
+      "Referentity": "1,树,1:50353,1;1,水果,1:30265,1;1,置物桌,1:1524,1;1,座椅,1:1525,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3003,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602334
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3003.png",
+      "Sortid": 19,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_WaterNGrass_8x8/GameplayEntity_BlueprintRoad_WaterNGrass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206084
+      },
+      "Referentity": "1,1835,1;1,游乐装饰,1:2123,1;1,座椅,1:1514,1",
+      "Requirementid": [
+        1,
+        9
+      ],
+      "Showitemrotate": 0,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3004,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602335
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3004.png",
+      "Sortid": 20,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Sand_6x6/GameplayEntity_BlueprintRoad_Sand_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206085
+      },
+      "Referentity": "1,1489,1;1,置物桌,1:1188,1;1,炖菜,1:2010028,1",
+      "Requirementid": [
+        1,
+        10
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3005,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602336
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3005.png",
+      "Sortid": 21,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206086
+      },
+      "Referentity": "1,花株,6:52003,6;1,座椅,1:1297,1;1,照明家具,1:1269,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3006,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602337
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3006.png",
+      "Sortid": 22,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206087
+      },
+      "Referentity": "1,50333,1;1,置物桌,1:1953,1;1,甜点,1:2010048,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3007,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602338
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3007.png",
+      "Sortid": 23,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206088
+      },
+      "Referentity": "1,树,1:50353,1;1,置物桌,1:1548,1;1,蔬菜株,4:120090,2,120091,2",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3008,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602339
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3008.png",
+      "Sortid": 24,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_WaterNGrass_8x8/GameplayEntity_BlueprintRoad_WaterNGrass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206089
+      },
+      "Referentity": "1,树,1:50135,1;1,灌木,4:50232,4;1,1280,1",
+      "Requirementid": [
+        1,
+        9
+      ],
+      "Showitemrotate": 0,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3009,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602340
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3009.png",
+      "Sortid": 25,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206090
+      },
+      "Referentity": "1,花株,6:50200,6;1,座椅,1:1803,1;1,玩偶,1:1662,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 3010,
+      "TextidName": {
+        "A558629AC86B2EC8": 655602362
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_3010.png",
+      "Sortid": 26,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482206112
+      },
+      "Referentity": "1,1619,1;1,照明家具,1:1944,1;1,树,1:50135,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5001,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661914
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5001.png",
+      "Sortid": 2,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265664
+      },
+      "Referentity": "1,置物桌,1,2*2:1516,1;1,座椅,1,2*2:1521,1",
+      "Requirementid": [
+        1,
+        6
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5002,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661915
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5002.png",
+      "Sortid": 3,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265665
+      },
+      "Referentity": "1,置物桌,1,4*4:1515,1;2,置物桌,盆栽,1:1299,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5003,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661916
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5003.png",
+      "Sortid": 4,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265666
+      },
+      "Referentity": "1,栅栏,4:1836,1",
+      "Requirementid": [
+        1,
+        7
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5004,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661917
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5004.png",
+      "Sortid": 27,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265667
+      },
+      "Referentity": "1,置物桌,1,4*2:1852,1;1,座椅,2:1669,2;2,置物桌,饮品,2:2040010,2",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5005,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661918
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5005.png",
+      "Sortid": 28,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265668
+      },
+      "Referentity": "1,1399,1;1,1435,1;1,1391,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5008,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661921
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5008.png",
+      "Sortid": 29,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265671
+      },
+      "Referentity": "1,1888,1;1,1889,1;1,1890,1",
+      "Requirementid": [
+        1,
+        8
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5009,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661922
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5009.png",
+      "Sortid": 33,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265672
+      },
+      "Referentity": "1,1965,1;1,1966,1;1,1970,1;1,1973,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5010,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661944
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5010.png",
+      "Sortid": 34,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265694
+      },
+      "Referentity": "1,1807,1;1,1809,1;1,1810,1;1,1811,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5011,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661945
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5011.png",
+      "Sortid": 30,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265695
+      },
+      "Referentity": "1,1879,1;1,1880,1;1,2192,2;1,花株,4:50198,4",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5012,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661946
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5012.png",
+      "Sortid": 31,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_4x4/GameplayEntity_BlueprintRoad_Grass_4x4.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265696
+      },
+      "Referentity": "1,浴缸,1:1575,1;1,1568,1;1,置物架,1:1565,1;",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5013,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661947
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5013.png",
+      "Sortid": 32,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265697
+      },
+      "Referentity": "1,置物桌,1:1252,1;1,座椅,1:1138,1;2,置物桌,电脑,1:1168,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5016,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661950
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5016.png",
+      "Sortid": 35,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265700
+      },
+      "Referentity": "1,置物桌,1:1590,1;1,1165,1;1,1452,1;1,1453,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5017,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661951
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5017.png",
+      "Sortid": 36,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_10x10/GameplayEntity_BlueprintRoad_Grass_10x10.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265701
+      },
+      "Referentity": "1,1435,1;1,1828,1;1,1830,1;1,1948,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5018,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661952
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5018.png",
+      "Sortid": 37,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265702
+      },
+      "Referentity": "1,1840,1;1,1839,1;1,1848,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5019,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661953
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5019.png",
+      "Sortid": 38,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265703
+      },
+      "Referentity": "1,2353,2;1,2354,1;1,2355,1;1,2361,1;1,2362,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5020,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661975
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5020.png",
+      "Sortid": 39,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_6x6/GameplayEntity_BlueprintRoad_Grass_6x6.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265725
+      },
+      "Referentity": "1,2474,1;1,2477,1;1,1509,1;1,1292,1",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    },
+    {
+      "Id": 5021,
+      "TextidName": {
+        "A558629AC86B2EC8": 655661976
+      },
+      "Icon": "UISprite/Load/BlueprintHabitat/Img_BlueprintHabitat_TipsIcon",
+      "Tooltableicon": "UISprite/Load/BigPic/BlueprintHabitat/Habitat_5021.png",
+      "Sortid": 40,
+      "Presetroadprefab": "Entity/GameplayEntity/18_Blueprint/GameplayEntity_BlueprintRoad_Grass_8x8/GameplayEntity_BlueprintRoad_Grass_8x8.prefab",
+      "TextidReferdesc": {
+        "A558629AC86B2EC8": 1482265726
+      },
+      "Referentity": "1,2375,1;1,2376,1;1,2379,1;1,2380,1;1,2381,1;1,2382,1;",
+      "Requirementid": [
+        1
+      ],
+      "Showitemrotate": 180,
+      "Cameradummypos": [
+        20.16,
+        2.9,
+        84.25
+      ],
+      "Cameralookatpos": [
+        20.16,
+        0.4,
+        78.86
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Subtype": 101,
+      "Subtypename": "鱼",
+      "Animetagname": "ATLState_Gadget_Creature_GalleryFish_Idle(Idle)",
+      "Animetagid": 1651209219,
+      "Priority": 1
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Animetagname": "ATLState_Gadget_Creature_Insect_FlyLoop(Flyloop)",
+      "Animetagid": 1319986005,
+      "Priority": 1
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Animetagname": "ATLState_Gadget_Creature_Insect_Move",
+      "Animetagid": 69374316,
+      "Priority": 2
+    },
+    {
+      "Subtype": 102,
+      "Subtypename": "昆虫",
+      "Animetagname": "ATLState_Gadget_Creature_Insect_Idle(Idle)",
+      "Animetagid": 1247324596,
+      "Priority": 3
+    },
+    {
+      "Subtype": 103,
+      "Subtypename": "海岸生物",
+      "Animetagname": "ATLState_Gadget_Creature_BioBeach_Idle(Idle)",
+      "Animetagid": 244059254,
+      "Priority": 1
+    }
+  ]
+}

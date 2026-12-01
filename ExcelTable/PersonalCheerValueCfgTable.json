@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cheervaluereached": 10,
+      "Triggerpush": 1,
+      "TextidTriggertext": {
+        "A558629AC86B2EC8": 1731872440
+      }
+    },
+    {
+      "Id": 2,
+      "Cheervaluereached": 20,
+      "Triggerpush": 1,
+      "TextidTriggertext": {
+        "A558629AC86B2EC8": 1731872441
+      }
+    },
+    {
+      "Id": 3,
+      "Cheervaluereached": 24,
+      "Triggerpush": 1,
+      "TextidTriggertext": {
+        "A558629AC86B2EC8": 1731872442
+      }
+    }
+  ]
+}

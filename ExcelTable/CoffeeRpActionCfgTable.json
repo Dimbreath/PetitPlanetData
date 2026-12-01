@@ -1,0 +1,249 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Action": "Perform_LookAround",
+      "Notes": "左右看，眼神飘"
+    },
+    {
+      "Id": 2,
+      "Action": "Perform_LookFar",
+      "Notes": "观察-远眺"
+    },
+    {
+      "Id": 3,
+      "Action": "Perform_LookNear",
+      "Notes": "观察近处-左右探头"
+    },
+    {
+      "Id": 4,
+      "Action": "Perform_LookTall",
+      "Notes": "观察前方"
+    },
+    {
+      "Id": 5,
+      "Action": "Perform_LookUp",
+      "Notes": "观察高处-抬头看天"
+    },
+    {
+      "Id": 6,
+      "Action": "Perform_LookDown",
+      "Notes": "观察地处、地面"
+    },
+    {
+      "Id": 7,
+      "Action": "Perform_StretchOut",
+      "Notes": "伸懒腰"
+    },
+    {
+      "Id": 8,
+      "Action": "Perform_RubEye",
+      "Notes": "揉眼睛"
+    },
+    {
+      "Id": 9,
+      "Action": "Perform_TidyUp",
+      "Notes": "拍拍衣服下摆/裙子下摆"
+    },
+    {
+      "Id": 10,
+      "Action": "Perform_WarmUp",
+      "Notes": "热身运动：点头+腰部运动"
+    },
+    {
+      "Id": 11,
+      "Action": "Perform_Sing",
+      "Notes": "唱歌"
+    },
+    {
+      "Id": 12,
+      "Action": "Reaction_Laugh",
+      "Notes": "开心"
+    },
+    {
+      "Id": 13,
+      "Action": "Reaction_Smile",
+      "Notes": "笑眯眯"
+    },
+    {
+      "Id": 14,
+      "Action": "Reaction_GoodIdea",
+      "Notes": "灵光乍现"
+    },
+    {
+      "Id": 15,
+      "Action": "Reaction_Smirk",
+      "Notes": "果然如此"
+    },
+    {
+      "Id": 16,
+      "Action": "Reaction_LookAtMe",
+      "Notes": "看我的"
+    },
+    {
+      "Id": 17,
+      "Action": "Reaction_Proud",
+      "Notes": "得意"
+    },
+    {
+      "Id": 18,
+      "Action": "Reaction_Surprise",
+      "Notes": "惊讶"
+    },
+    {
+      "Id": 19,
+      "Action": "Reaction_Question",
+      "Notes": "疑惑"
+    },
+    {
+      "Id": 20,
+      "Action": "Reaction_Angry",
+      "Notes": "生气"
+    },
+    {
+      "Id": 21,
+      "Action": "Reaction_Upset",
+      "Notes": "失落"
+    },
+    {
+      "Id": 22,
+      "Action": "Reaction_Cry",
+      "Notes": "哭泣"
+    },
+    {
+      "Id": 23,
+      "Action": "Reaction_Nervous",
+      "Notes": "紧张"
+    },
+    {
+      "Id": 24,
+      "Action": "Reaction_Shy",
+      "Notes": "害羞"
+    },
+    {
+      "Id": 25,
+      "Action": "Reaction_Think",
+      "Notes": "思考"
+    },
+    {
+      "Id": 26,
+      "Action": "Reaction_Fantasy",
+      "Notes": "想象"
+    },
+    {
+      "Id": 27,
+      "Action": "Reaction_Clap",
+      "Notes": "拍手"
+    },
+    {
+      "Id": 28,
+      "Action": "Reaction_Nod",
+      "Notes": "点头"
+    },
+    {
+      "Id": 29,
+      "Action": "Reaction_SayHi",
+      "Notes": "打招呼"
+    },
+    {
+      "Id": 30,
+      "Action": "Reaction_Sleepy",
+      "Notes": "打呵欠"
+    },
+    {
+      "Id": 31,
+      "Action": "Reaction_Sneeze",
+      "Notes": "打喷嚏"
+    },
+    {
+      "Id": 32,
+      "Action": "Reaction_Cold",
+      "Notes": "寒颤"
+    },
+    {
+      "Id": 33,
+      "Action": "Reaction_What",
+      "Notes": "豆豆眼"
+    },
+    {
+      "Id": 34,
+      "Action": "Reaction_Enjoy",
+      "Notes": "沉醉闻"
+    },
+    {
+      "Id": 35,
+      "Action": "Reaction_Celebrate",
+      "Notes": "庆祝"
+    },
+    {
+      "Id": 36,
+      "Action": "Reaction_Dizzy",
+      "Notes": "晕头转向"
+    },
+    {
+      "Id": 37,
+      "Action": "Reaction_Worry",
+      "Notes": "烦恼"
+    },
+    {
+      "Id": 38,
+      "Action": "Reaction_Refuse",
+      "Notes": "拒绝"
+    },
+    {
+      "Id": 39,
+      "Action": "Reaction_EvilSmirk",
+      "Notes": "挑衅坏笑"
+    },
+    {
+      "Id": 40,
+      "Action": "Reaction_Embarrassed",
+      "Notes": "心虚目移"
+    },
+    {
+      "Id": 41,
+      "Action": "Reaction_SuperShy",
+      "Notes": "害羞冒烟"
+    },
+    {
+      "Id": 42,
+      "Action": "Reaction_Twinkle",
+      "Notes": "两眼放光"
+    },
+    {
+      "Id": 43,
+      "Action": "Reaction_Tremble",
+      "Notes": "发抖"
+    },
+    {
+      "Id": 44,
+      "Action": "Reaction_Sorry",
+      "Notes": "抱歉"
+    },
+    {
+      "Id": 45,
+      "Action": "Reaction_TiltHead",
+      "Notes": "歪头"
+    },
+    {
+      "Id": 46,
+      "Action": "Reaction_SpreadHand",
+      "Notes": "摊手"
+    },
+    {
+      "Id": 47,
+      "Action": "Reaction_Sigh",
+      "Notes": "叹气"
+    },
+    {
+      "Id": 48,
+      "Action": "Reaction_LookForward",
+      "Notes": "期待搓手"
+    },
+    {
+      "Id": 49,
+      "Action": "Perform_SpoonStir",
+      "Notes": "搅汤勺（瑞芙）"
+    }
+  ]
+}

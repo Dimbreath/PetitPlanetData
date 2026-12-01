@@ -1,0 +1,284 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1895610052
+      },
+      "Priority": 20,
+      "Jumpui": "UI/Photography/PhotographyPage",
+      "Openstateid": "OpenStateCamera",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_XiangJi_s.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": 1895610053
+      },
+      "Priority": 17,
+      "Jumpui": "UI/Map/TestMapPage",
+      "Openstateid": "OpenStateMap",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_DiTu_s.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 1895610054
+      },
+      "Priority": 4,
+      "Jumpui": "UI/LeMiAchieve/LeMiAchievePage",
+      "Openstateid": "OpenStateMilestone",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_MiLian_b.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": 1895610055
+      },
+      "Priority": 12,
+      "Jumpui": "UI/Recipe/DIYHandbookPage",
+      "Openstateid": "OpenStateDiyHandbook",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Diy_s.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": 1895610056
+      },
+      "Priority": 5,
+      "Jumpui": null,
+      "Openstateid": "OpenStateBiologyHandbook",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Codex.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 18,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630476
+      },
+      "Priority": 13,
+      "Jumpui": "UI/Npc/NpcContactBookPage",
+      "Openstateid": "OpenStateNpcContact",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Luoluo_s.png",
+      "Unlocktype": 1,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 19,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630475
+      },
+      "Priority": 7,
+      "Jumpui": "UI/MiYouZhu/MiYouZhuAppPage",
+      "Openstateid": "OpenStateNpcDreamHouse",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Menxiangjia_s.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 30,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630422
+      },
+      "Priority": 18,
+      "Jumpui": "UI/Friend/StarFriendSocialPage",
+      "Openstateid": "OpenStateFriendSystem",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Youhu_s.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 32,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630420
+      },
+      "Priority": 19,
+      "Jumpui": null,
+      "Openstateid": "OpenStateStellarBay",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_XingWan_s.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 42,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630389
+      },
+      "Priority": 22,
+      "Jumpui": "UI/Task/TaskPage",
+      "Openstateid": "OpenStateTaskBoard",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Renwu_s.png",
+      "Unlocktype": 1,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 46,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630385
+      },
+      "Priority": 8,
+      "Jumpui": "UI/Teach/TeachingPage",
+      "Openstateid": "OpenStateTutorial",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Teaching_s.png",
+      "Unlocktype": 1,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 50,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630360
+      },
+      "Priority": 21,
+      "Jumpui": "UI/Collection/CollectionAppPage",
+      "Openstateid": "OpenStateTimeDiary",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Youhu_s.png",
+      "Unlocktype": 1,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 52,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630358
+      },
+      "Priority": 14,
+      "Jumpui": "UI/PhotoAlbum/PhotoAlbumPage",
+      "Openstateid": "OpenStatePhotoAlbum",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_XiangCe_s.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 57,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630353
+      },
+      "Priority": 6,
+      "Jumpui": null,
+      "Openstateid": "OpenStateEscape",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Unstuck_s.png",
+      "Unlocktype": 1,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 67,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630322
+      },
+      "Priority": 10,
+      "Jumpui": "UI/Appearance/AppearancePage",
+      "Openstateid": "OpenStateAppearanceApp",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Appearance.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 69,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630320
+      },
+      "Priority": 16,
+      "Jumpui": null,
+      "Openstateid": "OpenStateSceneOverheadEdit",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_WorldEditor.png",
+      "Unlocktype": 3,
+      "Updateopenstateids": "OpenStateSceneOverlay,OpenStateSceneRiverAndHillUgc",
+      "Updatetype": 3
+    },
+    {
+      "Id": 75,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630293
+      },
+      "Priority": 3,
+      "Jumpui": null,
+      "Openstateid": "OpenStateStarExpress",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_StarExpress.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 76,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630292
+      },
+      "Priority": 1,
+      "Jumpui": "UI/LittleCorner/LittleCornerJoinEventPage",
+      "Openstateid": "OpenStateXhs",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Luoluo_s.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 79,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630289
+      },
+      "Priority": 2,
+      "Jumpui": "UI/Gacha/GachaMainPage",
+      "Openstateid": "OpenStateCurioGacha",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Luoluo_s.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    },
+    {
+      "Id": 82,
+      "TextidName": {
+        "A558629AC86B2EC8": -1365630265
+      },
+      "Priority": 11,
+      "Jumpui": "UI/LittleCorner/LittleCornerJoinEventPage",
+      "Openstateid": "OpenStateCurioShop",
+      "Size": "1_1",
+      "Icon": "UISprite/Load/MobileApp/Icon_MobileApp_Luoluo_s.png",
+      "Unlocktype": 2,
+      "Updateopenstateids": null,
+      "Updatetype": 3
+    }
+  ]
+}

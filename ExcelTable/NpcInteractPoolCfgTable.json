@@ -1,0 +1,123 @@
+{
+  "Rows": [
+    {
+      "Poolid": 1,
+      "Activemax": 1,
+      "Daymax": 3,
+      "Weekmax": 21,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 2,
+      "Activemax": 2,
+      "Daymax": 2,
+      "Weekmax": 14,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 3,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 1,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 4,
+      "Activemax": 0,
+      "Daymax": 5,
+      "Weekmax": 10,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 5,
+      "Activemax": 0,
+      "Daymax": 1,
+      "Weekmax": 1,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 6,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 7,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 7,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 7,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 8,
+      "Activemax": 2,
+      "Daymax": 2,
+      "Weekmax": 99,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 9,
+      "Activemax": 1,
+      "Daymax": 2,
+      "Weekmax": 2,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 10,
+      "Activemax": 1,
+      "Daymax": 3,
+      "Weekmax": 21,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 11,
+      "Activemax": 1,
+      "Daymax": 3,
+      "Weekmax": 21,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 95,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 99,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 96,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 99,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 97,
+      "Activemax": 99,
+      "Daymax": 99,
+      "Weekmax": 99,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 98,
+      "Activemax": 1,
+      "Daymax": 1,
+      "Weekmax": 1,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 99,
+      "Activemax": 99,
+      "Daymax": 99,
+      "Weekmax": 99,
+      "Bubbleid": 0
+    },
+    {
+      "Poolid": 101,
+      "Activemax": 9999,
+      "Daymax": 9999,
+      "Weekmax": 9999,
+      "Bubbleid": 0
+    }
+  ]
+}

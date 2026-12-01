@@ -1,0 +1,81 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Messagetype": 1,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923912
+      }
+    },
+    {
+      "Id": 2,
+      "Messagetype": 1,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923911
+      }
+    },
+    {
+      "Id": 3,
+      "Messagetype": 1,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923910
+      }
+    },
+    {
+      "Id": 4,
+      "Messagetype": 1,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923909
+      }
+    },
+    {
+      "Id": 5,
+      "Messagetype": 1,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923908
+      }
+    },
+    {
+      "Id": 6,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923907
+      }
+    },
+    {
+      "Id": 7,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923906
+      }
+    },
+    {
+      "Id": 8,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923905
+      }
+    },
+    {
+      "Id": 9,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1575923904
+      }
+    },
+    {
+      "Id": 10,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1609000968
+      }
+    },
+    {
+      "Id": 11,
+      "Messagetype": 0,
+      "TextidMessagecontent": {
+        "A558629AC86B2EC8": -1609000967
+      }
+    }
+  ]
+}

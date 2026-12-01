@@ -1,0 +1,22 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Lowerbound": -100,
+      "Upperbound": 0,
+      "Grade": 0
+    },
+    {
+      "Id": 2,
+      "Lowerbound": 0,
+      "Upperbound": 50,
+      "Grade": 1
+    },
+    {
+      "Id": 3,
+      "Lowerbound": 50,
+      "Upperbound": 1000,
+      "Grade": 2
+    }
+  ]
+}

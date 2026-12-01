@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Shoptype": 1,
+      "Name": null,
+      "Itemid": 200002,
+      "Itemnum": 100,
+      "Costtokenid": 0,
+      "Costtokennum": 0,
+      "Purchaselimit": 0,
+      "Refreshtype": 0,
+      "Displayindex": 0
+    },
+    {
+      "Id": 2,
+      "Shoptype": 1,
+      "Name": null,
+      "Itemid": 200002,
+      "Itemnum": 1000,
+      "Costtokenid": 0,
+      "Costtokennum": 0,
+      "Purchaselimit": 0,
+      "Refreshtype": 0,
+      "Displayindex": 0
+    }
+  ]
+}

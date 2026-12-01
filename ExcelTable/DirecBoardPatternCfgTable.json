@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "绿色底纹",
+      "Assetpath": "Entity/Item/99_Prop/10222_Item_99Prop_chezhanlupai_new",
+      "Iconcolor": "A1B328"
+    },
+    {
+      "Id": 2,
+      "Name": "蓝色底纹",
+      "Assetpath": "Entity/Item/99_Prop/10222_Item_99Prop_chezhanlupai_new",
+      "Iconcolor": "688FC4"
+    },
+    {
+      "Id": 3,
+      "Name": "青色底纹",
+      "Assetpath": "Entity/Item/99_Prop/10222_Item_99Prop_chezhanlupai_new",
+      "Iconcolor": "50AFC5"
+    },
+    {
+      "Id": 4,
+      "Name": "黄色底纹",
+      "Assetpath": "Entity/Item/99_Prop/10222_Item_99Prop_chezhanlupai_new",
+      "Iconcolor": "C9AA02"
+    },
+    {
+      "Id": 5,
+      "Name": "红色底纹",
+      "Assetpath": "Entity/Item/99_Prop/10222_Item_99Prop_chezhanlupai_new",
+      "Iconcolor": "BE547C"
+    }
+  ]
+}

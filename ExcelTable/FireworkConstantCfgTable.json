@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Nummax1": "3,5",
+      "Refreshcd1": "3600,600",
+      "Nummax2": "1,3",
+      "Refreshcd2": "3600,900",
+      "Activitytime": null,
+      "Activityid": 80005,
+      "Specialtime": "20.00-22.00"
+    }
+  ]
+}

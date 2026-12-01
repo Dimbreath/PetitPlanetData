@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Favorincreaseid": 1,
+      "Favorreward": 2,
+      "Dailylimit": 1
+    },
+    {
+      "Favorincreaseid": 2,
+      "Favorreward": 2,
+      "Dailylimit": 1
+    },
+    {
+      "Favorincreaseid": 3,
+      "Favorreward": 1,
+      "Dailylimit": 1
+    },
+    {
+      "Favorincreaseid": 4,
+      "Favorreward": 5,
+      "Dailylimit": 1
+    }
+  ]
+}

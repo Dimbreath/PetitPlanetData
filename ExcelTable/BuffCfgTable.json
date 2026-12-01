@@ -1,0 +1,1088 @@
+{
+  "Rows": [
+    {
+      "Id": 101,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1629056479
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 1,
+      "Tags": "冰冻",
+      "Immunetotags": "雪球",
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        5
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": -20797330
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 102,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1629056480
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 1,
+      "Tags": "雪球",
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 3,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        4
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": -20797329
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 103,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1629056481
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 30,
+      "Isrealtimeduration": 1,
+      "Tags": "冰冻免疫",
+      "Immunetotags": "冰冻",
+      "Replacetags": "冰冻",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": -20797328
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 104,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1629056482
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 180,
+      "Isrealtimeduration": 1,
+      "Tags": "臭气",
+      "Immunetotags": null,
+      "Replacetags": "普通特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        19,
+        1005
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": -20797327
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2001,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": -1038826894
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 300,
+      "Isrealtimeduration": 0,
+      "Tags": "昆虫",
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "CLEAR_ENTIRE_STACK",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        6
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": -644687421
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000001,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954850015
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力敲伐",
+      "Immunetotags": null,
+      "Replacetags": "大力敲伐",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 6,
+      "Addstack": 6,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1,
+        2,
+        3,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickFell",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323302894
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000002,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954850016
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力敲伐",
+      "Immunetotags": null,
+      "Replacetags": "大力敲伐",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 9,
+      "Addstack": 9,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1,
+        2,
+        3,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickFell",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323302895
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000003,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954850017
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力敲伐",
+      "Immunetotags": null,
+      "Replacetags": "大力敲伐",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 15,
+      "Addstack": 15,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1,
+        2,
+        3,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickFell",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323302896
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000201,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954851937
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力播洒",
+      "Immunetotags": null,
+      "Replacetags": "大力播洒",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 4,
+      "Addstack": 4,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        7,
+        14,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_GridWater",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323304816
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000202,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954851938
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力播洒",
+      "Immunetotags": null,
+      "Replacetags": "大力播洒",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 8,
+      "Addstack": 8,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        7,
+        14,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_GridWater",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323304817
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000203,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954851939
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;大力播洒",
+      "Immunetotags": null,
+      "Replacetags": "大力播洒",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 10,
+      "Addstack": 10,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        7,
+        14,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_GridWater",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323304818
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000301,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954852898
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 40,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;快速翻土",
+      "Immunetotags": null,
+      "Replacetags": "快速翻土",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        8,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickDig",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323305777
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000302,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954852899
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 70,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;快速翻土",
+      "Immunetotags": null,
+      "Replacetags": "快速翻土",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        8,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickDig",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323305778
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000303,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954852900
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 100,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;快速翻土",
+      "Immunetotags": null,
+      "Replacetags": "快速翻土",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        8,
+        1001
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Production_QuickDig",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323305779
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000401,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954853859
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 25,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;轻盈潜行",
+      "Immunetotags": null,
+      "Replacetags": "轻盈潜行",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        9,
+        1003
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_LightBody",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323306738
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000402,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954853860
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 40,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;轻盈潜行",
+      "Immunetotags": null,
+      "Replacetags": "轻盈潜行",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        9,
+        1003
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_LightBody",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323306739
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000403,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954853861
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 60,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;轻盈潜行",
+      "Immunetotags": null,
+      "Replacetags": "轻盈潜行",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        9,
+        1003
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_LightBody",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323306740
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000501,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954854820
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 25,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;钓鱼加强",
+      "Immunetotags": null,
+      "Replacetags": "钓鱼加强",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        11,
+        1002
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_EasyFish",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323307699
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000502,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954854821
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 40,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;钓鱼加强",
+      "Immunetotags": null,
+      "Replacetags": "钓鱼加强",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        11,
+        1002
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_EasyFish",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323307700
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000503,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954854822
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 0,
+      "Durationseconds": 60,
+      "Isrealtimeduration": 0,
+      "Tags": "食物;钓鱼加强",
+      "Immunetotags": null,
+      "Replacetags": "钓鱼加强",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        11,
+        1002
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Gather_EasyFish",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323307701
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000601,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855781
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        13,
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308660
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000602,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855782
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        17,
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308661
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000603,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855783
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        18,
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308662
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000604,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855784
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308663
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000605,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855785
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308664
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1000606,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 954855786
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 1,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1004
+      ],
+      "Iconshowtype": 1,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Buff_Social_ShareJoy",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 323308665
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1010001,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 955773536
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 180,
+      "Isrealtimeduration": 0,
+      "Tags": null,
+      "Immunetotags": null,
+      "Replacetags": null,
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        10
+      ],
+      "Iconshowtype": 2,
+      "Bufficon": "UISprite/Load/Cooking/Icon_Cooking_Debuff_Poison_Food",
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 324226415
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1020101,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 956698018
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1006,
+        1007
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": -1694699456
+      }
+    },
+    {
+      "Id": 1020103,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 956698020
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        1008,
+        1009
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": -1694699454
+      }
+    },
+    {
+      "Id": 1020104,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 956698021
+      },
+      "Isclientmodifiable": 0,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 0,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 0,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        15,
+        16,
+        1010
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": -1694699453
+      }
+    },
+    {
+      "Id": 2000001,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1842353696
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        2001
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2000002,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1842353697
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        2002
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2000003,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1842353698
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "普通特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        2003
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2000004,
+      "TextidBuffname": {
+        "A558629AC86B2EC8": 1842353699
+      },
+      "Isclientmodifiable": 1,
+      "Isignoremaxbuffcount": 1,
+      "Durationseconds": 20,
+      "Isrealtimeduration": 0,
+      "Tags": "街市饮料特效",
+      "Immunetotags": null,
+      "Replacetags": "街市饮料特效",
+      "Iscrossdayremove": 0,
+      "Stacklimit": 1,
+      "Addstack": 1,
+      "Isrefreshdurationonstack": 1,
+      "Stackexpirationpolicy": "REMOVE_SINGLE_STACK_AND_REFRESH",
+      "Stackingtype": "AGGREGATE_BY_TARGET",
+      "Servereffectid": 0,
+      "Effectidlist": [
+        2004
+      ],
+      "Iconshowtype": 0,
+      "Bufficon": null,
+      "TextidBuffdescription": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidBuffeffectdescription": {
+        "A558629AC86B2EC8": 0
+      }
+    }
+  ]
+}

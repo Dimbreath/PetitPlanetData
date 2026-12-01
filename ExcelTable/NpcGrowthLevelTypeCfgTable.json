@@ -1,0 +1,452 @@
+{
+  "Rows": [
+    {
+      "Leveltypeid": 1,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45001,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45002,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 1,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45004,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45003,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 2,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45003,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45004,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 3,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45004,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45001,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 4,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 1,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45003,
+      "Archpor2num": 20
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45002,
+      "Archpor2num": 40
+    },
+    {
+      "Leveltypeid": 5,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45001,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45002,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 6,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45001,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45002,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 7,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 0,
+      "Archpor1type": 45000,
+      "Archpor1num": 20,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 1,
+      "Archpor1type": 45000,
+      "Archpor1num": 40,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 2,
+      "Archpor1type": 45000,
+      "Archpor1num": 60,
+      "Archpor2type": 45001,
+      "Archpor2num": 30
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 3,
+      "Archpor1type": 45000,
+      "Archpor1num": 80,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 4,
+      "Archpor1type": 45000,
+      "Archpor1num": 100,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 5,
+      "Archpor1type": 45000,
+      "Archpor1num": 120,
+      "Archpor2type": 45002,
+      "Archpor2num": 60
+    },
+    {
+      "Leveltypeid": 8,
+      "Level": 6,
+      "Archpor1type": 0,
+      "Archpor1num": 0,
+      "Archpor2type": 0,
+      "Archpor2num": 0
+    }
+  ]
+}

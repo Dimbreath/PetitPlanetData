@@ -1,0 +1,196 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1003,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1003,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1003,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1003,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1004,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1004,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1004,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1004,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 1095
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 1095
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 10,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 3,
+      "Favoraddlow": 2,
+      "Favoraddmedium": 3,
+      "Favoraddhigh": 4,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 2,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 1,
+      "Favoraddlow": 1,
+      "Favoraddmedium": 2,
+      "Favoraddhigh": 3,
+      "Rewardpoolid": 0
+    }
+  ]
+}

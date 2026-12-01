@@ -1,0 +1,246 @@
+{
+  "Rows": [
+    {
+      "Npcstarmapid": 1,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039345475
+      },
+      "Mapnnumbered": 1,
+      "Npcstarid": 1,
+      "Npcstarshowid": 0,
+      "Npcid": 1010,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137808829
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1010_Yunguo",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1010_Yunguo",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1010_Yunguo",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1010Yunguo_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 1,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039345474
+      },
+      "Mapnnumbered": 2,
+      "Npcstarid": 2,
+      "Npcstarshowid": 0,
+      "Npcid": 1009,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137808830
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1009_Isaki",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1009_Isaki",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1009_Isaki",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1009Isaki_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 1,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039345473
+      },
+      "Mapnnumbered": 3,
+      "Npcstarid": 3,
+      "Npcstarshowid": 0,
+      "Npcid": 1011,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137808831
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1011_Duojielang",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1011_Duojielang",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1011_Duojielang",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1011Duojielang_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 1,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039345472
+      },
+      "Mapnnumbered": 4,
+      "Npcstarid": 11,
+      "Npcstarshowid": 0,
+      "Npcid": 11,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137808832
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel0011_Manman",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel0011_Manman",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel0011_Manman",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_0011Manman_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 1,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039345471
+      },
+      "Mapnnumbered": 5,
+      "Npcstarid": 13,
+      "Npcstarshowid": 0,
+      "Npcid": 1019,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137808833
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1019_Heyu",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1019_Heyu",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1019_Heyu",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1019Heyu_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 2,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039344514
+      },
+      "Mapnnumbered": 1,
+      "Npcstarid": 4,
+      "Npcstarshowid": 0,
+      "Npcid": 1013,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137809790
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1013_Safeili",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1013_Safeili",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1013_Safeili",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1013Safeili_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 2,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039344513
+      },
+      "Mapnnumbered": 2,
+      "Npcstarid": 5,
+      "Npcstarshowid": 0,
+      "Npcid": 1014,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137809791
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1014_Tuta",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1014_Tuta",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1014_Tuta",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_PlaceHolder_Illustration.png"
+    },
+    {
+      "Npcstarmapid": 2,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039344512
+      },
+      "Mapnnumbered": 3,
+      "Npcstarid": 6,
+      "Npcstarshowid": 0,
+      "Npcid": 1017,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137809792
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1017_Hapeinuo",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1017_Hapeinuo",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1017_Hapeinuo",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1017Hapeinuo_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 2,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039344511
+      },
+      "Mapnnumbered": 4,
+      "Npcstarid": 12,
+      "Npcstarshowid": 0,
+      "Npcid": 1018,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137809793
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1018_Tika",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1018_Tika",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1018_Tika",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1018Tika_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 3,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039343553
+      },
+      "Mapnnumbered": 1,
+      "Npcstarid": 7,
+      "Npcstarshowid": 0,
+      "Npcid": 12,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137810751
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel0012_Mianduo",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel0012_Mianduo",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel0012_Mianduo",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_12Mianduo_Illustration_001.png"
+    },
+    {
+      "Npcstarmapid": 3,
+      "TextidNpcstarmapname": {
+        "A558629AC86B2EC8": -1039343551
+      },
+      "Mapnnumbered": 3,
+      "Npcstarid": 9,
+      "Npcstarshowid": 0,
+      "Npcid": 1008,
+      "TextidNpcstarname": {
+        "A558629AC86B2EC8": 1137810753
+      },
+      "Npctalk": 0,
+      "Starfirstshow": 0,
+      "Starnpclog": 0,
+      "Satelliteassettalk": 0,
+      "Galaxymodelassetpath": "SceneObj/Galaxy/NpcStar/GalaxyModel1008_Rebeier",
+      "Starmodelassetpath": "Scene/Map/PartnerStar/StarModel1008_Rebeier",
+      "Skymodelassetpath": "SceneObj/Galaxy/NPCSkyStar/SkyModel1008_Rebeier",
+      "Phoneperformanceid": 1000002436,
+      "Npccardassetpath": "UISprite/Load/StarMap/Img_StarBay_Npc_1008Rebeier_Illustration_001.png"
+    }
+  ]
+}

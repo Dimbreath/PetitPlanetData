@@ -1,0 +1,529 @@
+{
+  "Rows": [
+    {
+      "Id": 70101,
+      "Name": "女生双短马尾",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_701_1",
+      "Clothname": [
+        "P_hair_701_1.cloth",
+        "P_hair_701_2.cloth"
+      ]
+    },
+    {
+      "Id": 70102,
+      "Name": "女生娃娃头",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_701_2",
+      "Clothname": [
+        "P_hair_701_2.cloth"
+      ]
+    },
+    {
+      "Id": 70103,
+      "Name": "刘海双髻发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_701_3",
+      "Clothname": [
+        "Hair_701_3_hair.cloth",
+        "Hair_701_3_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70104,
+      "Name": "齐额短发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_701_4",
+      "Clothname": [
+        "Hair_701_4_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70201,
+      "Name": "波浪双马尾长发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_702_1",
+      "Clothname": [
+        "Hair_702_1_hair.cloth",
+        "Hair_702_1_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70202,
+      "Name": "双辫子长发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_702_2",
+      "Clothname": [
+        "P_hair_702_2.cloth"
+      ]
+    },
+    {
+      "Id": 70203,
+      "Name": "淑女双卷发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_702_3",
+      "Clothname": [
+        "Hair_702_3_hair.cloth",
+        "Hair_702_3_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70204,
+      "Name": "桃花双髻",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_702_4",
+      "Clothname": [
+        "Hair_702_4_hair.cloth",
+        "Hair_702_4_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70205,
+      "Name": "元气扎发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_702_5",
+      "Clothname": [
+        "Hair_702_5_hair01.cloth",
+        "Hair_702_5_hair02.cloth",
+        "Hair_702_5_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70301,
+      "Name": "男生短发1",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 70302,
+      "Name": "男生短发2",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_703_2",
+      "Clothname": [
+        "Hair_703_2_hair.cloth"
+      ]
+    },
+    {
+      "Id": 70303,
+      "Name": "随性短发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_703_3",
+      "Clothname": [
+        "Hair_703_2_hair.cloth",
+        "Hair_703_3_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70304,
+      "Name": "立体碎发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_703_4",
+      "Clothname": [
+        "Hair_703_4_hair.cloth",
+        "Hair_703_4_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70305,
+      "Name": "前绺侧背",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_703_5",
+      "Clothname": [
+        "Hair_703_5_hair.cloth",
+        "Hair_703_5_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70401,
+      "Name": "后扎小辫子",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_704_1",
+      "Clothname": [
+        "P_hair_704_1.cloth",
+        "P_hair_704_2.cloth"
+      ]
+    },
+    {
+      "Id": 70402,
+      "Name": "碎盖中长发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_704_2",
+      "Clothname": [
+        "Hair_704_2_hair.cloth",
+        "Hair_704_2_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 70403,
+      "Name": "随性扎发",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hair_704_3",
+      "Clothname": [
+        "Hair_704_3_hair01.cloth",
+        "Hair_704_3_hair02.cloth",
+        "Hair_704_3_liuhai.cloth"
+      ]
+    },
+    {
+      "Id": 80101,
+      "Name": "连体衣",
+      "Foldername": "Entity/Character/Player/MDBAsset/Suit_8_1",
+      "Clothname": [
+        "Suit_8_1_weiba.cloth",
+        "Suit_8_1_maozi.cloth"
+      ]
+    },
+    {
+      "Id": 80102,
+      "Name": "烈日缠布套装",
+      "Foldername": "Entity/Character/Player/MDBAsset/Suit_8_2",
+      "Clothname": [
+        "Suit_8_2_bupian.cloth",
+        "Suit_8_2_pifeng.cloth",
+        "Suit_8_2_maozi.cloth"
+      ]
+    },
+    {
+      "Id": 80103,
+      "Name": "竹子套",
+      "Foldername": "Entity/Character/Player/MDBAsset/Suit_8_3",
+      "Clothname": [
+        "Suit_8_3_xiubai_L.cloth",
+        "Suit_8_3_xiubai_R.cloth",
+        "Suit_8_3_zhuye"
+      ]
+    },
+    {
+      "Id": 90101,
+      "Name": "连体裤",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 90301,
+      "Name": "连衣裙1",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_1",
+      "Clothname": [
+        "Dress_903_1.cloth"
+      ]
+    },
+    {
+      "Id": 90302,
+      "Name": "连衣裙2",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_2",
+      "Clothname": [
+        "Dress_903_2_hudiejie.cloth",
+        "Dress_903_2_piaodai.cloth",
+        "Dress_903_2_skirt.cloth",
+        "Dress_903_2_xiubai_L.cloth",
+        "Dress_903_2_xiubai_R.cloth"
+      ]
+    },
+    {
+      "Id": 90303,
+      "Name": "连衣裙3",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_3",
+      "Clothname": [
+        "Dress_903_3_skirt.cloth"
+      ]
+    },
+    {
+      "Id": 90304,
+      "Name": "连衣裙4",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_4",
+      "Clothname": [
+        "Dress_903_4_skirt1.cloth",
+        "Dress_903_4_qianxiongpiaodai.cloth"
+      ]
+    },
+    {
+      "Id": 90305,
+      "Name": "连衣裙5",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_5",
+      "Clothname": [
+        "Dress_903_5_skirt.cloth",
+        "Dress_903_5_qianxiongpiaodai.cloth"
+      ]
+    },
+    {
+      "Id": 90306,
+      "Name": "连衣裙6",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_5",
+      "Clothname": [
+        "Dress_903_5_skirt.cloth"
+      ]
+    },
+    {
+      "Id": 90307,
+      "Name": "连衣裙7",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_1",
+      "Clothname": [
+        "Dress_903_1.cloth",
+        "Dress_903_2_hudiejie1.cloth",
+        "Dress_903_2_hudiejie2.cloth"
+      ]
+    },
+    {
+      "Id": 90308,
+      "Name": "连衣裙8",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_1",
+      "Clothname": [
+        "Dress_903_1.cloth",
+        "Dress_903_2_hudiejie2.cloth"
+      ]
+    },
+    {
+      "Id": 100101,
+      "Name": "背心",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 100201,
+      "Name": "短袖T恤",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1002_1",
+      "Clothname": [
+        "Top_1002_1_shirt.cloth",
+        "Top_1002_1_xiuzi_L.cloth",
+        "Top_1002_1_xiuzi_R.cloth"
+      ]
+    },
+    {
+      "Id": 100301,
+      "Name": "衬衫",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 100401,
+      "Name": "卫衣",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1004_1",
+      "Clothname": [
+        "Top_1004_1_skirt.cloth"
+      ]
+    },
+    {
+      "Id": 100402,
+      "Name": "上装披风",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1004_1",
+      "Clothname": [
+        "Top_1004_1_skirt.cloth",
+        "Top_1004_1_pifeng.cloth"
+      ]
+    },
+    {
+      "Id": 100403,
+      "Name": "上装外套",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_5",
+      "Clothname": [
+        "Dress_903_5_skirt.cloth",
+        "Dress_903_5_lasuo.cloth"
+      ]
+    },
+    {
+      "Id": 100404,
+      "Name": "上装衬衣",
+      "Foldername": "Entity/Character/Player/MDBAsset/Dress_903_5",
+      "Clothname": [
+        "Dress_903_5_skirt.cloth",
+        "Dress_903_5_liusu.cloth",
+        "Dress_903_5_xiubai.cloth"
+      ]
+    },
+    {
+      "Id": 100501,
+      "Name": "毛衣",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 100601,
+      "Name": "普通大衣外套",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1006_1",
+      "Clothname": [
+        "Top_1006_1_shirt.cloth",
+        "Top_1006_1_pijian.cloth"
+      ]
+    },
+    {
+      "Id": 100602,
+      "Name": "军大衣外套",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1006_2",
+      "Clothname": [
+        "Top_1006_2.cloth"
+      ]
+    },
+    {
+      "Id": 100603,
+      "Name": "外套披风",
+      "Foldername": "Entity/Character/Player/MDBAsset/Suit_8_2",
+      "Clothname": [
+        "Suit_8_2_skirt.cloth",
+        "Suit_8_2_pifeng.cloth"
+      ]
+    },
+    {
+      "Id": 100604,
+      "Name": "外套披风1",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1006_3",
+      "Clothname": [
+        "Top_1006_3_skirt.cloth",
+        "Top_1006_3_pifeng.cloth"
+      ]
+    },
+    {
+      "Id": 100605,
+      "Name": "上装外套2",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1006_4",
+      "Clothname": [
+        "Top_1006_4_skirt.cloth"
+      ]
+    },
+    {
+      "Id": 100606,
+      "Name": "挚友服",
+      "Foldername": "Entity/Character/Player/MDBAsset/Top_1006_6",
+      "Clothname": [
+        "Top_1006_6.cloth"
+      ]
+    },
+    {
+      "Id": 110101,
+      "Name": "短裙1",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_1",
+      "Clothname": [
+        "Bot_1101_1.cloth"
+      ]
+    },
+    {
+      "Id": 110102,
+      "Name": "短裙2",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_2",
+      "Clothname": [
+        "Bot_1101_2.cloth"
+      ]
+    },
+    {
+      "Id": 110103,
+      "Name": "紧身短裙",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_3",
+      "Clothname": [
+        "Bot_1101_3.cloth"
+      ]
+    },
+    {
+      "Id": 110201,
+      "Name": "长裙",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_1",
+      "Clothname": [
+        "Bot_1102_1.cloth"
+      ]
+    },
+    {
+      "Id": 110202,
+      "Name": "紧身裙",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_2",
+      "Clothname": [
+        "Bot_1102_2.cloth"
+      ]
+    },
+    {
+      "Id": 110203,
+      "Name": "长裙2",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_3",
+      "Clothname": [
+        "Bot_1102_3.cloth"
+      ]
+    },
+    {
+      "Id": 110301,
+      "Name": "短裤",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 110401,
+      "Name": "中长裤",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 110501,
+      "Name": "长裤",
+      "Foldername": null,
+      "Clothname": []
+    },
+    {
+      "Id": 150101,
+      "Name": "左侧垂帽",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hat_1501_2",
+      "Clothname": [
+        "Hat_1501_2_maocewei.cloth"
+      ]
+    },
+    {
+      "Id": 150102,
+      "Name": "无沿帽",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hat_1501_1",
+      "Clothname": [
+        "Hat_1501_1_yumao.cloth"
+      ]
+    },
+    {
+      "Id": 150201,
+      "Name": "蝴蝶结发饰",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hat_1502_1",
+      "Clothname": [
+        "Hat_1502_1_hudiejie.cloth"
+      ]
+    },
+    {
+      "Id": 150301,
+      "Name": "头盔帽子耳垂",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hat_1503_1",
+      "Clothname": [
+        "Hat_1503_1_maozierchui.cloth"
+      ]
+    },
+    {
+      "Id": 150302,
+      "Name": "头盔帽子耳朵",
+      "Foldername": "Entity/Character/Player/MDBAsset/Hat_1503_2",
+      "Clothname": [
+        "Hat_1503_2_maozierduo.cloth"
+      ]
+    },
+    {
+      "Id": 1101010,
+      "Name": "短裙1紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_1_Tight",
+      "Clothname": [
+        "Bot_1101_1_Tight.cloth"
+      ]
+    },
+    {
+      "Id": 1101020,
+      "Name": "短裙2紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_2_Tight",
+      "Clothname": [
+        "Bot_1101_2_Tight.cloth"
+      ]
+    },
+    {
+      "Id": 1101030,
+      "Name": "紧身短裙紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1101_3_Tight",
+      "Clothname": [
+        "Bot_1101_3_Tight.cloth"
+      ]
+    },
+    {
+      "Id": 1102010,
+      "Name": "长裙紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_1_Tight",
+      "Clothname": [
+        "Bot_1102_1_Tight.cloth"
+      ]
+    },
+    {
+      "Id": 1102020,
+      "Name": "紧身裙紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_2_Tight",
+      "Clothname": [
+        "Bot_1102_2_Tight.cloth"
+      ]
+    },
+    {
+      "Id": 1102030,
+      "Name": "长裙2紧身",
+      "Foldername": "Entity/Character/Player/MDBAsset/Bot_1102_3_Tight",
+      "Clothname": [
+        "Bot_1102_3_Tight.cloth"
+      ]
+    }
+  ]
+}

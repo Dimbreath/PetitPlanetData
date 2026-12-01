@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Currentpoint": 0,
+      "Probability": 0.015,
+      "Permyriad": 150
+    },
+    {
+      "Currentpoint": 1,
+      "Probability": 0.03,
+      "Permyriad": 300
+    },
+    {
+      "Currentpoint": 2,
+      "Probability": 1,
+      "Permyriad": 10000
+    }
+  ]
+}

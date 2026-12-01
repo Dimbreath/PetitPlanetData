@@ -1,0 +1,612 @@
+{
+  "Rows": [
+    {
+      "Groupid": 1,
+      "Behaviorid": 2,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 12
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 12
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 4,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 8,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 4
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 5,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 15,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 12
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3000,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3001,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3002,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3003,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3004,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 12
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3005,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 12
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3006,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 30,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 15
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3007,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3008,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3009,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 2,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3010,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3011,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3012,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 1,
+      "Behaviorid": 3013,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 2,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 4,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 6,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 5,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 15,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3000,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 6,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3001,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 6,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3002,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3003,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 8,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 4
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3004,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3005,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3006,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 30,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 15
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3007,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3008,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3009,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 2,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3010,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 16,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3011,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 16,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3012,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 2,
+      "Behaviorid": 3013,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 6,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 2,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 4,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 5,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 15,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3000,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3001,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3002,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3003,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3004,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3005,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3006,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3007,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3008,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3009,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3010,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3011,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3012,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 3,
+      "Behaviorid": 3013,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 0,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 0
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 2,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 4,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 6,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 3
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 5,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 15,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 15,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 5
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3000,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 4
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3001,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 4
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3002,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 30,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3003,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45003,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3004,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3005,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 30,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 30
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3006,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 30,
+      "Secondrewardid": 45001,
+      "Secondrewardweight": 15
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3007,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3008,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3009,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 2,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 2
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3010,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3011,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 24,
+      "Secondrewardid": 45004,
+      "Secondrewardweight": 10
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3012,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 20,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 7
+    },
+    {
+      "Groupid": 999,
+      "Behaviorid": 3013,
+      "Mainrewardid": 45000,
+      "Mainrewardweight": 10,
+      "Secondrewardid": 45002,
+      "Secondrewardweight": 3
+    }
+  ]
+}

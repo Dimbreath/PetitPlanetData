@@ -1,0 +1,208 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cheflevel": 1,
+      "Unlockcondition": null,
+      "Requiredexp": 40,
+      "Advancedishprobpermyriad": 0,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552683
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074831
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockconditiondesc": 0
+    },
+    {
+      "Id": 2,
+      "Cheflevel": 2,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 5, \"cookFoodCount\": { } } } ] } }",
+      "Requiredexp": 110,
+      "Advancedishprobpermyriad": 20,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552684
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074832
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 735256583
+      },
+      "Unlockconditiondesc": 3405
+    },
+    {
+      "Id": 3,
+      "Cheflevel": 3,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 7, \"countCookRecipe\": { } } } ] } }",
+      "Requiredexp": 200,
+      "Advancedishprobpermyriad": 50,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552685
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074833
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 735256584
+      },
+      "Unlockconditiondesc": 3404
+    },
+    {
+      "Id": 4,
+      "Cheflevel": 4,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 3, \"countCookRecipeCookLv\": { \"minCookLv\": 2 } } } ] } }",
+      "Requiredexp": 400,
+      "Advancedishprobpermyriad": 100,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552686
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074834
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 735256585
+      },
+      "Unlockconditiondesc": 3406
+    },
+    {
+      "Id": 5,
+      "Cheflevel": 5,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 25, \"countCookRecipe\": { } } } ] } }",
+      "Requiredexp": 680,
+      "Advancedishprobpermyriad": 180,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552687
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074835
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockconditiondesc": 3404
+    },
+    {
+      "Id": 6,
+      "Cheflevel": 6,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 200, \"cookFoodCount\": { } } } ] } }",
+      "Requiredexp": 980,
+      "Advancedishprobpermyriad": 300,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552688
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074836
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 735256587
+      },
+      "Unlockconditiondesc": 3405
+    },
+    {
+      "Id": 7,
+      "Cheflevel": 7,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 4, \"countCookRecipeCookLv\": { \"minCookLv\": 3 } } } ] } }",
+      "Requiredexp": 1430,
+      "Advancedishprobpermyriad": 460,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552689
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074837
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockconditiondesc": 3407
+    },
+    {
+      "Id": 8,
+      "Cheflevel": 8,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 50, \"countCookRecipe\": { } } } ] } }",
+      "Requiredexp": 2050,
+      "Advancedishprobpermyriad": 660,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552690
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074838
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockconditiondesc": 3404
+    },
+    {
+      "Id": 9,
+      "Cheflevel": 9,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 65, \"countCookRecipe\": { } } } ] } }",
+      "Requiredexp": 2900,
+      "Advancedishprobpermyriad": 910,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 464552691
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": 1318074839
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 735256590
+      },
+      "Unlockconditiondesc": 3404
+    },
+    {
+      "Id": 10,
+      "Cheflevel": 10,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 8, \"countCookRecipeCookLv\": { \"minCookLv\": 3 } } } ] } }",
+      "Requiredexp": 0,
+      "Advancedishprobpermyriad": 1210,
+      "TextidCheftitle": {
+        "A558629AC86B2EC8": 1516231333
+      },
+      "Cheftitleicon": null,
+      "Rewarditemidlist": [
+        70304
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "TextidChefunlockdesc1": {
+        "A558629AC86B2EC8": -2089353151
+      },
+      "TextidChefunlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockconditiondesc": 3407
+    }
+  ]
+}

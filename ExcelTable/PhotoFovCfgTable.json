@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Fovid": 1,
+      "Phototype": "自拍",
+      "Num": 11,
+      "Startnum": 0.7,
+      "Endnum": 1.5,
+      "Median": 1
+    },
+    {
+      "Fovid": 2,
+      "Phototype": "第三人称拍照",
+      "Num": 9,
+      "Startnum": 0.5,
+      "Endnum": 2,
+      "Median": 1
+    },
+    {
+      "Fovid": 3,
+      "Phototype": "第一人称拍照",
+      "Num": 9,
+      "Startnum": 0.5,
+      "Endnum": 2,
+      "Median": 1
+    }
+  ]
+}

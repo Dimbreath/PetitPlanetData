@@ -1,0 +1,634 @@
+{
+  "Rows": [
+    {
+      "Id": 84000,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60405,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84001,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60374,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84002,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60377,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84003,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60378,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84004,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60379,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84005,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60204,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84006,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60205,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84007,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60206,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84008,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60432,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84009,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60433,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84010,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60533,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84011,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60534,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84012,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60535,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84013,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60536,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84014,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60537,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84500,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60380,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84501,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60381,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84502,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60382,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84503,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60383,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84504,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60384,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84505,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60385,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84506,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60529,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84507,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60530,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84508,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60531,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84509,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60532,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 84514,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60593,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 85000,
+      "Unlocktype": 3,
+      "Colorid": 2000,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85001,
+      "Unlocktype": 3,
+      "Colorid": 2001,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85002,
+      "Unlocktype": 3,
+      "Colorid": 2002,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85003,
+      "Unlocktype": 3,
+      "Colorid": 2003,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85004,
+      "Unlocktype": 3,
+      "Colorid": 2004,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85005,
+      "Unlocktype": 3,
+      "Colorid": 2005,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Hair"
+    },
+    {
+      "Id": 85500,
+      "Unlocktype": 2,
+      "Colorid": 1000,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85501,
+      "Unlocktype": 2,
+      "Colorid": 1001,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85502,
+      "Unlocktype": 2,
+      "Colorid": 1002,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85503,
+      "Unlocktype": 2,
+      "Colorid": 1003,
+      "Styleid": 0,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85504,
+      "Unlocktype": 2,
+      "Colorid": 1004,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85505,
+      "Unlocktype": 2,
+      "Colorid": 1005,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85506,
+      "Unlocktype": 2,
+      "Colorid": 1006,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85507,
+      "Unlocktype": 2,
+      "Colorid": 1007,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85508,
+      "Unlocktype": 2,
+      "Colorid": 1008,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85509,
+      "Unlocktype": 2,
+      "Colorid": 1009,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85510,
+      "Unlocktype": 2,
+      "Colorid": 1010,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 85511,
+      "Unlocktype": 2,
+      "Colorid": 1011,
+      "Styleid": 0,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_ColorCard_Eyes"
+    },
+    {
+      "Id": 86001,
+      "Unlocktype": 1,
+      "Colorid": 1,
+      "Styleid": 60538,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": null
+    },
+    {
+      "Id": 86002,
+      "Unlocktype": 1,
+      "Colorid": 2,
+      "Styleid": 60539,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": null
+    },
+    {
+      "Id": 86003,
+      "Unlocktype": 1,
+      "Colorid": 3,
+      "Styleid": 60540,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": null
+    },
+    {
+      "Id": 86004,
+      "Unlocktype": 1,
+      "Colorid": 4,
+      "Styleid": 60541,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": null
+    },
+    {
+      "Id": 1160594,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60594,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160607,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60607,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160608,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60608,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160609,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60609,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160610,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60610,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160611,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60611,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160612,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 60612,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160632,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60632,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160633,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60633,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160634,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60634,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160635,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60635,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160636,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60636,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1160637,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 60637,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161390,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 61390,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161391,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 61391,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161392,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 61392,
+      "Defauleunlock": 1,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161393,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 61393,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161394,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 61394,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161395,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 61395,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161396,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 61396,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161397,
+      "Unlocktype": 5,
+      "Colorid": 0,
+      "Styleid": 61397,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    },
+    {
+      "Id": 1161577,
+      "Unlocktype": 4,
+      "Colorid": 0,
+      "Styleid": 61577,
+      "Defauleunlock": 0,
+      "Attribvalue": 0,
+      "Unlockcardasset": "Icon_Appearance_Unlock_Card"
+    }
+  ]
+}

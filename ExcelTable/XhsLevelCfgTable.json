@@ -1,0 +1,250 @@
+{
+  "Rows": [
+    {
+      "Level": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008231
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369110
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 50,
+      "Examtype": 1,
+      "Examparam": 1,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "Albumlimit": 30,
+      "Unlockhomepagebg": 1,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008230
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369111
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 100,
+      "Examtype": 2,
+      "Examparam": 1,
+      "Rewarditemidlist": [
+        70058
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "Albumlimit": 40,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008229
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369112
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 201370073
+      },
+      "Descicon2": "UISprite/Load/BigPic/LittleCornerBigPic/Bg_LittleCorner_IdCard_Frame_1002.png",
+      "Needexp": 100,
+      "Examtype": 3,
+      "Examparam": 20,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "Albumlimit": 50,
+      "Unlockhomepagebg": 2,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008228
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369113
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 150,
+      "Examtype": 4,
+      "Examparam": 40,
+      "Rewarditemidlist": [
+        75011
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "Albumlimit": 60,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008227
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369114
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 200,
+      "Examtype": 5,
+      "Examparam": 30,
+      "Rewarditemidlist": [
+        70059
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "Albumlimit": 70,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008226
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369115
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 200,
+      "Examtype": 3,
+      "Examparam": 50,
+      "Rewarditemidlist": [
+        75014
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "Albumlimit": 80,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008225
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369116
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 201370077
+      },
+      "Descicon2": "UISprite/Load/BigPic/LittleCornerBigPic/Bg_LittleCorner_IdCard_Frame_1004.png",
+      "Needexp": 200,
+      "Examtype": 4,
+      "Examparam": 100,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "Albumlimit": 90,
+      "Unlockhomepagebg": 3,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008224
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369117
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 0
+      },
+      "Descicon2": null,
+      "Needexp": 400,
+      "Examtype": 3,
+      "Examparam": 100,
+      "Rewarditemidlist": [
+        75012
+      ],
+      "Rewarditemcountlist": [
+        1
+      ],
+      "Albumlimit": 100,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": -958008223
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 201369118
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 201370079
+      },
+      "Descicon2": "UISprite/Load/BigPic/LittleCornerBigPic/Bg_LittleCorner_IdCard_Frame_1005.png",
+      "Needexp": 600,
+      "Examtype": 5,
+      "Examparam": 100,
+      "Rewarditemidlist": [],
+      "Rewarditemcountlist": [],
+      "Albumlimit": 110,
+      "Unlockhomepagebg": 4,
+      "Unlockcustomhomepagebg": 0
+    },
+    {
+      "Level": 10,
+      "TextidName": {
+        "A558629AC86B2EC8": 366515959
+      },
+      "TextidDesc1": {
+        "A558629AC86B2EC8": 1947475162
+      },
+      "Descicon1": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "TextidDesc2": {
+        "A558629AC86B2EC8": 1947504953
+      },
+      "Descicon2": "UISprite/Load/LittleCorner/Img_LittleCorner_lvTipsIcon_1001.png",
+      "Needexp": 0,
+      "Examtype": 0,
+      "Examparam": 0,
+      "Rewarditemidlist": [
+        75013,
+        70062
+      ],
+      "Rewarditemcountlist": [
+        1,
+        1
+      ],
+      "Albumlimit": 120,
+      "Unlockhomepagebg": 0,
+      "Unlockcustomhomepagebg": 1
+    }
+  ]
+}

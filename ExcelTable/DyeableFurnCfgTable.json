@@ -1,0 +1,718 @@
+{
+  "Rows": [
+    {
+      "Id": 1831,
+      "Name": "街巷铁艺路灯",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1831",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1944,
+      "Name": "街巷铁艺地灯",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1944",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1945,
+      "Name": "街巷铁艺长椅",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1945",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1946,
+      "Name": "街巷森绿水池",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1946",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1947,
+      "Name": "街巷森绿邮筒",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1947",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1949,
+      "Name": "街巷栅栏",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1949",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1950,
+      "Name": "街巷指示牌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1950",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1951,
+      "Name": "街巷柱形花盆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1951",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 1952,
+      "Name": "街巷铁艺栏杆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/1952",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2292,
+      "Name": "小卖部货摊",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2292",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2293,
+      "Name": "小卖部矮凳",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2293",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2294,
+      "Name": "小卖部柜台",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2294",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2295,
+      "Name": "小卖部转角柜台",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2295",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2296,
+      "Name": "小卖部零食架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2296",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2297,
+      "Name": "小卖部日历",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2297",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2298,
+      "Name": "小卖部报刊架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2298",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2299,
+      "Name": "小卖部罐头架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2299",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2300,
+      "Name": "小卖部货架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2300",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2301,
+      "Name": "小卖部饮料箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2301",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2302,
+      "Name": "小卖部冰柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2302",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2303,
+      "Name": "小卖部吊扇",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2303",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2315,
+      "Name": "阅读室书架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2315",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2316,
+      "Name": "阅读室小书柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2316",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2317,
+      "Name": "阅读室大书柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2317",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2320,
+      "Name": "阅读室桌上小钟",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2320",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2321,
+      "Name": "阅读室桌上书立",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2321",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2322,
+      "Name": "阅读室收纳架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2322",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2323,
+      "Name": "阅读室休闲椅",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2323",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2324,
+      "Name": "阅读室储物柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2324",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2327,
+      "Name": "画室书桌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2327",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2328,
+      "Name": "画室顶灯",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2328",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2329,
+      "Name": "画室绿意壁挂",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2329",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2330,
+      "Name": "画室收纳壁挂",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2330",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2331,
+      "Name": "画室风光画架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2331",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2332,
+      "Name": "画室调色盘",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2332",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2333,
+      "Name": "画室涂鸦画板",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2333",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2334,
+      "Name": "画室颜料罐组",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2334",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2335,
+      "Name": "画室收纳小推车",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2335",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2336,
+      "Name": "画室布椅",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2336",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2339,
+      "Name": "街头信息牌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2339",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2340,
+      "Name": "街头垃圾袋",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2340",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2341,
+      "Name": "街头贩卖机",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2341",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2342,
+      "Name": "街头邮箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2342",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2343,
+      "Name": "街头公共座椅",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2343",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2344,
+      "Name": "街头灌木箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2344",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2345,
+      "Name": "街头纸箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2345",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2346,
+      "Name": "街头路牌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2346",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2347,
+      "Name": "街头垃圾箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2347",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2348,
+      "Name": "街头空调外机",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2348",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2349,
+      "Name": "街头落叶堆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2349",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2350,
+      "Name": "街头盆栽",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2350",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2351,
+      "Name": "小心地滑警示牌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2351",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2352,
+      "Name": "施工手推车",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2352",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2353,
+      "Name": "施工围栏",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2353",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2354,
+      "Name": "施工板材",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2354",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2355,
+      "Name": "施工沙堆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2355",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2356,
+      "Name": "施工铁桶",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2356",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2357,
+      "Name": "施工滚筒刷",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2357",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2358,
+      "Name": "施工粉刷工具",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2358",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2359,
+      "Name": "施工踏脚凳",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2359",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2360,
+      "Name": "施工墙砖堆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2360",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2361,
+      "Name": "施工材料堆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2361",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2362,
+      "Name": "施工置物架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2362",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2364,
+      "Name": "疏通小搋",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2364",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2366,
+      "Name": "杂乱衣物堆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2366",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2368,
+      "Name": "简单肥皂盒",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2368",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2369,
+      "Name": "洗衣盆",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2369",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2370,
+      "Name": "木制熨衣板",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2370",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2372,
+      "Name": "强力清洁剂",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2372",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2373,
+      "Name": "毛巾水桶组合",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2373",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2374,
+      "Name": "扫把簸箕组合",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2374",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2375,
+      "Name": "超市冰柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2375",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2376,
+      "Name": "超市饮料柜",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2376",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2377,
+      "Name": "超市货架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2377",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2378,
+      "Name": "超市广告吊旗",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2378",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2379,
+      "Name": "超市柜台",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2379",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2380,
+      "Name": "超市收银机",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2380",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2381,
+      "Name": "超市购物篮架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2381",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2382,
+      "Name": "超市自助结账机",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2382",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2383,
+      "Name": "超市购物手推车",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2383",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2384,
+      "Name": "超市感应门禁",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2384",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2387,
+      "Name": "温室龟背竹",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2387",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2388,
+      "Name": "温室暖灯",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2388",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2389,
+      "Name": "温室壁挂1号",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2389",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2390,
+      "Name": "温室育苗架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2390",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2391,
+      "Name": "温室种植架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2391",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2392,
+      "Name": "温室工具桌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2392",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2393,
+      "Name": "温室浇水壶",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2393",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2394,
+      "Name": "温室种植箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2394",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2395,
+      "Name": "温室营养土袋",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2395",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2396,
+      "Name": "温室壁挂2号",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2396",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2397,
+      "Name": "温室置物架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2397",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2398,
+      "Name": "温室盆栽架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2398",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2399,
+      "Name": "夜市美食车摊",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2399",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2400,
+      "Name": "夜市行道旗",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2400",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2401,
+      "Name": "夜市折叠椅",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2401",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2402,
+      "Name": "夜市椅子",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2402",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2403,
+      "Name": "夜市折叠方桌",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2403",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2406,
+      "Name": "夜市调味罐",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2406",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2408,
+      "Name": "夜市燃气罐",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2408",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2409,
+      "Name": "夜市招牌灯箱",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2409",
+      "Initialcolortag": null
+    },
+    {
+      "Id": 2713,
+      "Name": "医用输液架",
+      "Canbedyed": 1,
+      "Assetpath": "Data/Json/Dyeing/AssetConfigs/2713",
+      "Initialcolortag": null
+    }
+  ]
+}

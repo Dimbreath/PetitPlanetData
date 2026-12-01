@@ -1,0 +1,582 @@
+{
+  "Rows": [
+    {
+      "Gachaid": 300001,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271366
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770983
+      },
+      "Gachatype": "GACHA_TYPE_T0_REPLACE",
+      "Gachaprobabilitytype": 1,
+      "Tab": 1,
+      "Subtab": 1,
+      "Gachapoolid": 10001,
+      "Pricestrategyid": 1,
+      "Guaranteeprobability": 700,
+      "Pitymaxcount": 10,
+      "Extraprobability": 700,
+      "Extramaxcount": 10,
+      "Duplicatecointype": 200015,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 433,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300001.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 11039,
+      "Videoautoplay": 11039,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300001.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300001_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200015,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765092
+      },
+      "Allcollectrewardpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300001.png",
+      "Gachaaccumulatedtag": 1,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": -1366276576
+      },
+      "Prismaticmaxcount": 50,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT00PanelBg300001_v1.0",
+      "Protectunluckycount": 201,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536414
+      },
+      "Giftpack": [
+        200030,
+        200031
+      ],
+      "Index": 3
+    },
+    {
+      "Gachaid": 300002,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271367
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770982
+      },
+      "Gachatype": "GACHA_TYPE_T0_REPLACE",
+      "Gachaprobabilitytype": 1,
+      "Tab": 1,
+      "Subtab": 1,
+      "Gachapoolid": 10002,
+      "Pricestrategyid": 1,
+      "Guaranteeprobability": 700,
+      "Pitymaxcount": 10,
+      "Extraprobability": 700,
+      "Extramaxcount": 10,
+      "Duplicatecointype": 200015,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 434,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300002.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 11040,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300002.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300002_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200015,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765091
+      },
+      "Allcollectrewardpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300002.png",
+      "Gachaaccumulatedtag": 1,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": -1366276575
+      },
+      "Prismaticmaxcount": 50,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT00PanelBg300002_v1.0",
+      "Protectunluckycount": 201,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536413
+      },
+      "Giftpack": [
+        200030,
+        200031
+      ],
+      "Index": 2
+    },
+    {
+      "Gachaid": 300003,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271368
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770981
+      },
+      "Gachatype": "GACHA_TYPE_T0_REPLACE",
+      "Gachaprobabilitytype": 2,
+      "Tab": 1,
+      "Subtab": 2,
+      "Gachapoolid": 10003,
+      "Pricestrategyid": 1,
+      "Guaranteeprobability": 700,
+      "Pitymaxcount": 10,
+      "Extraprobability": 700,
+      "Extramaxcount": 10,
+      "Duplicatecointype": 200016,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300003.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 11041,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300003.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300003_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200016,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765090
+      },
+      "Allcollectrewardpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300003.png",
+      "Gachaaccumulatedtag": 1,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": -1366276574
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT00PanelBg300003_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536412
+      },
+      "Giftpack": [
+        200030,
+        200031,
+        170008,
+        170009
+      ],
+      "Index": 1
+    },
+    {
+      "Gachaid": 300004,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271369
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770980
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 3,
+      "Tab": 3,
+      "Subtab": 1,
+      "Gachapoolid": 10004,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300004.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300004.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300004_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200017,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765089
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300004_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536411
+      },
+      "Giftpack": [],
+      "Index": 3
+    },
+    {
+      "Gachaid": 300005,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271370
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770979
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 4,
+      "Tab": 3,
+      "Subtab": 2,
+      "Gachapoolid": 10005,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300005.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300005.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300005_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200018,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765088
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300005_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536410
+      },
+      "Giftpack": [],
+      "Index": 1
+    },
+    {
+      "Gachaid": 300006,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271371
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770978
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 3,
+      "Tab": 3,
+      "Subtab": 1,
+      "Gachapoolid": 10006,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300006.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300006.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300006_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200017,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765087
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300006_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536409
+      },
+      "Giftpack": [],
+      "Index": 2
+    },
+    {
+      "Gachaid": 300007,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271372
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770977
+      },
+      "Gachatype": "GACHA_TYPE_T0_REPLACE",
+      "Gachaprobabilitytype": 1,
+      "Tab": 1,
+      "Subtab": 1,
+      "Gachapoolid": 10007,
+      "Pricestrategyid": 1,
+      "Guaranteeprobability": 700,
+      "Pitymaxcount": 10,
+      "Extraprobability": 700,
+      "Extramaxcount": 10,
+      "Duplicatecointype": 200015,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 438,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300007.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 11042,
+      "Videoautoplay": 11042,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300007.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300007_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200015,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765086
+      },
+      "Allcollectrewardpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300007.png",
+      "Gachaaccumulatedtag": 1,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": -1366276570
+      },
+      "Prismaticmaxcount": 50,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT00PanelBg300007_v1.0",
+      "Protectunluckycount": 201,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536408
+      },
+      "Giftpack": [
+        170008,
+        170009
+      ],
+      "Index": 5
+    },
+    {
+      "Gachaid": 300008,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271373
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770976
+      },
+      "Gachatype": "GACHA_TYPE_T0_REPLACE",
+      "Gachaprobabilitytype": 1,
+      "Tab": 1,
+      "Subtab": 1,
+      "Gachapoolid": 10008,
+      "Pricestrategyid": 1,
+      "Guaranteeprobability": 700,
+      "Pitymaxcount": 10,
+      "Extraprobability": 700,
+      "Extramaxcount": 10,
+      "Duplicatecointype": 200015,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 439,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300008.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 11043,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300008.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300008_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200015,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765085
+      },
+      "Allcollectrewardpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300008.png",
+      "Gachaaccumulatedtag": 1,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": -1366276569
+      },
+      "Prismaticmaxcount": 50,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT00PanelBg300008_v1.0",
+      "Protectunluckycount": 201,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536407
+      },
+      "Giftpack": [
+        170008,
+        170009
+      ],
+      "Index": 4
+    },
+    {
+      "Gachaid": 300009,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271374
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770975
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 3,
+      "Tab": 3,
+      "Subtab": 1,
+      "Gachapoolid": 10009,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300009.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300009.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300009_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200017,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765084
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300009_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536406
+      },
+      "Giftpack": [],
+      "Index": 6
+    },
+    {
+      "Gachaid": 300010,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271396
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770953
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 3,
+      "Tab": 3,
+      "Subtab": 1,
+      "Gachapoolid": 10010,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300010.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300010.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300010_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200017,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765062
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300010_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536384
+      },
+      "Giftpack": [],
+      "Index": 5
+    },
+    {
+      "Gachaid": 300011,
+      "TextidName": {
+        "A558629AC86B2EC8": 632271397
+      },
+      "TextidSuitname": {
+        "A558629AC86B2EC8": -758770952
+      },
+      "Gachatype": "GACHA_TYPE_T1_FURNITURE_REPLACE",
+      "Gachaprobabilitytype": 4,
+      "Tab": 3,
+      "Subtab": 2,
+      "Gachapoolid": 10011,
+      "Pricestrategyid": 3,
+      "Guaranteeprobability": 800,
+      "Pitymaxcount": 10,
+      "Extraprobability": 800,
+      "Extramaxcount": 50,
+      "Duplicatecointype": 0,
+      "Exchangeshopflag": 1,
+      "Allcollectunlockeffectid": 0,
+      "Allcollectrewardpoolid": 0,
+      "Descid": 0,
+      "TextidAdvdiscrip": {
+        "A558629AC86B2EC8": 0
+      },
+      "Advpic": "UISprite/Load/BigPic/Gacha/Bg_Gacha_300011.png",
+      "Cardbackgroundid": 0,
+      "Advvideoid": 0,
+      "Videoautoplay": 0,
+      "Tagpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300011.png",
+      "Tagsuitpic": "UISprite/Load/Gacha/Bg_Gacha_Tab_300011_Select.png",
+      "Gameversionbegin": "1.0",
+      "Exchangeshopcoinid": 200018,
+      "TextidExchangeshopcoinname": {
+        "A558629AC86B2EC8": -1757765061
+      },
+      "Allcollectrewardpic": null,
+      "Gachaaccumulatedtag": 0,
+      "TextidDuplicatecointext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Prismaticmaxcount": 0,
+      "Vxprefeb": "UI/Gacha/GachaDetailsT01PanelBg300011_v1.0",
+      "Protectunluckycount": 0,
+      "TextidFtcdiscrip": {
+        "A558629AC86B2EC8": -976536383
+      },
+      "Giftpack": [],
+      "Index": 4
+    }
+  ]
+}

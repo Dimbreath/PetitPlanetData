@@ -1,0 +1,484 @@
+{
+  "Rows": [
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040020,
+      "Tag": "炖菜",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040021,
+      "Tag": "烧烤",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040022,
+      "Tag": "主食",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040023,
+      "Tag": "炒菜",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040024,
+      "Tag": "甜点",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:50,20:75,100:150",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:80,20:120,100:240",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:70,20:105,100:210",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:40,20:60,100:120",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:30,20:45,100:90",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:10,20:15,100:30",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040025,
+      "Tag": "汤羹",
+      "Cookcountprobstr": "0:20,20:30,100:60",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:10,20:18,100:36",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:30,20:54,100:108",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:50,20:90,100:180",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:80,20:144,100:288",
+      "Cheflevel": 10
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:20,20:36,100:72",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:40,20:72,100:144",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040026,
+      "Tag": "炸物",
+      "Cookcountprobstr": "0:70,20:126,100:252",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:70,20:105,100:210",
+      "Cheflevel": 9
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:20,20:30,100:60",
+      "Cheflevel": 5
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:40,20:60,100:120",
+      "Cheflevel": 7
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:30,20:45,100:90",
+      "Cheflevel": 6
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:10,20:15,100:30",
+      "Cheflevel": 4
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 3
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 2
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:0,20:0,100:0",
+      "Cheflevel": 1
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:50,20:75,100:150",
+      "Cheflevel": 8
+    },
+    {
+      "Id": 2040027,
+      "Tag": "饮品",
+      "Cookcountprobstr": "0:80,20:120,100:240",
+      "Cheflevel": 10
+    }
+  ]
+}

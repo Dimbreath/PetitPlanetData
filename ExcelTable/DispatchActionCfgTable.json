@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spinteractionid": 9,
+      "Atltag": "ATLState_Avatar_Perform_TigerRoar"
+    },
+    {
+      "Id": 2,
+      "Spinteractionid": 9,
+      "Atltag": "ATLState_Avatar_Reaction_TiltHead"
+    },
+    {
+      "Id": 3,
+      "Spinteractionid": 9,
+      "Atltag": "ATLState_Avatar_Reaction_Sympathy1"
+    },
+    {
+      "Id": 4,
+      "Spinteractionid": 9,
+      "Atltag": "ATLState_Avatar_Reaction_Think"
+    }
+  ]
+}

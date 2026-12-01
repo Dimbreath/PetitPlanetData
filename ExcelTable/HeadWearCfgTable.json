@@ -1,0 +1,144 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Hairvariantpostfix": null,
+      "Socketname": "FrontR"
+    },
+    {
+      "Id": 2,
+      "Hairvariantpostfix": null,
+      "Socketname": "FrontM"
+    },
+    {
+      "Id": 3,
+      "Hairvariantpostfix": null,
+      "Socketname": "FrontM"
+    },
+    {
+      "Id": 4,
+      "Hairvariantpostfix": null,
+      "Socketname": "FrontL"
+    },
+    {
+      "Id": 5,
+      "Hairvariantpostfix": null,
+      "Socketname": "UpL;UpR"
+    },
+    {
+      "Id": 6,
+      "Hairvariantpostfix": null,
+      "Socketname": "MidL;MidR"
+    },
+    {
+      "Id": 7,
+      "Hairvariantpostfix": null,
+      "Socketname": "DownL;DownR"
+    },
+    {
+      "Id": 8,
+      "Hairvariantpostfix": null,
+      "Socketname": "UpL"
+    },
+    {
+      "Id": 9,
+      "Hairvariantpostfix": null,
+      "Socketname": "UpM"
+    },
+    {
+      "Id": 10,
+      "Hairvariantpostfix": null,
+      "Socketname": "UpR"
+    },
+    {
+      "Id": 11,
+      "Hairvariantpostfix": null,
+      "Socketname": "MidL"
+    },
+    {
+      "Id": 12,
+      "Hairvariantpostfix": null,
+      "Socketname": "MidM"
+    },
+    {
+      "Id": 13,
+      "Hairvariantpostfix": null,
+      "Socketname": "MidR"
+    },
+    {
+      "Id": 14,
+      "Hairvariantpostfix": null,
+      "Socketname": "DownL"
+    },
+    {
+      "Id": 15,
+      "Hairvariantpostfix": null,
+      "Socketname": "DownM"
+    },
+    {
+      "Id": 16,
+      "Hairvariantpostfix": null,
+      "Socketname": "DownR"
+    },
+    {
+      "Id": 17,
+      "Hairvariantpostfix": "hair_Fagu",
+      "Socketname": "Fagu"
+    },
+    {
+      "Id": 18,
+      "Hairvariantpostfix": null,
+      "Socketname": "Fagu"
+    },
+    {
+      "Id": 19,
+      "Hairvariantpostfix": "hair_Touhuan",
+      "Socketname": "Touhuan"
+    },
+    {
+      "Id": 20,
+      "Hairvariantpostfix": null,
+      "Socketname": "Touhuan"
+    },
+    {
+      "Id": 21,
+      "Hairvariantpostfix": null,
+      "Socketname": "LeftEar"
+    },
+    {
+      "Id": 22,
+      "Hairvariantpostfix": null,
+      "Socketname": "RightEar"
+    },
+    {
+      "Id": 23,
+      "Hairvariantpostfix": null,
+      "Socketname": "LeftEar;RightEar"
+    },
+    {
+      "Id": 24,
+      "Hairvariantpostfix": "hair_Toukui",
+      "Socketname": null
+    },
+    {
+      "Id": 25,
+      "Hairvariantpostfix": "hair_Maozi",
+      "Socketname": null
+    },
+    {
+      "Id": 26,
+      "Hairvariantpostfix": "hair_B",
+      "Socketname": null
+    },
+    {
+      "Id": 27,
+      "Hairvariantpostfix": "hair_B",
+      "Socketname": null
+    },
+    {
+      "Id": 28,
+      "Hairvariantpostfix": "hair_R",
+      "Socketname": null
+    }
+  ]
+}

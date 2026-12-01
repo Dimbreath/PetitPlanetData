@@ -1,0 +1,244 @@
+{
+  "Rows": [
+    {
+      "Sort": 1,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878054
+      },
+      "Clothfacetag": "头戴物",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Hairband.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowHeadwear1",
+      "Styletype": 1,
+      "Sortid": 7
+    },
+    {
+      "Sort": 2,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878053
+      },
+      "Clothfacetag": "套装",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/LayoutIcon_Appearance_Suit.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowSuit1",
+      "Styletype": 1,
+      "Sortid": 1
+    },
+    {
+      "Sort": 3,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878052
+      },
+      "Clothfacetag": "连体装,连体裤,连衣裙",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/LayoutIcon_Appearance_Dress.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowDress",
+      "Styletype": 1,
+      "Sortid": 2
+    },
+    {
+      "Sort": 4,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878051
+      },
+      "Clothfacetag": "上装",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_005.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowTops1",
+      "Styletype": 1,
+      "Sortid": 3
+    },
+    {
+      "Sort": 5,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878050
+      },
+      "Clothfacetag": "下装",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_006.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowBottoms1",
+      "Styletype": 1,
+      "Sortid": 4
+    },
+    {
+      "Sort": 6,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878049
+      },
+      "Clothfacetag": "袜子",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_008.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShoesDisplay",
+      "Styletype": 1,
+      "Sortid": 5
+    },
+    {
+      "Sort": 7,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878048
+      },
+      "Clothfacetag": "鞋子",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_007.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShoesDisplay",
+      "Styletype": 1,
+      "Sortid": 6
+    },
+    {
+      "Sort": 8,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878047
+      },
+      "Clothfacetag": "手部饰品",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_009.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_HanddecDisplay",
+      "Styletype": 1,
+      "Sortid": 10
+    },
+    {
+      "Sort": 9,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": -1503878046
+      },
+      "Clothfacetag": "面饰,面妆",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_011.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowHeadwear1",
+      "Styletype": 1,
+      "Sortid": 8
+    },
+    {
+      "Sort": 10,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420630
+      },
+      "Clothfacetag": "手持饰品",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/LayoutIcon_Appearance_Handheld.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowFace",
+      "Styletype": 1,
+      "Sortid": 11
+    },
+    {
+      "Sort": 11,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420631
+      },
+      "Clothfacetag": "肤色",
+      "Showtab": 2,
+      "Scetypeicon": "UISprite/Load/TabIcon/LayoutIcon_Appearance_Skin.png",
+      "UnlocktypeItem": 8,
+      "UnlocktypeColor": 1,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowFace",
+      "Styletype": 2,
+      "Sortid": 16
+    },
+    {
+      "Sort": 12,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420632
+      },
+      "Clothfacetag": "发型",
+      "Showtab": 2,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_003.png",
+      "UnlocktypeItem": 4,
+      "UnlocktypeColor": 2,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowFace",
+      "Styletype": 3,
+      "Sortid": 13
+    },
+    {
+      "Sort": 13,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420633
+      },
+      "Clothfacetag": "眉毛",
+      "Showtab": 2,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_014.png",
+      "UnlocktypeItem": 7,
+      "UnlocktypeColor": 6,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowFace",
+      "Styletype": 4,
+      "Sortid": 15
+    },
+    {
+      "Sort": 14,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420634
+      },
+      "Clothfacetag": "眼睛",
+      "Showtab": 2,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_001.png",
+      "UnlocktypeItem": 5,
+      "UnlocktypeColor": 3,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowFace",
+      "Styletype": 4,
+      "Sortid": 14
+    },
+    {
+      "Sort": 15,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420635
+      },
+      "Clothfacetag": "背饰",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/TabIcon/Tab_Icon_Appearance_BackDecoration.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_BackdecDisplay",
+      "Styletype": 1,
+      "Sortid": 12
+    },
+    {
+      "Sort": 16,
+      "TextidSectypename": {
+        "A558629AC86B2EC8": 624420636
+      },
+      "Clothfacetag": "耳饰",
+      "Showtab": 1,
+      "Scetypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Earring.png",
+      "UnlocktypeItem": 0,
+      "UnlocktypeColor": 0,
+      "Clothdisplay": null,
+      "Clothpose": "ATLState_Avatar_ClothPose_ShowHeadwear1",
+      "Styletype": 1,
+      "Sortid": 9
+    }
+  ]
+}

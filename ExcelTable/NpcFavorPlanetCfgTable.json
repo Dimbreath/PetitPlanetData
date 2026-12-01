@@ -1,0 +1,85 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "花朵",
+        "竹子"
+      ]
+    },
+    {
+      "Npcid": 12,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "花朵"
+      ]
+    },
+    {
+      "Npcid": 1008,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "矿石"
+      ]
+    },
+    {
+      "Npcid": 1009,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "昆虫"
+      ]
+    },
+    {
+      "Npcid": 1010,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "水稻",
+        "竹子"
+      ]
+    },
+    {
+      "Npcid": 1011,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "赶海"
+      ]
+    },
+    {
+      "Npcid": 1013,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "河鱼",
+        "河海鱼",
+        "海鱼"
+      ]
+    },
+    {
+      "Npcid": 1015,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "海鱼"
+      ]
+    },
+    {
+      "Npcid": 1017,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "花朵"
+      ]
+    },
+    {
+      "Npcid": 1018,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "赶海"
+      ]
+    },
+    {
+      "Npcid": 1019,
+      "Favorplanet": [],
+      "Favormaterialplanettag": [
+        "迎客松"
+      ]
+    }
+  ]
+}

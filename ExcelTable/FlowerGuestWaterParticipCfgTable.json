@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Participationpermyriad": 1000
+    },
+    {
+      "Id": 2,
+      "Participationpermyriad": 2500
+    },
+    {
+      "Id": 3,
+      "Participationpermyriad": 3500
+    },
+    {
+      "Id": 4,
+      "Participationpermyriad": 4500
+    }
+  ]
+}

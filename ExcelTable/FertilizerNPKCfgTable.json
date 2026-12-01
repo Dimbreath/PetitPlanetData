@@ -1,0 +1,107 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Matchparamlist": "鱼,昆虫,赶海生物",
+      "Rankednvaluelist": [],
+      "Rankedpvaluelist": [
+        2,
+        4,
+        10,
+        15,
+        15
+      ],
+      "Rankedkvaluelist": []
+    },
+    {
+      "Id": 2,
+      "Matchparamlist": "草,灌木",
+      "Rankednvaluelist": [],
+      "Rankedpvaluelist": [],
+      "Rankedkvaluelist": [
+        0.5,
+        1,
+        2,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 3,
+      "Matchparamlist": "树",
+      "Rankednvaluelist": [],
+      "Rankedpvaluelist": [],
+      "Rankedkvaluelist": [
+        1,
+        2,
+        5,
+        10,
+        10
+      ]
+    },
+    {
+      "Id": 4,
+      "Matchparamlist": "蘑菇,水果食品,作物果实",
+      "Rankednvaluelist": [
+        1,
+        2,
+        5,
+        10,
+        10
+      ],
+      "Rankedpvaluelist": [],
+      "Rankedkvaluelist": []
+    },
+    {
+      "Id": 5,
+      "Matchparamlist": "枯萎苗,神秘菜肴",
+      "Rankednvaluelist": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "Rankedpvaluelist": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "Rankedkvaluelist": [
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 6,
+      "Matchparamlist": "沙滩生物",
+      "Rankednvaluelist": [],
+      "Rankedpvaluelist": [
+        0.5,
+        1,
+        2,
+        5,
+        5
+      ],
+      "Rankedkvaluelist": []
+    },
+    {
+      "Id": 7,
+      "Matchparamlist": "花,木材,矿产,树胶",
+      "Rankednvaluelist": [
+        0.5,
+        1,
+        2,
+        5,
+        5
+      ],
+      "Rankedpvaluelist": [],
+      "Rankedkvaluelist": []
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        131
+      ],
+      "Layerlist": [
+        1
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 12,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        81
+      ],
+      "Layerlist": [
+        2
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 1008,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        113
+      ],
+      "Layerlist": [
+        2
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 1009,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        76
+      ],
+      "Layerlist": [
+        1
+      ],
+      "Excludeplayerworldgalaxyidlist": [
+        1
+      ]
+    },
+    {
+      "Npcid": 1010,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        79
+      ],
+      "Layerlist": [
+        1
+      ],
+      "Excludeplayerworldgalaxyidlist": [
+        1,
+        2
+      ]
+    },
+    {
+      "Npcid": 1011,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        79
+      ],
+      "Layerlist": [
+        1
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 1013,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        83
+      ],
+      "Layerlist": [
+        3
+      ],
+      "Excludeplayerworldgalaxyidlist": [
+        2
+      ]
+    },
+    {
+      "Npcid": 1017,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        114
+      ],
+      "Layerlist": [
+        3
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 1018,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        132
+      ],
+      "Layerlist": [
+        3
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    },
+    {
+      "Npcid": 1019,
+      "Weight": 100,
+      "Starweightlist": null,
+      "Firstmeetstaridlist": [
+        133
+      ],
+      "Layerlist": [
+        2
+      ],
+      "Excludeplayerworldgalaxyidlist": []
+    }
+  ]
+}

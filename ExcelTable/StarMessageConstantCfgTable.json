@@ -1,0 +1,25 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Messagecharslimit": 100,
+      "Replycharslimit": 100,
+      "Dailypublishlimit": 3,
+      "Expirationdays": 7,
+      "Dailypullfromotherslimit": 20,
+      "Favoritereplylimit": 30,
+      "Floweritemid": 210000,
+      "Initialreputationscore": 2000,
+      "Replyreceivedaddscore": 30,
+      "Replylikedaddscore": 10,
+      "Sensitivewordsubscore": 2,
+      "Reportedmessagesubscore": 100,
+      "Reportedreplysubscore": 100,
+      "Reportedmessagetype": 8,
+      "Reportedreplytype": 9,
+      "Activityscorewindowdays": 7,
+      "Activityscoreperactiveday": 5,
+      "Highactivitypullratiopermyriad": 8000
+    }
+  ]
+}

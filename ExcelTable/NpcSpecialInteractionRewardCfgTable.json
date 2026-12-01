@@ -1,0 +1,60 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Interactionid": 8,
+      "Difficulty": 0,
+      "Wincount": 1,
+      "Rewards": null,
+      "Rewardspool": 1329
+    },
+    {
+      "Id": 2,
+      "Interactionid": 8,
+      "Difficulty": 0,
+      "Wincount": 10,
+      "Rewards": null,
+      "Rewardspool": 1330
+    },
+    {
+      "Id": 3,
+      "Interactionid": 8,
+      "Difficulty": 0,
+      "Wincount": 20,
+      "Rewards": null,
+      "Rewardspool": 1331
+    },
+    {
+      "Id": 4,
+      "Interactionid": 8,
+      "Difficulty": 0,
+      "Wincount": 30,
+      "Rewards": null,
+      "Rewardspool": 1332
+    },
+    {
+      "Id": 5,
+      "Interactionid": 14,
+      "Difficulty": 2,
+      "Wincount": 1,
+      "Rewards": null,
+      "Rewardspool": 991108
+    },
+    {
+      "Id": 6,
+      "Interactionid": 14,
+      "Difficulty": 2,
+      "Wincount": 14,
+      "Rewards": null,
+      "Rewardspool": 991109
+    },
+    {
+      "Id": 7,
+      "Interactionid": 14,
+      "Difficulty": 2,
+      "Wincount": 30,
+      "Rewards": null,
+      "Rewardspool": 991110
+    }
+  ]
+}

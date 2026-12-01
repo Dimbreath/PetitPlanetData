@@ -1,0 +1,164 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Customindex": 5,
+      "Labelstyle": 2,
+      "Labelsource": "60522",
+      "Conditiontype": 1,
+      "Conditionparam": "2046033"
+    },
+    {
+      "Npcid": 11,
+      "Customindex": 3,
+      "Labelstyle": 2,
+      "Labelsource": "30161",
+      "Conditiontype": 1,
+      "Conditionparam": "2046006"
+    },
+    {
+      "Npcid": 11,
+      "Customindex": 2,
+      "Labelstyle": 2,
+      "Labelsource": "43017",
+      "Conditiontype": 1,
+      "Conditionparam": "2046006"
+    },
+    {
+      "Npcid": 11,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "44061",
+      "Conditiontype": 1,
+      "Conditionparam": "2046006"
+    },
+    {
+      "Npcid": 11,
+      "Customindex": 4,
+      "Labelstyle": 2,
+      "Labelsource": "2010326",
+      "Conditiontype": 1,
+      "Conditionparam": "2046023"
+    },
+    {
+      "Npcid": 12,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1804",
+      "Conditiontype": 1,
+      "Conditionparam": "2031046"
+    },
+    {
+      "Npcid": 12,
+      "Customindex": 2,
+      "Labelstyle": 2,
+      "Labelsource": "1935",
+      "Conditiontype": 1,
+      "Conditionparam": "2031046"
+    },
+    {
+      "Npcid": 12,
+      "Customindex": 3,
+      "Labelstyle": 2,
+      "Labelsource": "2158",
+      "Conditiontype": 1,
+      "Conditionparam": "2031060"
+    },
+    {
+      "Npcid": 1009,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010034",
+      "Conditiontype": 1,
+      "Conditionparam": "2020047"
+    },
+    {
+      "Npcid": 1009,
+      "Customindex": 4,
+      "Labelstyle": 1,
+      "Labelsource": "297307854",
+      "Conditiontype": 1,
+      "Conditionparam": "2020047"
+    },
+    {
+      "Npcid": 1009,
+      "Customindex": 3,
+      "Labelstyle": 1,
+      "Labelsource": "20",
+      "Conditiontype": 1,
+      "Conditionparam": "2020049"
+    },
+    {
+      "Npcid": 1009,
+      "Customindex": 2,
+      "Labelstyle": 2,
+      "Labelsource": "44062",
+      "Conditiontype": 1,
+      "Conditionparam": "2020047"
+    },
+    {
+      "Npcid": 1010,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "41002",
+      "Conditiontype": 1,
+      "Conditionparam": "2003008"
+    },
+    {
+      "Npcid": 1010,
+      "Customindex": 2,
+      "Labelstyle": 2,
+      "Labelsource": "2188",
+      "Conditiontype": 1,
+      "Conditionparam": "2003079"
+    },
+    {
+      "Npcid": 1011,
+      "Customindex": 1,
+      "Labelstyle": 1,
+      "Labelsource": "33",
+      "Conditiontype": 1,
+      "Conditionparam": "2041031"
+    },
+    {
+      "Npcid": 1013,
+      "Customindex": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1617856128",
+      "Conditiontype": 1,
+      "Conditionparam": "2009005"
+    },
+    {
+      "Npcid": 1013,
+      "Customindex": 1,
+      "Labelstyle": 1,
+      "Labelsource": "1929375742",
+      "Conditiontype": 1,
+      "Conditionparam": "2032050"
+    },
+    {
+      "Npcid": 1017,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2533",
+      "Conditiontype": 1,
+      "Conditionparam": "2043120"
+    },
+    {
+      "Npcid": 1018,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2244",
+      "Conditiontype": 1,
+      "Conditionparam": "2047002"
+    },
+    {
+      "Npcid": 1019,
+      "Customindex": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2417",
+      "Conditiontype": 1,
+      "Conditionparam": "2049003"
+    }
+  ]
+}

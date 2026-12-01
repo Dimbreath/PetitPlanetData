@@ -1,0 +1,103 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Shelfnum": "1:2;2:3",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Dress.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesUpper",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065696
+      }
+    },
+    {
+      "Id": 2,
+      "Shelfnum": "1:6;2:9",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Tops.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesUpper",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065697
+      }
+    },
+    {
+      "Id": 3,
+      "Shelfnum": "1:3;2:6",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Bottoms.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesLower",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065698
+      }
+    },
+    {
+      "Id": 4,
+      "Shelfnum": "1:3;2:6",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Shoes.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesLower",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065699
+      }
+    },
+    {
+      "Id": 5,
+      "Shelfnum": "1:6;2:12",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Hat.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesHead",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065700
+      }
+    },
+    {
+      "Id": 6,
+      "Shelfnum": "1:0;2:0",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Gloves.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesUpper",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065701
+      }
+    },
+    {
+      "Id": 7,
+      "Shelfnum": "1:0;2:0",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Socks.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesLower",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065702
+      }
+    },
+    {
+      "Id": 8,
+      "Shelfnum": "1:2;2:3",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_FaceDecoration.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesHead",
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065703
+      }
+    },
+    {
+      "Id": 9,
+      "Shelfnum": "1:2;2:3",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Handheld.png",
+      "Clothtypeanim": null,
+      "TextidName": {
+        "A558629AC86B2EC8": 1679065704
+      }
+    },
+    {
+      "Id": 99,
+      "Shelfnum": "1:0;2:0",
+      "Clothtypeicon": "UISprite/Load/Appearance/LayoutIcon_Appearance_Suit.png",
+      "Clothtypeanim": "ATLState_Avatar_Behavior_ChangeClothesUpper",
+      "TextidName": {
+        "A558629AC86B2EC8": 511429329
+      }
+    },
+    {
+      "Id": 999,
+      "Shelfnum": "1:999;2:999",
+      "Clothtypeicon": "UISprite/Load/Icon/NpcCloth/Icon_NpcCloth_Hot.png",
+      "Clothtypeanim": null,
+      "TextidName": {
+        "A558629AC86B2EC8": -1325559928
+      }
+    }
+  ]
+}

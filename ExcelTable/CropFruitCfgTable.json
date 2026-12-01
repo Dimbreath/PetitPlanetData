@@ -1,0 +1,1390 @@
+{
+  "Rows": [
+    {
+      "Fruitplantid": 10308,
+      "Fruititemid": 10306,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50324_fruit"
+    },
+    {
+      "Fruitplantid": 50156,
+      "Fruititemid": 30214,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50156_fruit"
+    },
+    {
+      "Fruitplantid": 50157,
+      "Fruititemid": 30215,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50157_fruit"
+    },
+    {
+      "Fruitplantid": 50158,
+      "Fruititemid": 30216,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50158_fruit"
+    },
+    {
+      "Fruitplantid": 50159,
+      "Fruititemid": 30217,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50159_fruit"
+    },
+    {
+      "Fruitplantid": 50160,
+      "Fruititemid": 30218,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50160_fruit"
+    },
+    {
+      "Fruitplantid": 50164,
+      "Fruititemid": 30219,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50164_fruit"
+    },
+    {
+      "Fruitplantid": 50165,
+      "Fruititemid": 30220,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50165_fruit"
+    },
+    {
+      "Fruitplantid": 50166,
+      "Fruititemid": 30221,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50166_fruit"
+    },
+    {
+      "Fruitplantid": 50167,
+      "Fruititemid": 30222,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50167_fruit"
+    },
+    {
+      "Fruitplantid": 50168,
+      "Fruititemid": 30223,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50168_fruit"
+    },
+    {
+      "Fruitplantid": 50324,
+      "Fruititemid": 30260,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50324_fruit"
+    },
+    {
+      "Fruitplantid": 50325,
+      "Fruititemid": 30261,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50325_fruit"
+    },
+    {
+      "Fruitplantid": 50326,
+      "Fruititemid": 30262,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/50326_fruit"
+    },
+    {
+      "Fruitplantid": 50327,
+      "Fruititemid": 30263,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50327_fruit"
+    },
+    {
+      "Fruitplantid": 50328,
+      "Fruititemid": 30264,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/50328_fruit"
+    },
+    {
+      "Fruitplantid": 120014,
+      "Fruititemid": 120007,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120014_fruit"
+    },
+    {
+      "Fruitplantid": 120015,
+      "Fruititemid": 120008,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120015_fruit"
+    },
+    {
+      "Fruitplantid": 120016,
+      "Fruititemid": 120009,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120016_fruit"
+    },
+    {
+      "Fruitplantid": 120017,
+      "Fruititemid": 120010,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120017_fruit"
+    },
+    {
+      "Fruitplantid": 120018,
+      "Fruititemid": 120011,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120018_fruit"
+    },
+    {
+      "Fruitplantid": 120033,
+      "Fruititemid": 120026,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120033_fruit"
+    },
+    {
+      "Fruitplantid": 120034,
+      "Fruititemid": 120027,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120034_fruit"
+    },
+    {
+      "Fruitplantid": 120035,
+      "Fruititemid": 120028,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120035_fruit"
+    },
+    {
+      "Fruitplantid": 120036,
+      "Fruititemid": 120029,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120036_fruit"
+    },
+    {
+      "Fruitplantid": 120037,
+      "Fruititemid": 120030,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120037_fruit"
+    },
+    {
+      "Fruitplantid": 120046,
+      "Fruititemid": 120039,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120046_fruit"
+    },
+    {
+      "Fruitplantid": 120047,
+      "Fruititemid": 120040,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120047_fruit"
+    },
+    {
+      "Fruitplantid": 120048,
+      "Fruititemid": 120041,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120048_fruit"
+    },
+    {
+      "Fruitplantid": 120049,
+      "Fruititemid": 120042,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120049_fruit"
+    },
+    {
+      "Fruitplantid": 120050,
+      "Fruititemid": 120043,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120050_fruit"
+    },
+    {
+      "Fruitplantid": 120060,
+      "Fruititemid": 120053,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120060_fruit"
+    },
+    {
+      "Fruitplantid": 120061,
+      "Fruititemid": 120054,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120061_fruit"
+    },
+    {
+      "Fruitplantid": 120062,
+      "Fruititemid": 120055,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120062_fruit"
+    },
+    {
+      "Fruitplantid": 120063,
+      "Fruititemid": 120056,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120063_fruit"
+    },
+    {
+      "Fruitplantid": 120064,
+      "Fruititemid": 120057,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120064_fruit"
+    },
+    {
+      "Fruitplantid": 120074,
+      "Fruititemid": 120067,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120074_fruit"
+    },
+    {
+      "Fruitplantid": 120075,
+      "Fruititemid": 120068,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120075_fruit"
+    },
+    {
+      "Fruitplantid": 120076,
+      "Fruititemid": 120069,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120076_fruit"
+    },
+    {
+      "Fruitplantid": 120077,
+      "Fruititemid": 120070,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120077_fruit"
+    },
+    {
+      "Fruitplantid": 120078,
+      "Fruititemid": 120071,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120078_fruit"
+    },
+    {
+      "Fruitplantid": 120088,
+      "Fruititemid": 120081,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120088_fruit"
+    },
+    {
+      "Fruitplantid": 120089,
+      "Fruititemid": 120082,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120089_fruit"
+    },
+    {
+      "Fruitplantid": 120090,
+      "Fruititemid": 120083,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120090_fruit"
+    },
+    {
+      "Fruitplantid": 120091,
+      "Fruititemid": 120084,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120091_fruit"
+    },
+    {
+      "Fruitplantid": 120092,
+      "Fruititemid": 120085,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120092_fruit"
+    },
+    {
+      "Fruitplantid": 120102,
+      "Fruititemid": 120095,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120102_fruit"
+    },
+    {
+      "Fruitplantid": 120103,
+      "Fruititemid": 120096,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120103_fruit"
+    },
+    {
+      "Fruitplantid": 120104,
+      "Fruititemid": 120097,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120104_fruit"
+    },
+    {
+      "Fruitplantid": 120105,
+      "Fruititemid": 120098,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120105_fruit"
+    },
+    {
+      "Fruitplantid": 120106,
+      "Fruititemid": 120099,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120106_fruit"
+    },
+    {
+      "Fruitplantid": 120116,
+      "Fruititemid": 120109,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120116_fruit"
+    },
+    {
+      "Fruitplantid": 120117,
+      "Fruititemid": 120110,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120117_fruit"
+    },
+    {
+      "Fruitplantid": 120118,
+      "Fruititemid": 120111,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120118_fruit"
+    },
+    {
+      "Fruitplantid": 120119,
+      "Fruititemid": 120112,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120119_fruit"
+    },
+    {
+      "Fruitplantid": 120120,
+      "Fruititemid": 120113,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120120_fruit"
+    },
+    {
+      "Fruitplantid": 120130,
+      "Fruititemid": 120123,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120130_fruit"
+    },
+    {
+      "Fruitplantid": 120131,
+      "Fruititemid": 120124,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120131_fruit"
+    },
+    {
+      "Fruitplantid": 120132,
+      "Fruititemid": 120125,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120132_fruit"
+    },
+    {
+      "Fruitplantid": 120133,
+      "Fruititemid": 120126,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120133_fruit"
+    },
+    {
+      "Fruitplantid": 120134,
+      "Fruititemid": 120127,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120134_fruit"
+    },
+    {
+      "Fruitplantid": 120144,
+      "Fruititemid": 120137,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120144_fruit"
+    },
+    {
+      "Fruitplantid": 120145,
+      "Fruititemid": 120138,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120145_fruit"
+    },
+    {
+      "Fruitplantid": 120146,
+      "Fruititemid": 120139,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120146_fruit"
+    },
+    {
+      "Fruitplantid": 120147,
+      "Fruititemid": 120140,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120147_fruit"
+    },
+    {
+      "Fruitplantid": 120148,
+      "Fruititemid": 120141,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120148_fruit"
+    },
+    {
+      "Fruitplantid": 120158,
+      "Fruititemid": 120151,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120158_fruit"
+    },
+    {
+      "Fruitplantid": 120159,
+      "Fruititemid": 120152,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120159_fruit"
+    },
+    {
+      "Fruitplantid": 120160,
+      "Fruititemid": 120153,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120160_fruit"
+    },
+    {
+      "Fruitplantid": 120161,
+      "Fruititemid": 120154,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120161_fruit"
+    },
+    {
+      "Fruitplantid": 120162,
+      "Fruititemid": 120155,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120162_fruit"
+    },
+    {
+      "Fruitplantid": 120172,
+      "Fruititemid": 120165,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120172_fruit"
+    },
+    {
+      "Fruitplantid": 120173,
+      "Fruititemid": 120166,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120173_fruit"
+    },
+    {
+      "Fruitplantid": 120174,
+      "Fruititemid": 120167,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120174_fruit"
+    },
+    {
+      "Fruitplantid": 120175,
+      "Fruititemid": 120168,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120175_fruit"
+    },
+    {
+      "Fruitplantid": 120176,
+      "Fruititemid": 120169,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120176_fruit"
+    },
+    {
+      "Fruitplantid": 120186,
+      "Fruititemid": 120179,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120186_fruit"
+    },
+    {
+      "Fruitplantid": 120187,
+      "Fruititemid": 120180,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120187_fruit"
+    },
+    {
+      "Fruitplantid": 120188,
+      "Fruititemid": 120181,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120188_fruit"
+    },
+    {
+      "Fruitplantid": 120189,
+      "Fruititemid": 120182,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120189_fruit"
+    },
+    {
+      "Fruitplantid": 120190,
+      "Fruititemid": 120183,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120190_fruit"
+    },
+    {
+      "Fruitplantid": 120214,
+      "Fruititemid": 120207,
+      "Tag": "CROP_TAG_SMALL",
+      "Ranktype": "CROP_RANK_INFERIOR",
+      "Rank": 0,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120214_fruit"
+    },
+    {
+      "Fruitplantid": 120215,
+      "Fruititemid": 120208,
+      "Tag": "CROP_TAG_NORMAL",
+      "Ranktype": "CROP_RANK_NORMAL",
+      "Rank": 1,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120215_fruit"
+    },
+    {
+      "Fruitplantid": 120216,
+      "Fruititemid": 120209,
+      "Tag": "CROP_TAG_ALIEN",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 0,
+      "Fruitpath": "Entity/Environment/11_Crop/120216_fruit"
+    },
+    {
+      "Fruitplantid": 120217,
+      "Fruititemid": 120210,
+      "Tag": "CROP_TAG_GIANT",
+      "Ranktype": "CROP_RANK_RARE",
+      "Rank": 2,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120217_fruit"
+    },
+    {
+      "Fruitplantid": 120218,
+      "Fruititemid": 120211,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/120218_fruit"
+    },
+    {
+      "Fruitplantid": 122001,
+      "Fruititemid": 121001,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122001_fruit"
+    },
+    {
+      "Fruitplantid": 122002,
+      "Fruititemid": 121002,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122002_fruit"
+    },
+    {
+      "Fruitplantid": 122003,
+      "Fruititemid": 121003,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122003_fruit"
+    },
+    {
+      "Fruitplantid": 122004,
+      "Fruititemid": 121004,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122004_fruit"
+    },
+    {
+      "Fruitplantid": 122005,
+      "Fruititemid": 121005,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122005_fruit"
+    },
+    {
+      "Fruitplantid": 122006,
+      "Fruititemid": 121006,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122006_fruit"
+    },
+    {
+      "Fruitplantid": 122007,
+      "Fruititemid": 121007,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122007_fruit"
+    },
+    {
+      "Fruitplantid": 122008,
+      "Fruititemid": 121008,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122008_fruit"
+    },
+    {
+      "Fruitplantid": 122009,
+      "Fruititemid": 121009,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122009_fruit"
+    },
+    {
+      "Fruitplantid": 122010,
+      "Fruititemid": 121010,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122010_fruit"
+    },
+    {
+      "Fruitplantid": 122011,
+      "Fruititemid": 121011,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122011_fruit"
+    },
+    {
+      "Fruitplantid": 122012,
+      "Fruititemid": 121012,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122012_fruit"
+    },
+    {
+      "Fruitplantid": 122013,
+      "Fruititemid": 121013,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122013_fruit"
+    },
+    {
+      "Fruitplantid": 122014,
+      "Fruititemid": 121014,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122014_fruit"
+    },
+    {
+      "Fruitplantid": 122015,
+      "Fruititemid": 121015,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122015_fruit"
+    },
+    {
+      "Fruitplantid": 122016,
+      "Fruititemid": 121016,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122016_fruit"
+    },
+    {
+      "Fruitplantid": 122017,
+      "Fruititemid": 121017,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122017_fruit"
+    },
+    {
+      "Fruitplantid": 122018,
+      "Fruititemid": 121018,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122018_fruit"
+    },
+    {
+      "Fruitplantid": 122019,
+      "Fruititemid": 121019,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122019_fruit"
+    },
+    {
+      "Fruitplantid": 122020,
+      "Fruititemid": 121020,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122020_fruit"
+    },
+    {
+      "Fruitplantid": 122021,
+      "Fruititemid": 121021,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122021_fruit"
+    },
+    {
+      "Fruitplantid": 122022,
+      "Fruititemid": 121022,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122022_fruit"
+    },
+    {
+      "Fruitplantid": 122023,
+      "Fruititemid": 121023,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122023_fruit"
+    },
+    {
+      "Fruitplantid": 122024,
+      "Fruititemid": 121024,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122024_fruit"
+    },
+    {
+      "Fruitplantid": 122025,
+      "Fruititemid": 121025,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122025_fruit"
+    },
+    {
+      "Fruitplantid": 122026,
+      "Fruititemid": 121026,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122026_fruit"
+    },
+    {
+      "Fruitplantid": 122027,
+      "Fruititemid": 121027,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122027_fruit"
+    },
+    {
+      "Fruitplantid": 122028,
+      "Fruititemid": 121028,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122028_fruit"
+    },
+    {
+      "Fruitplantid": 122029,
+      "Fruititemid": 121029,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122029_fruit"
+    },
+    {
+      "Fruitplantid": 122030,
+      "Fruititemid": 121030,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122030_fruit"
+    },
+    {
+      "Fruitplantid": 122031,
+      "Fruititemid": 121031,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122031_fruit"
+    },
+    {
+      "Fruitplantid": 122032,
+      "Fruititemid": 121032,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122032_fruit"
+    },
+    {
+      "Fruitplantid": 122033,
+      "Fruititemid": 121033,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122033_fruit"
+    },
+    {
+      "Fruitplantid": 122034,
+      "Fruititemid": 121034,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122034_fruit"
+    },
+    {
+      "Fruitplantid": 122035,
+      "Fruititemid": 121035,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122035_fruit"
+    },
+    {
+      "Fruitplantid": 122036,
+      "Fruititemid": 121036,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122036_fruit"
+    },
+    {
+      "Fruitplantid": 122037,
+      "Fruititemid": 121037,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122037_fruit"
+    },
+    {
+      "Fruitplantid": 122038,
+      "Fruititemid": 121038,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122038_fruit"
+    },
+    {
+      "Fruitplantid": 122039,
+      "Fruititemid": 121039,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122039_fruit"
+    },
+    {
+      "Fruitplantid": 122040,
+      "Fruititemid": 121040,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122040_fruit"
+    },
+    {
+      "Fruitplantid": 122041,
+      "Fruititemid": 121041,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122041_fruit"
+    },
+    {
+      "Fruitplantid": 122042,
+      "Fruititemid": 121042,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122042_fruit"
+    },
+    {
+      "Fruitplantid": 122043,
+      "Fruititemid": 121043,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122043_fruit"
+    },
+    {
+      "Fruitplantid": 122044,
+      "Fruititemid": 121044,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122044_fruit"
+    },
+    {
+      "Fruitplantid": 122045,
+      "Fruititemid": 121045,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122045_fruit"
+    },
+    {
+      "Fruitplantid": 122046,
+      "Fruititemid": 121046,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122046_fruit"
+    },
+    {
+      "Fruitplantid": 122047,
+      "Fruititemid": 121047,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122047_fruit"
+    },
+    {
+      "Fruitplantid": 122048,
+      "Fruititemid": 121048,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122048_fruit"
+    },
+    {
+      "Fruitplantid": 122049,
+      "Fruititemid": 121049,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122049_fruit"
+    },
+    {
+      "Fruitplantid": 122050,
+      "Fruititemid": 121050,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122050_fruit"
+    },
+    {
+      "Fruitplantid": 122051,
+      "Fruititemid": 121051,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122051_fruit"
+    },
+    {
+      "Fruitplantid": 122052,
+      "Fruititemid": 121052,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122052_fruit"
+    },
+    {
+      "Fruitplantid": 122053,
+      "Fruititemid": 121053,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122053_fruit"
+    },
+    {
+      "Fruitplantid": 122054,
+      "Fruititemid": 121054,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122054_fruit"
+    },
+    {
+      "Fruitplantid": 122055,
+      "Fruititemid": 121055,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122055_fruit"
+    },
+    {
+      "Fruitplantid": 122056,
+      "Fruititemid": 121056,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122056_fruit"
+    },
+    {
+      "Fruitplantid": 122057,
+      "Fruititemid": 121057,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122057_fruit"
+    },
+    {
+      "Fruitplantid": 122058,
+      "Fruititemid": 121058,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122058_fruit"
+    },
+    {
+      "Fruitplantid": 122059,
+      "Fruititemid": 121059,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122059_fruit"
+    },
+    {
+      "Fruitplantid": 122060,
+      "Fruititemid": 121060,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122060_fruit"
+    },
+    {
+      "Fruitplantid": 122061,
+      "Fruititemid": 121061,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122061_fruit"
+    },
+    {
+      "Fruitplantid": 122062,
+      "Fruititemid": 121062,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122062_fruit"
+    },
+    {
+      "Fruitplantid": 122063,
+      "Fruititemid": 121063,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122063_fruit"
+    },
+    {
+      "Fruitplantid": 122064,
+      "Fruititemid": 121064,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122064_fruit"
+    },
+    {
+      "Fruitplantid": 122065,
+      "Fruititemid": 121065,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122065_fruit"
+    },
+    {
+      "Fruitplantid": 122066,
+      "Fruititemid": 121066,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122066_fruit"
+    },
+    {
+      "Fruitplantid": 122067,
+      "Fruititemid": 121067,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122067_fruit"
+    },
+    {
+      "Fruitplantid": 122068,
+      "Fruititemid": 121068,
+      "Tag": "CROP_TAG_KING",
+      "Ranktype": "CROP_RANK_TOP",
+      "Rank": 3,
+      "Fruitlimit": 1,
+      "Fruitpath": "Entity/Environment/11_Crop/122068_fruit"
+    }
+  ]
+}

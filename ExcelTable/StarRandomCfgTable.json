@@ -1,0 +1,32 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Relativedistance": 150,
+      "Qualityweightlist": "1:90,2:10,3:0",
+      "Randomstarnum": 9,
+      "Starentryfuelcost": 48
+    },
+    {
+      "Id": 2,
+      "Relativedistance": 150,
+      "Qualityweightlist": "1:70,2:30,3:0",
+      "Randomstarnum": 9,
+      "Starentryfuelcost": 90
+    },
+    {
+      "Id": 3,
+      "Relativedistance": 150,
+      "Qualityweightlist": "1:40,2:30,3:30",
+      "Randomstarnum": 9,
+      "Starentryfuelcost": 90
+    },
+    {
+      "Id": 4,
+      "Relativedistance": 150,
+      "Qualityweightlist": "1:5,2:15,3:80",
+      "Randomstarnum": 9,
+      "Starentryfuelcost": 0
+    }
+  ]
+}

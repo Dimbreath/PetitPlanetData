@@ -1,0 +1,180 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tagname": "鱼",
+      "Rankscorelist": [
+        3,
+        5,
+        15,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 2,
+      "Tagname": "赶海生物",
+      "Rankscorelist": [
+        3,
+        5,
+        15,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 3,
+      "Tagname": "昆虫",
+      "Rankscorelist": [
+        3,
+        5,
+        15,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 4,
+      "Tagname": "蘑菇",
+      "Rankscorelist": [
+        1,
+        2,
+        10,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 5,
+      "Tagname": "作物果实",
+      "Rankscorelist": [
+        1,
+        5,
+        20,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 6,
+      "Tagname": "树",
+      "Rankscorelist": [
+        2,
+        3,
+        10,
+        20,
+        20
+      ]
+    },
+    {
+      "Id": 7,
+      "Tagname": "灌木",
+      "Rankscorelist": [
+        2,
+        3,
+        10,
+        20,
+        20
+      ]
+    },
+    {
+      "Id": 8,
+      "Tagname": "草",
+      "Rankscorelist": [
+        0.5,
+        1,
+        2,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 9,
+      "Tagname": "枯萎苗",
+      "Rankscorelist": [
+        3,
+        3,
+        10,
+        15,
+        15
+      ]
+    },
+    {
+      "Id": 10,
+      "Tagname": "沙滩生物",
+      "Rankscorelist": [
+        1,
+        2,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 11,
+      "Tagname": "水果食品",
+      "Rankscorelist": [
+        1,
+        5,
+        20,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 12,
+      "Tagname": "花",
+      "Rankscorelist": [
+        1,
+        2,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 13,
+      "Tagname": "木材",
+      "Rankscorelist": [
+        1,
+        2,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 14,
+      "Tagname": "矿产",
+      "Rankscorelist": [
+        1,
+        2,
+        3,
+        5,
+        5
+      ]
+    },
+    {
+      "Id": 15,
+      "Tagname": "树胶",
+      "Rankscorelist": [
+        3,
+        5,
+        15,
+        30,
+        30
+      ]
+    },
+    {
+      "Id": 16,
+      "Tagname": "神秘菜肴",
+      "Rankscorelist": [
+        3,
+        3,
+        10,
+        15,
+        15
+      ]
+    }
+  ]
+}

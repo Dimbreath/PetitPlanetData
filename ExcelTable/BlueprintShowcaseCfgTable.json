@@ -1,0 +1,1282 @@
+{
+  "Rows": [
+    {
+      "Id": 10001,
+      "Npcid": 1010,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Sympathy1",
+      "Bubblegroup": 1010001
+    },
+    {
+      "Id": 10002,
+      "Npcid": 1010,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10003,
+      "Npcid": 1010,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010002
+    },
+    {
+      "Id": 10004,
+      "Npcid": 1010,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10005,
+      "Npcid": 1010,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 1010003
+    },
+    {
+      "Id": 10006,
+      "Npcid": 1010,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Shy1",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10008,
+      "Npcid": 1010,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 1010005
+    },
+    {
+      "Id": 10009,
+      "Npcid": 1010,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Sad1",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10010,
+      "Npcid": 1010,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010006
+    },
+    {
+      "Id": 10011,
+      "Npcid": 1010,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10012,
+      "Npcid": 1010,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1010007
+    },
+    {
+      "Id": 10013,
+      "Npcid": 1010,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10015,
+      "Npcid": 1010,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10016,
+      "Npcid": 1010,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10017,
+      "Npcid": 1010,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1010009
+    },
+    {
+      "Id": 10019,
+      "Npcid": 1010,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10020,
+      "Npcid": 1010,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10021,
+      "Npcid": 1010,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10023,
+      "Npcid": 1010,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010012
+    },
+    {
+      "Id": 10024,
+      "Npcid": 1010,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010013
+    },
+    {
+      "Id": 10025,
+      "Npcid": 1010,
+      "Condition": 300601,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010014
+    },
+    {
+      "Id": 10028,
+      "Npcid": 1010,
+      "Condition": 300604,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010015
+    },
+    {
+      "Id": 10029,
+      "Npcid": 1010,
+      "Condition": 300605,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1010016
+    },
+    {
+      "Id": 10030,
+      "Npcid": 1011,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Shy",
+      "Bubblegroup": 1011001
+    },
+    {
+      "Id": 10031,
+      "Npcid": 1011,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10032,
+      "Npcid": 1011,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10033,
+      "Npcid": 1011,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 1011002
+    },
+    {
+      "Id": 10034,
+      "Npcid": 1011,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10035,
+      "Npcid": 1011,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Lookatme",
+      "Bubblegroup": 1011003
+    },
+    {
+      "Id": 10037,
+      "Npcid": 1011,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Shy",
+      "Bubblegroup": 1011005
+    },
+    {
+      "Id": 10038,
+      "Npcid": 1011,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10039,
+      "Npcid": 1011,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10040,
+      "Npcid": 1011,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 1011006
+    },
+    {
+      "Id": 10041,
+      "Npcid": 1011,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10042,
+      "Npcid": 1011,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Lookatme",
+      "Bubblegroup": 1011007
+    },
+    {
+      "Id": 10044,
+      "Npcid": 1011,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10045,
+      "Npcid": 1011,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10046,
+      "Npcid": 1011,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 1011009
+    },
+    {
+      "Id": 10048,
+      "Npcid": 1011,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10049,
+      "Npcid": 1011,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10050,
+      "Npcid": 1011,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 1011011
+    },
+    {
+      "Id": 10052,
+      "Npcid": 1011,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Perform_MakeABow",
+      "Bubblegroup": 1011013
+    },
+    {
+      "Id": 10053,
+      "Npcid": 1011,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Perform_MakeABow",
+      "Bubblegroup": 1011014
+    },
+    {
+      "Id": 10056,
+      "Npcid": 1011,
+      "Condition": 301103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Goodidea",
+      "Bubblegroup": 1011015
+    },
+    {
+      "Id": 10059,
+      "Npcid": 12,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 12001
+    },
+    {
+      "Id": 10060,
+      "Npcid": 12,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 12002
+    },
+    {
+      "Id": 10061,
+      "Npcid": 12,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 12003
+    },
+    {
+      "Id": 10062,
+      "Npcid": 12,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 12004
+    },
+    {
+      "Id": 10063,
+      "Npcid": 12,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Laugh",
+      "Bubblegroup": 12005
+    },
+    {
+      "Id": 10064,
+      "Npcid": 12,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Laugh",
+      "Bubblegroup": 12006
+    },
+    {
+      "Id": 10066,
+      "Npcid": 12,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 12008
+    },
+    {
+      "Id": 10067,
+      "Npcid": 12,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 12009
+    },
+    {
+      "Id": 10068,
+      "Npcid": 12,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Happylevel2",
+      "Bubblegroup": 12010
+    },
+    {
+      "Id": 10069,
+      "Npcid": 12,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Happylevel2",
+      "Bubblegroup": 12011
+    },
+    {
+      "Id": 10070,
+      "Npcid": 12,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 12012
+    },
+    {
+      "Id": 10071,
+      "Npcid": 12,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 12013
+    },
+    {
+      "Id": 10073,
+      "Npcid": 12,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_What",
+      "Bubblegroup": 12015
+    },
+    {
+      "Id": 10074,
+      "Npcid": 12,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_What",
+      "Bubblegroup": 12016
+    },
+    {
+      "Id": 10075,
+      "Npcid": 12,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 12017
+    },
+    {
+      "Id": 10076,
+      "Npcid": 12,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 12018
+    },
+    {
+      "Id": 10077,
+      "Npcid": 12,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Laugh",
+      "Bubblegroup": 12019
+    },
+    {
+      "Id": 10079,
+      "Npcid": 12,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10080,
+      "Npcid": 12,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10081,
+      "Npcid": 12,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10083,
+      "Npcid": 12,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 12021
+    },
+    {
+      "Id": 10084,
+      "Npcid": 12,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10085,
+      "Npcid": 12,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 12022
+    },
+    {
+      "Id": 10086,
+      "Npcid": 12,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10087,
+      "Npcid": 12,
+      "Condition": 300901,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 12023
+    },
+    {
+      "Id": 10088,
+      "Npcid": 12,
+      "Condition": 300902,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 12024
+    },
+    {
+      "Id": 10090,
+      "Npcid": 1005,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 1005001
+    },
+    {
+      "Id": 10091,
+      "Npcid": 1005,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10092,
+      "Npcid": 1005,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_Astrologize",
+      "Bubblegroup": 1005002
+    },
+    {
+      "Id": 10093,
+      "Npcid": 1005,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10094,
+      "Npcid": 1005,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 1005003
+    },
+    {
+      "Id": 10095,
+      "Npcid": 1005,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10097,
+      "Npcid": 1005,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 1005004
+    },
+    {
+      "Id": 10098,
+      "Npcid": 1005,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1005005
+    },
+    {
+      "Id": 10099,
+      "Npcid": 1005,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10100,
+      "Npcid": 1005,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_Astrologize",
+      "Bubblegroup": 1005006
+    },
+    {
+      "Id": 10101,
+      "Npcid": 1005,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10102,
+      "Npcid": 1005,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10104,
+      "Npcid": 1005,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 1005008
+    },
+    {
+      "Id": 10105,
+      "Npcid": 1005,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 1005009
+    },
+    {
+      "Id": 10106,
+      "Npcid": 1005,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_Astrologize",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10107,
+      "Npcid": 1005,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10108,
+      "Npcid": 1005,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1005010
+    },
+    {
+      "Id": 10110,
+      "Npcid": 1005,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10111,
+      "Npcid": 1005,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 1005011
+    },
+    {
+      "Id": 10112,
+      "Npcid": 1005,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10113,
+      "Npcid": 1005,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_Astrologize",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10114,
+      "Npcid": 1005,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 1005012
+    },
+    {
+      "Id": 10116,
+      "Npcid": 1005,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1005014
+    },
+    {
+      "Id": 10117,
+      "Npcid": 1005,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1005015
+    },
+    {
+      "Id": 10118,
+      "Npcid": 1005,
+      "Condition": 300701,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1005016
+    },
+    {
+      "Id": 10119,
+      "Npcid": 1005,
+      "Condition": 300702,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_Astrologize",
+      "Bubblegroup": 1005017
+    },
+    {
+      "Id": 10120,
+      "Npcid": 1005,
+      "Condition": 300703,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10121,
+      "Npcid": 1013,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Lookatme",
+      "Bubblegroup": 1013001
+    },
+    {
+      "Id": 10122,
+      "Npcid": 1013,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Think",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10123,
+      "Npcid": 1013,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 1013002
+    },
+    {
+      "Id": 10124,
+      "Npcid": 1013,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10125,
+      "Npcid": 1013,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 1013003
+    },
+    {
+      "Id": 10126,
+      "Npcid": 1013,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Sympathy1",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10128,
+      "Npcid": 1013,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10129,
+      "Npcid": 1013,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 1013005
+    },
+    {
+      "Id": 10130,
+      "Npcid": 1013,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10131,
+      "Npcid": 1013,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 1013006
+    },
+    {
+      "Id": 10132,
+      "Npcid": 1013,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1013007
+    },
+    {
+      "Id": 10133,
+      "Npcid": 1013,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_ThumbsUp",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10135,
+      "Npcid": 1013,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Think",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10136,
+      "Npcid": 1013,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 1013009
+    },
+    {
+      "Id": 10137,
+      "Npcid": 1013,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Twinkle",
+      "Bubblegroup": 1013010
+    },
+    {
+      "Id": 10139,
+      "Npcid": 1013,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10140,
+      "Npcid": 1013,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10141,
+      "Npcid": 1013,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Twinkle",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10143,
+      "Npcid": 1013,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Smile",
+      "Bubblegroup": 1013013
+    },
+    {
+      "Id": 10144,
+      "Npcid": 1013,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 1013014
+    },
+    {
+      "Id": 10145,
+      "Npcid": 1013,
+      "Condition": 301201,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1013015
+    },
+    {
+      "Id": 10147,
+      "Npcid": 1013,
+      "Condition": 301203,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_ThumbsUp",
+      "Bubblegroup": 1013016
+    },
+    {
+      "Id": 10148,
+      "Npcid": 1009,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 1009001
+    },
+    {
+      "Id": 10149,
+      "Npcid": 1009,
+      "Condition": 300101,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Shy",
+      "Bubblegroup": 1009002
+    },
+    {
+      "Id": 10150,
+      "Npcid": 1009,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1009003
+    },
+    {
+      "Id": 10151,
+      "Npcid": 1009,
+      "Condition": 300102,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 1009004
+    },
+    {
+      "Id": 10152,
+      "Npcid": 1009,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_ThumbsUp",
+      "Bubblegroup": 1009005
+    },
+    {
+      "Id": 10153,
+      "Npcid": 1009,
+      "Condition": 300103,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Lookforward",
+      "Bubblegroup": 1009006
+    },
+    {
+      "Id": 10155,
+      "Npcid": 1009,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 1009008
+    },
+    {
+      "Id": 10156,
+      "Npcid": 1009,
+      "Condition": 300105,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 1009009
+    },
+    {
+      "Id": 10157,
+      "Npcid": 1009,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Enjoy",
+      "Bubblegroup": 1009010
+    },
+    {
+      "Id": 10158,
+      "Npcid": 1009,
+      "Condition": 300106,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Question",
+      "Bubblegroup": 1009011
+    },
+    {
+      "Id": 10159,
+      "Npcid": 1009,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 1009012
+    },
+    {
+      "Id": 10160,
+      "Npcid": 1009,
+      "Condition": 300107,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_ThumbsUp",
+      "Bubblegroup": 1009013
+    },
+    {
+      "Id": 10162,
+      "Npcid": 1009,
+      "Condition": 300109,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10163,
+      "Npcid": 1009,
+      "Condition": 300110,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Nod",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10164,
+      "Npcid": 1009,
+      "Condition": 300111,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Perform_ThumbsUp",
+      "Bubblegroup": 1009015
+    },
+    {
+      "Id": 10166,
+      "Npcid": 1009,
+      "Condition": 300113,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Tilthead",
+      "Bubblegroup": 1009017
+    },
+    {
+      "Id": 10167,
+      "Npcid": 1009,
+      "Condition": 300114,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Think",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10168,
+      "Npcid": 1009,
+      "Condition": 300115,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Fantasy",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10170,
+      "Npcid": 1009,
+      "Condition": 300501,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Perform_SayHi04Passionately",
+      "Bubblegroup": 1009019
+    },
+    {
+      "Id": 10171,
+      "Npcid": 1009,
+      "Condition": 300502,
+      "Priority": 1,
+      "Weight": 0,
+      "Reaction": "ATLState_Avatar_Perform_SayHi03Genki",
+      "Bubblegroup": 1009020
+    },
+    {
+      "Id": 10172,
+      "Npcid": 1009,
+      "Condition": 300801,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Amazed",
+      "Bubblegroup": 1009021
+    },
+    {
+      "Id": 10173,
+      "Npcid": 1009,
+      "Condition": 300802,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Qidai1",
+      "Bubblegroup": 0
+    },
+    {
+      "Id": 10174,
+      "Npcid": 1009,
+      "Condition": 300803,
+      "Priority": 1,
+      "Weight": 1,
+      "Reaction": "ATLState_Avatar_Reaction_Like",
+      "Bubblegroup": 1009022
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Rangeminvalue": 1,
+      "Rangemaxvalue": 45,
+      "Commonatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Small_Common",
+      "Epicatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Small_Epic",
+      "Commonloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Small",
+      "Epicloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Small",
+      "Gameversionbegin": 0.95,
+      "Gameversionend": 0,
+      "Effectregionlist": "all"
+    },
+    {
+      "Id": 2,
+      "Rangeminvalue": 45,
+      "Rangemaxvalue": 85,
+      "Commonatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Mid_Common",
+      "Epicatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Mid_Epic",
+      "Commonloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Mid",
+      "Epicloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Mid",
+      "Gameversionbegin": 0.95,
+      "Gameversionend": 0,
+      "Effectregionlist": "all"
+    },
+    {
+      "Id": 3,
+      "Rangeminvalue": 85,
+      "Rangemaxvalue": 145,
+      "Commonatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Big_Common",
+      "Epicatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Big_Epic",
+      "Commonloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Big",
+      "Epicloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Big",
+      "Gameversionbegin": 0.95,
+      "Gameversionend": 0,
+      "Effectregionlist": "all"
+    },
+    {
+      "Id": 4,
+      "Rangeminvalue": 145,
+      "Rangemaxvalue": 99999,
+      "Commonatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Huge_Common",
+      "Epicatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Start_Huge_Epic",
+      "Commonloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Huge",
+      "Epicloopatltag": "ATLState_Avatar_Action_ShowOff_FishPerform_Loop_Huge",
+      "Gameversionbegin": 0.95,
+      "Gameversionend": 0,
+      "Effectregionlist": "all"
+    }
+  ]
+}

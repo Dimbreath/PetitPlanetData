@@ -1,0 +1,994 @@
+{
+  "Rows": [
+    {
+      "Galaxypoolid": 1003,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1121221,
+      "Normalpoolld": 1121222
+    },
+    {
+      "Galaxypoolid": 1003,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2121221,
+      "Normalpoolld": 2121222
+    },
+    {
+      "Galaxypoolid": 1004,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1121211,
+      "Normalpoolld": 1121212
+    },
+    {
+      "Galaxypoolid": 1004,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2121211,
+      "Normalpoolld": 2121212
+    },
+    {
+      "Galaxypoolid": 1007,
+      "Galaxy": 0,
+      "Highefficientpoolld": 80017,
+      "Normalpoolld": 80018
+    },
+    {
+      "Galaxypoolid": 1008,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1141121,
+      "Normalpoolld": 1141122
+    },
+    {
+      "Galaxypoolid": 1008,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2141121,
+      "Normalpoolld": 2141122
+    },
+    {
+      "Galaxypoolid": 1009,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1141111,
+      "Normalpoolld": 1141112
+    },
+    {
+      "Galaxypoolid": 1009,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2141111,
+      "Normalpoolld": 2141112
+    },
+    {
+      "Galaxypoolid": 1010,
+      "Galaxy": 1,
+      "Highefficientpoolld": 80001,
+      "Normalpoolld": 80001
+    },
+    {
+      "Galaxypoolid": 1010,
+      "Galaxy": 2,
+      "Highefficientpoolld": 80001,
+      "Normalpoolld": 80001
+    },
+    {
+      "Galaxypoolid": 1011,
+      "Galaxy": 1,
+      "Highefficientpoolld": 80042,
+      "Normalpoolld": 80042
+    },
+    {
+      "Galaxypoolid": 1011,
+      "Galaxy": 2,
+      "Highefficientpoolld": 80042,
+      "Normalpoolld": 80042
+    },
+    {
+      "Galaxypoolid": 1014,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1131221,
+      "Normalpoolld": 1131222
+    },
+    {
+      "Galaxypoolid": 1014,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2131121,
+      "Normalpoolld": 2131122
+    },
+    {
+      "Galaxypoolid": 1015,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1131211,
+      "Normalpoolld": 1131212
+    },
+    {
+      "Galaxypoolid": 1015,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2131111,
+      "Normalpoolld": 2131112
+    },
+    {
+      "Galaxypoolid": 1016,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111121,
+      "Normalpoolld": 1111122
+    },
+    {
+      "Galaxypoolid": 1016,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111121,
+      "Normalpoolld": 2111122
+    },
+    {
+      "Galaxypoolid": 1017,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111111,
+      "Normalpoolld": 1111112
+    },
+    {
+      "Galaxypoolid": 1017,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111111,
+      "Normalpoolld": 2111112
+    },
+    {
+      "Galaxypoolid": 1020,
+      "Galaxy": 1,
+      "Highefficientpoolld": 81001,
+      "Normalpoolld": 81001
+    },
+    {
+      "Galaxypoolid": 1020,
+      "Galaxy": 2,
+      "Highefficientpoolld": 81003,
+      "Normalpoolld": 81003
+    },
+    {
+      "Galaxypoolid": 1021,
+      "Galaxy": 1,
+      "Highefficientpoolld": 81000,
+      "Normalpoolld": 81000
+    },
+    {
+      "Galaxypoolid": 1021,
+      "Galaxy": 2,
+      "Highefficientpoolld": 81002,
+      "Normalpoolld": 81002
+    },
+    {
+      "Galaxypoolid": 1026,
+      "Galaxy": 1,
+      "Highefficientpoolld": 80001,
+      "Normalpoolld": 80001
+    },
+    {
+      "Galaxypoolid": 1026,
+      "Galaxy": 2,
+      "Highefficientpoolld": 80001,
+      "Normalpoolld": 80001
+    },
+    {
+      "Galaxypoolid": 1027,
+      "Galaxy": 1,
+      "Highefficientpoolld": 80042,
+      "Normalpoolld": 80042
+    },
+    {
+      "Galaxypoolid": 1027,
+      "Galaxy": 2,
+      "Highefficientpoolld": 80042,
+      "Normalpoolld": 80042
+    },
+    {
+      "Galaxypoolid": 1028,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111521,
+      "Normalpoolld": 1111522
+    },
+    {
+      "Galaxypoolid": 1028,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111521,
+      "Normalpoolld": 2111522
+    },
+    {
+      "Galaxypoolid": 1029,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111511,
+      "Normalpoolld": 1111512
+    },
+    {
+      "Galaxypoolid": 1029,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111511,
+      "Normalpoolld": 2111512
+    },
+    {
+      "Galaxypoolid": 1030,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111321,
+      "Normalpoolld": 1111322
+    },
+    {
+      "Galaxypoolid": 1030,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111321,
+      "Normalpoolld": 2111322
+    },
+    {
+      "Galaxypoolid": 1031,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111311,
+      "Normalpoolld": 1111312
+    },
+    {
+      "Galaxypoolid": 1031,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111311,
+      "Normalpoolld": 2111312
+    },
+    {
+      "Galaxypoolid": 1032,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111421,
+      "Normalpoolld": 1111422
+    },
+    {
+      "Galaxypoolid": 1032,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111421,
+      "Normalpoolld": 2111422
+    },
+    {
+      "Galaxypoolid": 1033,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1111411,
+      "Normalpoolld": 1111412
+    },
+    {
+      "Galaxypoolid": 1033,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2111411,
+      "Normalpoolld": 2111412
+    },
+    {
+      "Galaxypoolid": 1034,
+      "Galaxy": 1,
+      "Highefficientpoolld": 80224,
+      "Normalpoolld": 80224
+    },
+    {
+      "Galaxypoolid": 1034,
+      "Galaxy": 2,
+      "Highefficientpoolld": 80224,
+      "Normalpoolld": 80224
+    },
+    {
+      "Galaxypoolid": 1037,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112111,
+      "Normalpoolld": 1112112
+    },
+    {
+      "Galaxypoolid": 1037,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112111,
+      "Normalpoolld": 2112112
+    },
+    {
+      "Galaxypoolid": 1038,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112121,
+      "Normalpoolld": 1112122
+    },
+    {
+      "Galaxypoolid": 1038,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112121,
+      "Normalpoolld": 2112122
+    },
+    {
+      "Galaxypoolid": 1039,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112311,
+      "Normalpoolld": 1112312
+    },
+    {
+      "Galaxypoolid": 1039,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112311,
+      "Normalpoolld": 2112312
+    },
+    {
+      "Galaxypoolid": 1040,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112321,
+      "Normalpoolld": 1112322
+    },
+    {
+      "Galaxypoolid": 1040,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112321,
+      "Normalpoolld": 2112322
+    },
+    {
+      "Galaxypoolid": 1041,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112411,
+      "Normalpoolld": 1112412
+    },
+    {
+      "Galaxypoolid": 1041,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112411,
+      "Normalpoolld": 2112412
+    },
+    {
+      "Galaxypoolid": 1042,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1112421,
+      "Normalpoolld": 1112422
+    },
+    {
+      "Galaxypoolid": 1042,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2112421,
+      "Normalpoolld": 2112422
+    },
+    {
+      "Galaxypoolid": 1043,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1122211,
+      "Normalpoolld": 1122212
+    },
+    {
+      "Galaxypoolid": 1043,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2122211,
+      "Normalpoolld": 2122212
+    },
+    {
+      "Galaxypoolid": 1044,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1122221,
+      "Normalpoolld": 1122222
+    },
+    {
+      "Galaxypoolid": 1044,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2122221,
+      "Normalpoolld": 2122222
+    },
+    {
+      "Galaxypoolid": 1045,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1132211,
+      "Normalpoolld": 1132212
+    },
+    {
+      "Galaxypoolid": 1045,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2132111,
+      "Normalpoolld": 2132112
+    },
+    {
+      "Galaxypoolid": 1046,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1132221,
+      "Normalpoolld": 1132222
+    },
+    {
+      "Galaxypoolid": 1046,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2132121,
+      "Normalpoolld": 2132122
+    },
+    {
+      "Galaxypoolid": 1047,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1142111,
+      "Normalpoolld": 1142112
+    },
+    {
+      "Galaxypoolid": 1047,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2142111,
+      "Normalpoolld": 2142112
+    },
+    {
+      "Galaxypoolid": 1048,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1142121,
+      "Normalpoolld": 1142122
+    },
+    {
+      "Galaxypoolid": 1048,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2142121,
+      "Normalpoolld": 2142122
+    },
+    {
+      "Galaxypoolid": 1049,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1131121,
+      "Normalpoolld": 1131122
+    },
+    {
+      "Galaxypoolid": 1049,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2131121,
+      "Normalpoolld": 2131122
+    },
+    {
+      "Galaxypoolid": 1050,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1131111,
+      "Normalpoolld": 1131112
+    },
+    {
+      "Galaxypoolid": 1050,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2131111,
+      "Normalpoolld": 2131112
+    },
+    {
+      "Galaxypoolid": 1051,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1132111,
+      "Normalpoolld": 1132112
+    },
+    {
+      "Galaxypoolid": 1051,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2132111,
+      "Normalpoolld": 2132112
+    },
+    {
+      "Galaxypoolid": 1052,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1132121,
+      "Normalpoolld": 1132122
+    },
+    {
+      "Galaxypoolid": 1052,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2132121,
+      "Normalpoolld": 2132122
+    },
+    {
+      "Galaxypoolid": 1053,
+      "Galaxy": 1,
+      "Highefficientpoolld": 82000,
+      "Normalpoolld": 82000
+    },
+    {
+      "Galaxypoolid": 1053,
+      "Galaxy": 2,
+      "Highefficientpoolld": 82001,
+      "Normalpoolld": 82001
+    },
+    {
+      "Galaxypoolid": 400110001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411111,
+      "Normalpoolld": 1411112
+    },
+    {
+      "Galaxypoolid": 400110001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411111,
+      "Normalpoolld": 2411112
+    },
+    {
+      "Galaxypoolid": 400110002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411121,
+      "Normalpoolld": 1411122
+    },
+    {
+      "Galaxypoolid": 400110002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411121,
+      "Normalpoolld": 2411122
+    },
+    {
+      "Galaxypoolid": 400110011,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411111,
+      "Normalpoolld": 1411112
+    },
+    {
+      "Galaxypoolid": 400110011,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411111,
+      "Normalpoolld": 2411112
+    },
+    {
+      "Galaxypoolid": 400110012,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411121,
+      "Normalpoolld": 1411122
+    },
+    {
+      "Galaxypoolid": 400110012,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411121,
+      "Normalpoolld": 2411122
+    },
+    {
+      "Galaxypoolid": 400110021,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411131,
+      "Normalpoolld": 1411131
+    },
+    {
+      "Galaxypoolid": 400110021,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411131,
+      "Normalpoolld": 2411131
+    },
+    {
+      "Galaxypoolid": 400110101,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411511,
+      "Normalpoolld": 1411512
+    },
+    {
+      "Galaxypoolid": 400110101,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411511,
+      "Normalpoolld": 2411512
+    },
+    {
+      "Galaxypoolid": 400110102,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411521,
+      "Normalpoolld": 1411522
+    },
+    {
+      "Galaxypoolid": 400110102,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411521,
+      "Normalpoolld": 2411522
+    },
+    {
+      "Galaxypoolid": 400110201,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411311,
+      "Normalpoolld": 1411312
+    },
+    {
+      "Galaxypoolid": 400110201,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411311,
+      "Normalpoolld": 2411312
+    },
+    {
+      "Galaxypoolid": 400110202,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411321,
+      "Normalpoolld": 1411322
+    },
+    {
+      "Galaxypoolid": 400110202,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411321,
+      "Normalpoolld": 2411322
+    },
+    {
+      "Galaxypoolid": 400111001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411111,
+      "Normalpoolld": 1411112
+    },
+    {
+      "Galaxypoolid": 400111001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411111,
+      "Normalpoolld": 2411112
+    },
+    {
+      "Galaxypoolid": 400111002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411121,
+      "Normalpoolld": 1411122
+    },
+    {
+      "Galaxypoolid": 400111002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411121,
+      "Normalpoolld": 2411122
+    },
+    {
+      "Galaxypoolid": 400111201,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411411,
+      "Normalpoolld": 1411412
+    },
+    {
+      "Galaxypoolid": 400111201,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411411,
+      "Normalpoolld": 2411412
+    },
+    {
+      "Galaxypoolid": 400111202,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411421,
+      "Normalpoolld": 1411422
+    },
+    {
+      "Galaxypoolid": 400111202,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411421,
+      "Normalpoolld": 2411422
+    },
+    {
+      "Galaxypoolid": 400120001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413111,
+      "Normalpoolld": 1413112
+    },
+    {
+      "Galaxypoolid": 400120001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413111,
+      "Normalpoolld": 2413112
+    },
+    {
+      "Galaxypoolid": 400120002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413121,
+      "Normalpoolld": 1413122
+    },
+    {
+      "Galaxypoolid": 400120002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413121,
+      "Normalpoolld": 2413122
+    },
+    {
+      "Galaxypoolid": 400120011,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413111,
+      "Normalpoolld": 1413112
+    },
+    {
+      "Galaxypoolid": 400120011,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413111,
+      "Normalpoolld": 2413112
+    },
+    {
+      "Galaxypoolid": 400120012,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413121,
+      "Normalpoolld": 1413122
+    },
+    {
+      "Galaxypoolid": 400120012,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413121,
+      "Normalpoolld": 2413122
+    },
+    {
+      "Galaxypoolid": 400120201,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413311,
+      "Normalpoolld": 1413312
+    },
+    {
+      "Galaxypoolid": 400120201,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413311,
+      "Normalpoolld": 2413312
+    },
+    {
+      "Galaxypoolid": 400120202,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413321,
+      "Normalpoolld": 1413322
+    },
+    {
+      "Galaxypoolid": 400120202,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413321,
+      "Normalpoolld": 2413322
+    },
+    {
+      "Galaxypoolid": 400121001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413111,
+      "Normalpoolld": 1413112
+    },
+    {
+      "Galaxypoolid": 400121001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413111,
+      "Normalpoolld": 2413112
+    },
+    {
+      "Galaxypoolid": 400121002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413121,
+      "Normalpoolld": 1413122
+    },
+    {
+      "Galaxypoolid": 400121002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413121,
+      "Normalpoolld": 2413122
+    },
+    {
+      "Galaxypoolid": 400121201,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413411,
+      "Normalpoolld": 1413412
+    },
+    {
+      "Galaxypoolid": 400121201,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413411,
+      "Normalpoolld": 2413412
+    },
+    {
+      "Galaxypoolid": 400121202,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1413421,
+      "Normalpoolld": 1413422
+    },
+    {
+      "Galaxypoolid": 400121202,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2413421,
+      "Normalpoolld": 2413422
+    },
+    {
+      "Galaxypoolid": 400210001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1421111,
+      "Normalpoolld": 1421112
+    },
+    {
+      "Galaxypoolid": 400210001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2421111,
+      "Normalpoolld": 2421112
+    },
+    {
+      "Galaxypoolid": 400210002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1421121,
+      "Normalpoolld": 1421122
+    },
+    {
+      "Galaxypoolid": 400210002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2421121,
+      "Normalpoolld": 2421122
+    },
+    {
+      "Galaxypoolid": 400210011,
+      "Galaxy": 1,
+      "Highefficientpoolld": 81001,
+      "Normalpoolld": 81001
+    },
+    {
+      "Galaxypoolid": 400210011,
+      "Galaxy": 2,
+      "Highefficientpoolld": 81001,
+      "Normalpoolld": 81001
+    },
+    {
+      "Galaxypoolid": 400220001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1423111,
+      "Normalpoolld": 1423112
+    },
+    {
+      "Galaxypoolid": 400220001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2423111,
+      "Normalpoolld": 2423112
+    },
+    {
+      "Galaxypoolid": 400220002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1423121,
+      "Normalpoolld": 1423122
+    },
+    {
+      "Galaxypoolid": 400220002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2423121,
+      "Normalpoolld": 2423122
+    },
+    {
+      "Galaxypoolid": 400310001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431111,
+      "Normalpoolld": 1431112
+    },
+    {
+      "Galaxypoolid": 400310001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431111,
+      "Normalpoolld": 2431112
+    },
+    {
+      "Galaxypoolid": 400310002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431121,
+      "Normalpoolld": 1431122
+    },
+    {
+      "Galaxypoolid": 400310002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431121,
+      "Normalpoolld": 2431122
+    },
+    {
+      "Galaxypoolid": 400311001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431211,
+      "Normalpoolld": 1431212
+    },
+    {
+      "Galaxypoolid": 400311001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431211,
+      "Normalpoolld": 2431212
+    },
+    {
+      "Galaxypoolid": 400311002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431221,
+      "Normalpoolld": 1431222
+    },
+    {
+      "Galaxypoolid": 400311002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431221,
+      "Normalpoolld": 2431222
+    },
+    {
+      "Galaxypoolid": 400320001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1433111,
+      "Normalpoolld": 1433112
+    },
+    {
+      "Galaxypoolid": 400320001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2433111,
+      "Normalpoolld": 2433112
+    },
+    {
+      "Galaxypoolid": 400320002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1433121,
+      "Normalpoolld": 1433122
+    },
+    {
+      "Galaxypoolid": 400320002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2433121,
+      "Normalpoolld": 2433122
+    },
+    {
+      "Galaxypoolid": 400321001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1433211,
+      "Normalpoolld": 1433212
+    },
+    {
+      "Galaxypoolid": 400321001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2433211,
+      "Normalpoolld": 2433212
+    },
+    {
+      "Galaxypoolid": 400321002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1433221,
+      "Normalpoolld": 1433222
+    },
+    {
+      "Galaxypoolid": 400321002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2433221,
+      "Normalpoolld": 2433222
+    },
+    {
+      "Galaxypoolid": 400410001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1441111,
+      "Normalpoolld": 1441112
+    },
+    {
+      "Galaxypoolid": 400410001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2441111,
+      "Normalpoolld": 2441112
+    },
+    {
+      "Galaxypoolid": 400410002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1441121,
+      "Normalpoolld": 1441122
+    },
+    {
+      "Galaxypoolid": 400410002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2441121,
+      "Normalpoolld": 2441122
+    },
+    {
+      "Galaxypoolid": 400420001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1443111,
+      "Normalpoolld": 1443112
+    },
+    {
+      "Galaxypoolid": 400420001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2443111,
+      "Normalpoolld": 2443112
+    },
+    {
+      "Galaxypoolid": 400420002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1443121,
+      "Normalpoolld": 1443122
+    },
+    {
+      "Galaxypoolid": 400420002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2443121,
+      "Normalpoolld": 2443122
+    },
+    {
+      "Galaxypoolid": 500110011,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411111,
+      "Normalpoolld": 1411112
+    },
+    {
+      "Galaxypoolid": 500110011,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411111,
+      "Normalpoolld": 2411112
+    },
+    {
+      "Galaxypoolid": 500110012,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1411121,
+      "Normalpoolld": 1411122
+    },
+    {
+      "Galaxypoolid": 500110012,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2411121,
+      "Normalpoolld": 2411122
+    },
+    {
+      "Galaxypoolid": 500310001,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431111,
+      "Normalpoolld": 1431112
+    },
+    {
+      "Galaxypoolid": 500310001,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431111,
+      "Normalpoolld": 2431112
+    },
+    {
+      "Galaxypoolid": 500310002,
+      "Galaxy": 1,
+      "Highefficientpoolld": 1431121,
+      "Normalpoolld": 1431122
+    },
+    {
+      "Galaxypoolid": 500310002,
+      "Galaxy": 2,
+      "Highefficientpoolld": 2431121,
+      "Normalpoolld": 2431122
+    }
+  ]
+}

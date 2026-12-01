@@ -1,0 +1,100 @@
+{
+  "Rows": [
+    {
+      "Uiid": 1,
+      "Uiname": "普通背包",
+      "Optiontype": 0,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 2,
+      "Uiname": "售卖道具",
+      "Optiontype": 2,
+      "Camerascreenx": 0.3
+    },
+    {
+      "Uiid": 3,
+      "Uiname": "礼物",
+      "Optiontype": 3,
+      "Camerascreenx": 0.3
+    },
+    {
+      "Uiid": 4,
+      "Uiname": "任务交付",
+      "Optiontype": 4,
+      "Camerascreenx": 0.3
+    },
+    {
+      "Uiid": 5,
+      "Uiname": "捐赠",
+      "Optiontype": 8,
+      "Camerascreenx": 0.3
+    },
+    {
+      "Uiid": 10,
+      "Uiname": "临时背包",
+      "Optiontype": 10,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 11,
+      "Uiname": "烹饪",
+      "Optiontype": 0,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 12,
+      "Uiname": "种植",
+      "Optiontype": 12,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 13,
+      "Uiname": "时光手簿",
+      "Optiontype": 13,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 15,
+      "Uiname": "通用提交",
+      "Optiontype": 15,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 17,
+      "Uiname": "生态缸",
+      "Optiontype": 17,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 18,
+      "Uiname": "NPC服装",
+      "Optiontype": 18,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 24,
+      "Uiname": "收购背包",
+      "Optiontype": 24,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 25,
+      "Uiname": "礼物台",
+      "Optiontype": 1039,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 26,
+      "Uiname": "见面礼架",
+      "Optiontype": 1040,
+      "Camerascreenx": 0
+    },
+    {
+      "Uiid": 30,
+      "Uiname": "交互礼物背包",
+      "Optiontype": 1051,
+      "Camerascreenx": 0
+    }
+  ]
+}

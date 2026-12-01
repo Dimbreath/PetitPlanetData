@@ -1,0 +1,82 @@
+{
+  "Rows": [
+    {
+      "Tagname": "选材_不变",
+      "Modelreplace": null,
+      "Modelscale": "1",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_不显示",
+      "Modelreplace": null,
+      "Modelscale": null,
+      "Showtype": 0
+    },
+    {
+      "Tagname": "选材_水果块",
+      "Modelreplace": "Entity/GameplayEntity/3_Cook/9_Show/GameplayEntity_Cook_shuiguo.prefab",
+      "Modelscale": "1",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小05",
+      "Modelreplace": null,
+      "Modelscale": "0.5",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小07",
+      "Modelreplace": null,
+      "Modelscale": "0.7",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小1",
+      "Modelreplace": null,
+      "Modelscale": "0.8",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小2",
+      "Modelreplace": null,
+      "Modelscale": "0.6",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小3",
+      "Modelreplace": null,
+      "Modelscale": "0.4",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小4",
+      "Modelreplace": null,
+      "Modelscale": "0.3",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小5",
+      "Modelreplace": null,
+      "Modelscale": "0.2",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_缩小6",
+      "Modelreplace": null,
+      "Modelscale": "0.1",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_蔬菜块",
+      "Modelreplace": "Entity/GameplayEntity/3_Cook/9_Show/GameplayEntity_Cook_shucai.prefab",
+      "Modelscale": "1",
+      "Showtype": 1
+    },
+    {
+      "Tagname": "选材_鱼王",
+      "Modelreplace": "Entity/GameplayEntity/3_Cook/9_Show/GameplayEntity_Cook_yurou.prefab",
+      "Modelscale": "1.3",
+      "Showtype": 1
+    }
+  ]
+}

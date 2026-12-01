@@ -1,0 +1,529 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169883
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1010,
+      "Performancid1": 11010107009,
+      "Performancid2": 11010107010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1010, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2001039 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1010, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912316
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098805
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 2,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169884
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1010,
+      "Performancid1": 11010107008,
+      "Performancid2": 11010107007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1010, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 1, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912317
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098806
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": -1512779914
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 5,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169887
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1009,
+      "Performancid1": 11010097009,
+      "Performancid2": 11010097010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1009, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2002037 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1009, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912320
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098809
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 6,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169888
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1009,
+      "Performancid1": 11010097008,
+      "Performancid2": 11010097007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1009, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 5, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912321
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098810
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": -1512779910
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 7,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169889
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1011,
+      "Performancid1": 11010117009,
+      "Performancid2": 11010117010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1011, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 12001071 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1011, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912322
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098811
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 8,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169890
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1011,
+      "Performancid1": 11010117008,
+      "Performancid2": 11010117007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1011, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 7, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912323
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098812
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": -1512779908
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 9,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 459169891
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 12,
+      "Performancid1": 11000127009,
+      "Performancid2": 11000127010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 12, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 12002065 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 12, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1843912324
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": 910098813
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 10,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364533
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 12,
+      "Performancid1": 11000127008,
+      "Performancid2": 11000127007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 12, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 9, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326706996
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708069
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 348462939
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 11,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364534
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 11,
+      "Performancid1": 11000117009,
+      "Performancid2": 11000117010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 11, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2050025 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 11, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326706997
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708068
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 12,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364535
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 11,
+      "Performancid1": 11000117008,
+      "Performancid2": 11000117007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 11, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 11, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326706998
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708067
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 348462941
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 13,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364536
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1013,
+      "Performancid1": 11010137009,
+      "Performancid2": 11010137010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1013, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2019026 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1013, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326706999
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708066
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 14,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364537
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1013,
+      "Performancid1": 11010137008,
+      "Performancid2": 11010137007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1013, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 13, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707000
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708065
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 348462943
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 15,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364538
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1008,
+      "Performancid1": 11010087008,
+      "Performancid2": 11010087007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1008, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 18, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707001
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708064
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 16,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364539
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1015,
+      "Performancid1": 11010157008,
+      "Performancid2": 11010157007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1015, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2037017 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1015, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707002
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708063
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 17,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364540
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1017,
+      "Performancid1": 11010177008,
+      "Performancid2": 11010177007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1017, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 19, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707003
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708062
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 18,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364541
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1008,
+      "Performancid1": 11010087009,
+      "Performancid2": 11010087010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1008, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2039016 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1008, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707004
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708061
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 19,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364542
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1017,
+      "Performancid1": 11010177009,
+      "Performancid2": 11010177010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1017, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2038015 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1017, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707005
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708060
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 20,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364564
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1018,
+      "Performancid1": 11010187009,
+      "Performancid2": 11010187010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1018, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2051025 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1018, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707027
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708038
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 21,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364565
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1018,
+      "Performancid1": 11010187008,
+      "Performancid2": 11010187007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1018, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 20, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707028
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708037
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 348462971
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 22,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_EASY",
+      "Originorder": 0,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364566
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1019,
+      "Performancid1": 11010197009,
+      "Performancid2": 11010197010,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1019, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"taskStage\": { \"taskId\": 2052016 } } }, { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1019, \"level\": 6 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707029
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708036
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 0
+      },
+      "Picpath": null
+    },
+    {
+      "Id": 23,
+      "Ordertype": "NPC_HOME_DECORATION_ORDER_TYPE_HARD",
+      "Originorder": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1349364567
+      },
+      "Designtype": 2,
+      "Iscanredesign": 1,
+      "Npcid": 1019,
+      "Performancid1": 11010197008,
+      "Performancid2": 11010197007,
+      "Visiblecondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"npcLevelUp\": { \"npcConfigId\": 1019, \"level\": 6 } } } ] } }",
+      "Condition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 11043 } } }, { \"leaf\": { \"decorationOrderFirstFinishDays\": { \"orderCfgId\": 22, \"starLevel\": 3, \"days\": 5 } } } ] } }",
+      "TextidUnlockconditiondesc": {
+        "A558629AC86B2EC8": 1326707030
+      },
+      "TextidBasedes": {
+        "A558629AC86B2EC8": -1851708035
+      },
+      "TextidDetaildes": {
+        "A558629AC86B2EC8": 348462973
+      },
+      "Picpath": null
+    }
+  ]
+}

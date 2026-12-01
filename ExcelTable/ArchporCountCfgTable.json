@@ -1,0 +1,37 @@
+{
+  "Rows": [
+    {
+      "Mainnum": 1,
+      "Groupid": 1,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_01",
+      "TextidArchpordesc": {
+        "A558629AC86B2EC8": -1910234317
+      },
+      "TextidDropratetips": {
+        "A558629AC86B2EC8": -905815130
+      }
+    },
+    {
+      "Mainnum": 35,
+      "Groupid": 2,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_02",
+      "TextidArchpordesc": {
+        "A558629AC86B2EC8": 912278432
+      },
+      "TextidDropratetips": {
+        "A558629AC86B2EC8": 1984502157
+      }
+    },
+    {
+      "Mainnum": 45,
+      "Groupid": 3,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_03",
+      "TextidArchpordesc": {
+        "A558629AC86B2EC8": 912278463
+      },
+      "TextidDropratetips": {
+        "A558629AC86B2EC8": 1984502188
+      }
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 1011,
+      "Level": 0,
+      "Poolidlist": "1",
+      "Dailydrawlimit": 1
+    },
+    {
+      "Id": 2,
+      "Npcid": 1011,
+      "Level": 4,
+      "Poolidlist": "1,2",
+      "Dailydrawlimit": 1
+    },
+    {
+      "Id": 3,
+      "Npcid": 1011,
+      "Level": 6,
+      "Poolidlist": "1,2,3",
+      "Dailydrawlimit": 1
+    }
+  ]
+}

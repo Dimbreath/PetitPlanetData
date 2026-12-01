@@ -1,0 +1,580 @@
+{
+  "Rows": [
+    {
+      "Poolid": 1000,
+      "Itemconfigid": 30104,
+      "Min": 5,
+      "Max": 5
+    },
+    {
+      "Poolid": 1000,
+      "Itemconfigid": 30108,
+      "Min": 3,
+      "Max": 3
+    },
+    {
+      "Poolid": 1001,
+      "Itemconfigid": 30128,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1001,
+      "Itemconfigid": 30104,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1002,
+      "Itemconfigid": 200002,
+      "Min": 10,
+      "Max": 500
+    },
+    {
+      "Poolid": 1003,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1003,
+      "Itemconfigid": 30128,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1003,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1004,
+      "Itemconfigid": 200002,
+      "Min": 50,
+      "Max": 150
+    },
+    {
+      "Poolid": 1005,
+      "Itemconfigid": 200002,
+      "Min": 10,
+      "Max": 500
+    },
+    {
+      "Poolid": 1006,
+      "Itemconfigid": 200002,
+      "Min": 1000000,
+      "Max": 1000000
+    },
+    {
+      "Poolid": 1007,
+      "Itemconfigid": 30128,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 1008,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1008,
+      "Itemconfigid": 30130,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1008,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1009,
+      "Itemconfigid": 30031,
+      "Min": 5,
+      "Max": 5
+    },
+    {
+      "Poolid": 1009,
+      "Itemconfigid": 30128,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1009,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1010,
+      "Itemconfigid": 30130,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1010,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1010,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1011,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1011,
+      "Itemconfigid": 30128,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1011,
+      "Itemconfigid": 30031,
+      "Min": 5,
+      "Max": 5
+    },
+    {
+      "Poolid": 1012,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1012,
+      "Itemconfigid": 30129,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1012,
+      "Itemconfigid": 30107,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1013,
+      "Itemconfigid": 30031,
+      "Min": 5,
+      "Max": 5
+    },
+    {
+      "Poolid": 1013,
+      "Itemconfigid": 30128,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1013,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1014,
+      "Itemconfigid": 30108,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1014,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1014,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1015,
+      "Itemconfigid": 30104,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 1015,
+      "Itemconfigid": 30128,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1015,
+      "Itemconfigid": 30031,
+      "Min": 5,
+      "Max": 5
+    },
+    {
+      "Poolid": 1016,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1016,
+      "Itemconfigid": 30129,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1016,
+      "Itemconfigid": 30107,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 1017,
+      "Itemconfigid": 30128,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 1018,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1018,
+      "Itemconfigid": 30104,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 1019,
+      "Itemconfigid": 30130,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1019,
+      "Itemconfigid": 30107,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 1019,
+      "Itemconfigid": 30031,
+      "Min": 20,
+      "Max": 20
+    },
+    {
+      "Poolid": 10000,
+      "Itemconfigid": 200002,
+      "Min": 2000,
+      "Max": 2000
+    },
+    {
+      "Poolid": 10001,
+      "Itemconfigid": 200002,
+      "Min": 2000,
+      "Max": 2000
+    },
+    {
+      "Poolid": 10002,
+      "Itemconfigid": 200002,
+      "Min": 1200,
+      "Max": 1200
+    },
+    {
+      "Poolid": 10003,
+      "Itemconfigid": 200002,
+      "Min": 500,
+      "Max": 500
+    },
+    {
+      "Poolid": 10004,
+      "Itemconfigid": 29002,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10007,
+      "Itemconfigid": 200002,
+      "Min": 500,
+      "Max": 500
+    },
+    {
+      "Poolid": 10008,
+      "Itemconfigid": 200002,
+      "Min": 1000,
+      "Max": 1000
+    },
+    {
+      "Poolid": 10009,
+      "Itemconfigid": 200002,
+      "Min": 500,
+      "Max": 500
+    },
+    {
+      "Poolid": 10010,
+      "Itemconfigid": 29003,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10011,
+      "Itemconfigid": 200002,
+      "Min": 500,
+      "Max": 500
+    },
+    {
+      "Poolid": 10012,
+      "Itemconfigid": 29004,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10013,
+      "Itemconfigid": 200002,
+      "Min": 0,
+      "Max": 0
+    },
+    {
+      "Poolid": 10014,
+      "Itemconfigid": 29000,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10015,
+      "Itemconfigid": 200002,
+      "Min": 2500,
+      "Max": 2500
+    },
+    {
+      "Poolid": 10016,
+      "Itemconfigid": 29005,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10017,
+      "Itemconfigid": 200002,
+      "Min": 350,
+      "Max": 350
+    },
+    {
+      "Poolid": 10018,
+      "Itemconfigid": 200002,
+      "Min": 5000,
+      "Max": 5000
+    },
+    {
+      "Poolid": 10019,
+      "Itemconfigid": 200002,
+      "Min": 50000,
+      "Max": 50000
+    },
+    {
+      "Poolid": 10020,
+      "Itemconfigid": 200002,
+      "Min": 150000,
+      "Max": 150000
+    },
+    {
+      "Poolid": 10021,
+      "Itemconfigid": 200002,
+      "Min": 295,
+      "Max": 295
+    },
+    {
+      "Poolid": 10022,
+      "Itemconfigid": 200002,
+      "Min": 300,
+      "Max": 300
+    },
+    {
+      "Poolid": 10023,
+      "Itemconfigid": 200002,
+      "Min": 305,
+      "Max": 305
+    },
+    {
+      "Poolid": 10024,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10024,
+      "Itemconfigid": 30130,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10024,
+      "Itemconfigid": 30112,
+      "Min": 8,
+      "Max": 8
+    },
+    {
+      "Poolid": 10025,
+      "Itemconfigid": 29006,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10026,
+      "Itemconfigid": 30113,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 10026,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10026,
+      "Itemconfigid": 30114,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10027,
+      "Itemconfigid": 29007,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10028,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10028,
+      "Itemconfigid": 30050,
+      "Min": 30,
+      "Max": 30
+    },
+    {
+      "Poolid": 10028,
+      "Itemconfigid": 30051,
+      "Min": 30,
+      "Max": 30
+    },
+    {
+      "Poolid": 10029,
+      "Itemconfigid": 29008,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10030,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10030,
+      "Itemconfigid": 30130,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10030,
+      "Itemconfigid": 30129,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10031,
+      "Itemconfigid": 29009,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10032,
+      "Itemconfigid": 30108,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 10032,
+      "Itemconfigid": 30115,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10032,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10033,
+      "Itemconfigid": 29010,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10034,
+      "Itemconfigid": 30108,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 10034,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10034,
+      "Itemconfigid": 30106,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10035,
+      "Itemconfigid": 29011,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 10036,
+      "Itemconfigid": 30113,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10036,
+      "Itemconfigid": 30111,
+      "Min": 15,
+      "Max": 15
+    },
+    {
+      "Poolid": 10036,
+      "Itemconfigid": 30031,
+      "Min": 10,
+      "Max": 10
+    },
+    {
+      "Poolid": 10037,
+      "Itemconfigid": 29012,
+      "Min": 1,
+      "Max": 1
+    },
+    {
+      "Poolid": 20000,
+      "Itemconfigid": 30131,
+      "Min": 1,
+      "Max": 1
+    }
+  ]
+}

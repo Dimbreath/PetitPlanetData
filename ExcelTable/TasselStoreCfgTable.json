@@ -1,0 +1,31 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Storegroupid": 100,
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_16.png",
+      "Pagename": "新年风尚"
+    },
+    {
+      "Id": 2,
+      "Storegroupid": 101,
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_12.png",
+      "Pagename": "家具装饰"
+    },
+    {
+      "Id": 3,
+      "Storegroupid": 102,
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all",
+      "Icon": "UISprite/Load/LayerIcon/LayoutIcon_700.png",
+      "Pagename": "实用好物"
+    }
+  ]
+}

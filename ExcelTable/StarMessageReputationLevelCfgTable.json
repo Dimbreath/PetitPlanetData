@@ -1,0 +1,25 @@
+{
+  "Rows": [
+    {
+      "Level": 1,
+      "Name": "清香小信笺",
+      "Thresholdscore": 0,
+      "Dailypublishlimit": 3,
+      "Dailypullfromotherslimit": 20
+    },
+    {
+      "Level": 2,
+      "Name": "甜蜜花香信笺",
+      "Thresholdscore": 1000,
+      "Dailypublishlimit": 3,
+      "Dailypullfromotherslimit": 20
+    },
+    {
+      "Level": 3,
+      "Name": "馥郁流芳信笺",
+      "Thresholdscore": 2000,
+      "Dailypublishlimit": 3,
+      "Dailypullfromotherslimit": 20
+    }
+  ]
+}

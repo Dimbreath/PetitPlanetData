@@ -1,0 +1,12 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Interactionid": 13,
+      "Actionid": 3004,
+      "Dropitem": 30137,
+      "Droplimit": 1,
+      "Droprate": 50
+    }
+  ]
+}

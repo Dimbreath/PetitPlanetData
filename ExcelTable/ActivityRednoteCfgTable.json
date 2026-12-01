@@ -1,0 +1,59 @@
+{
+  "Rows": [
+    {
+      "Rednotetype": 1,
+      "Noteday1": 1,
+      "Noteday2": 0,
+      "Noteday3": 0,
+      "Noteday4": 0,
+      "Noteday5": 0,
+      "Noteday6": 0,
+      "Noteday7": 0,
+      "Weeklyrecycle": 0
+    },
+    {
+      "Rednotetype": 2,
+      "Noteday1": 1,
+      "Noteday2": 1,
+      "Noteday3": 1,
+      "Noteday4": 1,
+      "Noteday5": 1,
+      "Noteday6": 1,
+      "Noteday7": 1,
+      "Weeklyrecycle": 0
+    },
+    {
+      "Rednotetype": 3,
+      "Noteday1": 1,
+      "Noteday2": 1,
+      "Noteday3": 1,
+      "Noteday4": 0,
+      "Noteday5": 0,
+      "Noteday6": 0,
+      "Noteday7": 0,
+      "Weeklyrecycle": 0
+    },
+    {
+      "Rednotetype": 4,
+      "Noteday1": 1,
+      "Noteday2": 0,
+      "Noteday3": 1,
+      "Noteday4": 0,
+      "Noteday5": 0,
+      "Noteday6": 0,
+      "Noteday7": 1,
+      "Weeklyrecycle": 0
+    },
+    {
+      "Rednotetype": 5,
+      "Noteday1": 1,
+      "Noteday2": 0,
+      "Noteday3": 0,
+      "Noteday4": 0,
+      "Noteday5": 0,
+      "Noteday6": 0,
+      "Noteday7": 0,
+      "Weeklyrecycle": 1
+    }
+  ]
+}

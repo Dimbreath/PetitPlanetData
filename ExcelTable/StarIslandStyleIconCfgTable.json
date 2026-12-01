@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Style": "作物",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_Crops"
+    },
+    {
+      "Style": "昆虫",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_Insect"
+    },
+    {
+      "Style": "星屿露珠",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_StarCoin"
+    },
+    {
+      "Style": "河鱼",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_Fish"
+    },
+    {
+      "Style": "海鱼",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_SeaFish"
+    },
+    {
+      "Style": "特殊鱼",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_SPFish"
+    },
+    {
+      "Style": "玩法",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_PlayStar"
+    },
+    {
+      "Style": "矿石",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_Ore"
+    },
+    {
+      "Style": "赶海",
+      "Icon": "UISprite/Load/MaterialStar/Icon_MaterialStar_Seafood"
+    }
+  ]
+}

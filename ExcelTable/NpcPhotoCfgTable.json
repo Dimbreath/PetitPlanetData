@@ -1,0 +1,84 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Smile",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_Laugh_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888829
+      }
+    },
+    {
+      "Id": 2,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Like",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_Love_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888830
+      }
+    },
+    {
+      "Id": 3,
+      "Photoactiontag": "ATLState_Avatar_Reaction_TiltHead",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_TwistHead_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888831
+      }
+    },
+    {
+      "Id": 4,
+      "Photoactiontag": "ATLState_Avatar_Reaction_SpreadHand",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_WhatEver_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888832
+      }
+    },
+    {
+      "Id": 5,
+      "Photoactiontag": "ATLState_Avatar_Reaction_What",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_WideEyed_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888833
+      }
+    },
+    {
+      "Id": 6,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Shy",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_LittleShy_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888834
+      }
+    },
+    {
+      "Id": 7,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Angry1",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_LittleAngry_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888835
+      }
+    },
+    {
+      "Id": 8,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Tremble",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_Nervous_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888836
+      }
+    },
+    {
+      "Id": 9,
+      "Photoactiontag": "ATLState_Avatar_Reaction_SayHi02FarDistance",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_HiLoudly_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 1965888837
+      }
+    },
+    {
+      "Id": 10,
+      "Photoactiontag": "ATLState_Avatar_Reaction_Embarrassed",
+      "Buttonicon": "UISprite/Load/ChatActionEmoji/Icon_Chat_Awkward_b",
+      "TextidButtontext": {
+        "A558629AC86B2EC8": 813011603
+      }
+    }
+  ]
+}

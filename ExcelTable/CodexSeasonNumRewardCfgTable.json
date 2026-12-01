@@ -1,0 +1,44 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Seasonid": 1,
+      "Num": 5,
+      "Randompoolid": 10032,
+      "Rewardshowtype": 0,
+      "Specialrewardpic": null
+    },
+    {
+      "Id": 2,
+      "Seasonid": 1,
+      "Num": 15,
+      "Randompoolid": 10033,
+      "Rewardshowtype": 0,
+      "Specialrewardpic": null
+    },
+    {
+      "Id": 3,
+      "Seasonid": 1,
+      "Num": 25,
+      "Randompoolid": 10034,
+      "Rewardshowtype": 0,
+      "Specialrewardpic": null
+    },
+    {
+      "Id": 4,
+      "Seasonid": 1,
+      "Num": 35,
+      "Randompoolid": 10035,
+      "Rewardshowtype": 0,
+      "Specialrewardpic": null
+    },
+    {
+      "Id": 5,
+      "Seasonid": 1,
+      "Num": 48,
+      "Randompoolid": 10038,
+      "Rewardshowtype": 2,
+      "Specialrewardpic": null
+    }
+  ]
+}

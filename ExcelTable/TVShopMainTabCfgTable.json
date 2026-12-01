@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tabindex": 2,
+      "TextidTabname": {
+        "A558629AC86B2EC8": -312888333
+      },
+      "Tokenid": 200003,
+      "Opentime": null,
+      "Endtime": null,
+      "Scenepath": "Scene/Map/4_UI/SceneMap_UI_TVShoppingPage_Sub01",
+      "Uitype": 2,
+      "Colorlist": "e76f1d,f5d365,fffce6",
+      "Stamppath": "UISprite/Load/BigPic/UIScene_BGTextures/UIScene_Dynamic_TVShopping_Repeat",
+      "Activityscheduleid": 0
+    },
+    {
+      "Id": 2,
+      "Tabindex": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": -312888332
+      },
+      "Tokenid": 200003,
+      "Opentime": "2026-05-01 12:00:00",
+      "Endtime": "2026-05-30 12:00:00",
+      "Scenepath": "Scene/Map/4_UI/SceneMap_UI_TVShoppingPage",
+      "Uitype": 2,
+      "Colorlist": null,
+      "Stamppath": null,
+      "Activityscheduleid": 0
+    },
+    {
+      "Id": 3,
+      "Tabindex": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": -312888331
+      },
+      "Tokenid": 200003,
+      "Opentime": null,
+      "Endtime": null,
+      "Scenepath": "Scene/Map/4_UI/SceneMap_UI_TVShoppingPage",
+      "Uitype": 2,
+      "Colorlist": "A14682,FF9FC2,D6D2A8",
+      "Stamppath": "UISprite/Load/BigPic/UIScene_BGTextures/UIScene_Dynamic_TVShopping_StarringActivity",
+      "Activityscheduleid": 80036
+    },
+    {
+      "Id": 4,
+      "Tabindex": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": -312888330
+      },
+      "Tokenid": 200003,
+      "Opentime": null,
+      "Endtime": null,
+      "Scenepath": "Scene/Map/4_UI/SceneMap_UI_TVShoppingPage",
+      "Uitype": 2,
+      "Colorlist": "434AA4,B79CCE,F6C8DC",
+      "Stamppath": "UISprite/Load/BigPic/UIScene_BGTextures/UIScene_Dynamic_TVShopping_Repeat_NewYear",
+      "Activityscheduleid": 80030
+    }
+  ]
+}

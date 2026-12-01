@@ -1,0 +1,301 @@
+{
+  "Rows": [
+    {
+      "Id": 138,
+      "Weight": 38,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 138,
+      "Weight": 3874,
+      "Prdgroup": 0,
+      "Itemid1": 30129,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 138,
+      "Weight": 6088,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10008,
+      "Weight": 1,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10008,
+      "Weight": 25,
+      "Prdgroup": 0,
+      "Itemid1": 30129,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10008,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 10014,
+      "Weight": 70,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10014,
+      "Weight": 30,
+      "Prdgroup": 0,
+      "Itemid1": 30005,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10080,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 10086,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10087,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10088,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10089,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10172,
+      "Weight": 1,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10172,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 10172,
+      "Weight": 25,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10173,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 10174,
+      "Weight": 1,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10174,
+      "Weight": 25,
+      "Prdgroup": 0,
+      "Itemid1": 30058,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 10174,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 10175,
+      "Weight": 60,
+      "Prdgroup": 0,
+      "Itemid1": 30129,
+      "Randompoolid": 0,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 15200,
+      "Weight": 50,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 15200,
+      "Weight": 4000,
+      "Prdgroup": 0,
+      "Itemid1": 30129,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 15200,
+      "Weight": 5950,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 0,
+      "Stonedroptimes": 0,
+      "Hp2": 0
+    },
+    {
+      "Id": 39000,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 40013,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39001,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 40014,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39002,
+      "Weight": 74,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 40015,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39003,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30129,
+      "Randompoolid": 40016,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39004,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30130,
+      "Randompoolid": 40017,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39005,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 40018,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39006,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 40019,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39007,
+      "Weight": 100,
+      "Prdgroup": 0,
+      "Itemid1": 30131,
+      "Randompoolid": 40020,
+      "Stonedroptimes": 5,
+      "Hp2": 0
+    },
+    {
+      "Id": 39008,
+      "Weight": 75,
+      "Prdgroup": 0,
+      "Itemid1": 30128,
+      "Randompoolid": 40021,
+      "Stonedroptimes": 1,
+      "Hp2": 0
+    }
+  ]
+}

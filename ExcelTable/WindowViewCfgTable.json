@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Viewtype": 1,
+      "Assetspath": "Scene/Map/7_Indoor/705_ChuangJing/Indoor_DaySky_Winter_cubeMap.png",
+      "SeriesId": 1
+    },
+    {
+      "Id": 2,
+      "Viewtype": 2,
+      "Assetspath": "Scene/Map/7_Indoor/705_ChuangJing/Indoor_NightSky_Winter_cubeMap.png",
+      "SeriesId": 1
+    }
+  ]
+}

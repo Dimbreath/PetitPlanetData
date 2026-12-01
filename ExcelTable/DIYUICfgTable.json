@@ -1,0 +1,103 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555488
+      },
+      "Iconpath": "UISprite/Load/TabIcon/Icon_Common_Tab_All.png",
+      "Uitype": 1,
+      "Cfgtype": [
+        0
+      ]
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555487
+      },
+      "Iconpath": "UISprite/Load/TabIcon/LayoutIcon_Like.png",
+      "Uitype": 2,
+      "Cfgtype": [
+        0
+      ]
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555486
+      },
+      "Iconpath": "UISprite/Load/TabIcon/Tab_Icon_Furniture_001_b.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        1
+      ]
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555485
+      },
+      "Iconpath": "UISprite/Load/TabIcon/LayoutIcon_14.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        2
+      ]
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555484
+      },
+      "Iconpath": "UISprite/Load/TabIcon/Tab_Icon_Furniture_004.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        3
+      ]
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555483
+      },
+      "Iconpath": "UISprite/Load/TabIcon/LayoutIcon_54.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        4
+      ]
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555482
+      },
+      "Iconpath": "UISprite/Load/TabIcon/Tab_Icon_Furniture_003_c.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        5
+      ]
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555481
+      },
+      "Iconpath": "UISprite/Load/TabIcon/LayoutIcon_9.png",
+      "Uitype": 3,
+      "Cfgtype": [
+        6
+      ]
+    },
+    {
+      "Id": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": -913555480
+      },
+      "Iconpath": "UISprite/Load/TabIcon/Icon_Common_Valuable.png",
+      "Uitype": 5,
+      "Cfgtype": [
+        0
+      ]
+    }
+  ]
+}

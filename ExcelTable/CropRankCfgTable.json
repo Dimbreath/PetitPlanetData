@@ -1,0 +1,1214 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Seedid": 30212,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 1002,
+      "Seedid": 30212,
+      "Rankpointbar": 950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 1003,
+      "Seedid": 30212,
+      "Rankpointbar": 1000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 1004,
+      "Seedid": 30212,
+      "Rankpointbar": 1020,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 1005,
+      "Seedid": 30212,
+      "Rankpointbar": 1100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 2001,
+      "Seedid": 120025,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 2002,
+      "Seedid": 120025,
+      "Rankpointbar": 950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 2003,
+      "Seedid": 120025,
+      "Rankpointbar": 1000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 2004,
+      "Seedid": 120025,
+      "Rankpointbar": 1020,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 2005,
+      "Seedid": 120025,
+      "Rankpointbar": 1100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 3001,
+      "Seedid": 120080,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 3002,
+      "Seedid": 120080,
+      "Rankpointbar": 950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 3003,
+      "Seedid": 120080,
+      "Rankpointbar": 1000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 3004,
+      "Seedid": 120080,
+      "Rankpointbar": 1020,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 3005,
+      "Seedid": 120080,
+      "Rankpointbar": 1100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 4001,
+      "Seedid": 30213,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 4002,
+      "Seedid": 30213,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 4003,
+      "Seedid": 30213,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 4004,
+      "Seedid": 30213,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 4005,
+      "Seedid": 30213,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 4006,
+      "Seedid": 30213,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 4007,
+      "Seedid": 30213,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 4008,
+      "Seedid": 30213,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 5001,
+      "Seedid": 120006,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 5002,
+      "Seedid": 120006,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 5003,
+      "Seedid": 120006,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 5004,
+      "Seedid": 120006,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 5005,
+      "Seedid": 120006,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 5006,
+      "Seedid": 120006,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 5007,
+      "Seedid": 120006,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 5008,
+      "Seedid": 120006,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 6001,
+      "Seedid": 120038,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 6002,
+      "Seedid": 120038,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 6003,
+      "Seedid": 120038,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 6004,
+      "Seedid": 120038,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 6005,
+      "Seedid": 120038,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 6006,
+      "Seedid": 120038,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 6007,
+      "Seedid": 120038,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 6008,
+      "Seedid": 120038,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 7001,
+      "Seedid": 120052,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 7002,
+      "Seedid": 120052,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 7003,
+      "Seedid": 120052,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 7004,
+      "Seedid": 120052,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 7005,
+      "Seedid": 120052,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 7006,
+      "Seedid": 120052,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 7007,
+      "Seedid": 120052,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 7008,
+      "Seedid": 120052,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 8001,
+      "Seedid": 120066,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 8002,
+      "Seedid": 120066,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 8003,
+      "Seedid": 120066,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 8004,
+      "Seedid": 120066,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 8005,
+      "Seedid": 120066,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 8006,
+      "Seedid": 120066,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 8007,
+      "Seedid": 120066,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 8008,
+      "Seedid": 120066,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 9001,
+      "Seedid": 120094,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 9002,
+      "Seedid": 120094,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 9003,
+      "Seedid": 120094,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 9004,
+      "Seedid": 120094,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 9005,
+      "Seedid": 120094,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 9006,
+      "Seedid": 120094,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 9007,
+      "Seedid": 120094,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 9008,
+      "Seedid": 120094,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 10001,
+      "Seedid": 30259,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 10002,
+      "Seedid": 30259,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 10003,
+      "Seedid": 30259,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 10004,
+      "Seedid": 30259,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 10005,
+      "Seedid": 30259,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 10006,
+      "Seedid": 30259,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 10007,
+      "Seedid": 30259,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 10008,
+      "Seedid": 30259,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 11001,
+      "Seedid": 120108,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 11002,
+      "Seedid": 120108,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 11003,
+      "Seedid": 120108,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 11004,
+      "Seedid": 120108,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 11005,
+      "Seedid": 120108,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 11006,
+      "Seedid": 120108,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 11007,
+      "Seedid": 120108,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 11008,
+      "Seedid": 120108,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 12001,
+      "Seedid": 120122,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 12002,
+      "Seedid": 120122,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 12003,
+      "Seedid": 120122,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 12004,
+      "Seedid": 120122,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 12005,
+      "Seedid": 120122,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 12006,
+      "Seedid": 120122,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 12007,
+      "Seedid": 120122,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 12008,
+      "Seedid": 120122,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 13001,
+      "Seedid": 120136,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 13002,
+      "Seedid": 120136,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 13003,
+      "Seedid": 120136,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 13004,
+      "Seedid": 120136,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 13005,
+      "Seedid": 120136,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 13006,
+      "Seedid": 120136,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 13007,
+      "Seedid": 120136,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 13008,
+      "Seedid": 120136,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 14001,
+      "Seedid": 120150,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 14002,
+      "Seedid": 120150,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 14003,
+      "Seedid": 120150,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 14004,
+      "Seedid": 120150,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 14005,
+      "Seedid": 120150,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 14006,
+      "Seedid": 120150,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 14007,
+      "Seedid": 120150,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 14008,
+      "Seedid": 120150,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 15001,
+      "Seedid": 120164,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 15002,
+      "Seedid": 120164,
+      "Rankpointbar": 950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 15003,
+      "Seedid": 120164,
+      "Rankpointbar": 1000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 15004,
+      "Seedid": 120164,
+      "Rankpointbar": 1020,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 15005,
+      "Seedid": 120164,
+      "Rankpointbar": 1100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 16001,
+      "Seedid": 120178,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 16002,
+      "Seedid": 120178,
+      "Rankpointbar": 950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 16003,
+      "Seedid": 120178,
+      "Rankpointbar": 1000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 16004,
+      "Seedid": 120178,
+      "Rankpointbar": 1020,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 16005,
+      "Seedid": 120178,
+      "Rankpointbar": 1100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    },
+    {
+      "Id": 17001,
+      "Seedid": 120206,
+      "Rankpointbar": 0,
+      "Rank0weight": 100,
+      "Rank1weight": 0,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 17002,
+      "Seedid": 120206,
+      "Rankpointbar": 1000,
+      "Rank0weight": 50,
+      "Rank1weight": 50,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 17003,
+      "Seedid": 120206,
+      "Rankpointbar": 1100,
+      "Rank0weight": 38,
+      "Rank1weight": 60,
+      "Rank2weight": 2,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 17004,
+      "Seedid": 120206,
+      "Rankpointbar": 1950,
+      "Rank0weight": 20,
+      "Rank1weight": 80,
+      "Rank2weight": 0,
+      "Isrank3enable": 0,
+      "Rank3weight": 0
+    },
+    {
+      "Id": 17005,
+      "Seedid": 120206,
+      "Rankpointbar": 2000,
+      "Rank0weight": 0,
+      "Rank1weight": 92,
+      "Rank2weight": 4,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 17006,
+      "Seedid": 120206,
+      "Rankpointbar": 2020,
+      "Rank0weight": 0,
+      "Rank1weight": 88,
+      "Rank2weight": 8,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 17007,
+      "Seedid": 120206,
+      "Rankpointbar": 2040,
+      "Rank0weight": 0,
+      "Rank1weight": 84,
+      "Rank2weight": 12,
+      "Isrank3enable": 1,
+      "Rank3weight": 4
+    },
+    {
+      "Id": 17008,
+      "Seedid": 120206,
+      "Rankpointbar": 2100,
+      "Rank0weight": 0,
+      "Rank1weight": 77,
+      "Rank2weight": 15,
+      "Isrank3enable": 1,
+      "Rank3weight": 8
+    }
+  ]
+}

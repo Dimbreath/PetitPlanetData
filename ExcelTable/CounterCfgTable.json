@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Remark": "寄售箱总卖出数量",
+      "Refreshid": 0,
+      "Value": 0,
+      "Model": 2
+    },
+    {
+      "Id": 2,
+      "Remark": "寄售箱今日购买数量",
+      "Refreshid": 1,
+      "Value": 0,
+      "Model": 1
+    }
+  ]
+}

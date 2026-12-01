@@ -1,0 +1,636 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_QUANTITY",
+      "Paramstr": "1",
+      "Gradtype": "PERTIME",
+      "Thresh": 0,
+      "Adjustment": 2,
+      "Furniturefilterlist": [
+        2086
+      ],
+      "Max": 300,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": -913356227
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443655
+      },
+      "Sortgroupid": 1,
+      "Scoreweight": 20,
+      "Feedbackpriority": 11,
+      "Lvtransform": 10
+    },
+    {
+      "Id": 2,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SIMILARITY",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 2,
+      "Scoreweight": 20,
+      "Feedbackpriority": 2,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 3,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SIMILARITY",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 5,
+      "Adjustment": -20,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443653
+      },
+      "Sortgroupid": 2,
+      "Scoreweight": 20,
+      "Feedbackpriority": 1,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 4,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SIMILARITY",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 8,
+      "Adjustment": -40,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443652
+      },
+      "Sortgroupid": 2,
+      "Scoreweight": 20,
+      "Feedbackpriority": 0,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 5,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_DIVERSITY",
+      "Paramstr": "4,3",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 85,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443651
+      },
+      "Sortgroupid": 3,
+      "Scoreweight": 20,
+      "Feedbackpriority": 3,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 6,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_DIVERSITY",
+      "Paramstr": "4,3",
+      "Gradtype": "ONCE",
+      "Thresh": 3,
+      "Adjustment": 20,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": -913356222
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443650
+      },
+      "Sortgroupid": 3,
+      "Scoreweight": 20,
+      "Feedbackpriority": 14,
+      "Lvtransform": 11
+    },
+    {
+      "Id": 7,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_DIVERSITY",
+      "Paramstr": "4,3",
+      "Gradtype": "ONCE",
+      "Thresh": 5,
+      "Adjustment": 40,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": -913356221
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443649
+      },
+      "Sortgroupid": 3,
+      "Scoreweight": 20,
+      "Feedbackpriority": 23,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 8,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_DIVERSITY",
+      "Paramstr": "4,3",
+      "Gradtype": "ONCE",
+      "Thresh": 7,
+      "Adjustment": 85,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": -913356220
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 3,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 31
+    },
+    {
+      "Id": 9,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_COLOR",
+      "Paramstr": "颜色",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 120,
+      "Gradegroupid": 1,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": -1206443647
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 4,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 10,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_COLOR",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 4,
+      "Adjustment": 30,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728083
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952407
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 14,
+      "Lvtransform": 10
+    },
+    {
+      "Id": 11,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_COLOR",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 8,
+      "Adjustment": 60,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728084
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952408
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 24,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 12,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_COLOR",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 15,
+      "Adjustment": 120,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728085
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 30
+    },
+    {
+      "Id": 13,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_STYLE",
+      "Paramstr": "艺术风格",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 120,
+      "Gradegroupid": 1,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 4,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 14,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_STYLE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 4,
+      "Adjustment": 30,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728087
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952411
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 14,
+      "Lvtransform": 10
+    },
+    {
+      "Id": 15,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_STYLE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 8,
+      "Adjustment": 60,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728088
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952412
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 24,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 16,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_STYLE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 15,
+      "Adjustment": 120,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728089
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 30
+    },
+    {
+      "Id": 17,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_TEXTURE",
+      "Paramstr": "材质",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 120,
+      "Gradegroupid": 1,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952414
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 4,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 18,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_TEXTURE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 4,
+      "Adjustment": 30,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728091
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952415
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 14,
+      "Lvtransform": 10
+    },
+    {
+      "Id": 19,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_TEXTURE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 8,
+      "Adjustment": 60,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728092
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952416
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 24,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 20,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_TEXTURE",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 15,
+      "Adjustment": 120,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728114
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 4,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 30
+    },
+    {
+      "Id": 21,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_RARITY",
+      "Paramstr": "0:1,1:2,2:4",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 70,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952439
+      },
+      "Sortgroupid": 6,
+      "Scoreweight": 20,
+      "Feedbackpriority": 4,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 22,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_RARITY",
+      "Paramstr": "0:1,1:2,2:4",
+      "Gradtype": "ONCE",
+      "Thresh": 10,
+      "Adjustment": 30,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728116
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952440
+      },
+      "Sortgroupid": 6,
+      "Scoreweight": 20,
+      "Feedbackpriority": 26,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 23,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_RARITY",
+      "Paramstr": "0:1,1:2,2:4",
+      "Gradtype": "ONCE",
+      "Thresh": 25,
+      "Adjustment": 70,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728117
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 6,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 28
+    },
+    {
+      "Id": 24,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_DECORATION",
+      "Paramstr": "装饰物",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 30,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952442
+      },
+      "Sortgroupid": 5,
+      "Scoreweight": 20,
+      "Feedbackpriority": 4,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 25,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_DECORATION",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 4,
+      "Adjustment": 15,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728119
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952443
+      },
+      "Sortgroupid": 5,
+      "Scoreweight": 20,
+      "Feedbackpriority": 25,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 26,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_DECORATION",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 8,
+      "Adjustment": 30,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728120
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 5,
+      "Scoreweight": 20,
+      "Feedbackpriority": 34,
+      "Lvtransform": 29
+    },
+    {
+      "Id": 27,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_SAME",
+      "Paramstr": "1",
+      "Gradtype": "ONCE",
+      "Thresh": 0,
+      "Adjustment": 0,
+      "Furniturefilterlist": [],
+      "Max": 80,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952445
+      },
+      "Sortgroupid": 7,
+      "Scoreweight": 20,
+      "Feedbackpriority": 7,
+      "Lvtransform": 0
+    },
+    {
+      "Id": 28,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_SAME",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 3,
+      "Adjustment": 20,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728122
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952446
+      },
+      "Sortgroupid": 7,
+      "Scoreweight": 20,
+      "Feedbackpriority": 17,
+      "Lvtransform": 20
+    },
+    {
+      "Id": 29,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_SAME",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 6,
+      "Adjustment": 50,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728123
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 1254952447
+      },
+      "Sortgroupid": 7,
+      "Scoreweight": 20,
+      "Feedbackpriority": 27,
+      "Lvtransform": 29
+    },
+    {
+      "Id": 30,
+      "Gradeindex": "PLAYER_HOME_SCORE_CRITERIA_SET_SAME",
+      "Paramstr": null,
+      "Gradtype": "ONCE",
+      "Thresh": 9,
+      "Adjustment": 80,
+      "Furniturefilterlist": [],
+      "Max": 0,
+      "Gradegroupid": 0,
+      "TextidPositivefeedback": {
+        "A558629AC86B2EC8": 1750728145
+      },
+      "TextidNegativefeedback": {
+        "A558629AC86B2EC8": 0
+      },
+      "Sortgroupid": 7,
+      "Scoreweight": 20,
+      "Feedbackpriority": 37,
+      "Lvtransform": 29
+    }
+  ]
+}

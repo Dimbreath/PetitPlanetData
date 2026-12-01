@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spaceexpressrefreshtime": 1,
+      "Maxordernum": 0,
+      "Cancelcooldownseconds": 300,
+      "Outtimepercent": 50,
+      "Cantdeliverpercent": 0,
+      "Clothing": "60643,61361",
+      "Openstatetime": 2
+    }
+  ]
+}

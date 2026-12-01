@@ -1,0 +1,178 @@
+{
+  "Rows": [
+    {
+      "Bouncyeffecttype": 1,
+      "Applicationscenario": 1,
+      "Assetid": 101,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Plate_Walk.asset"
+    },
+    {
+      "Bouncyeffecttype": 1,
+      "Applicationscenario": 2,
+      "Assetid": 102,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Plate_Run.asset"
+    },
+    {
+      "Bouncyeffecttype": 1,
+      "Applicationscenario": 3,
+      "Assetid": 103,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Plate_Sprint.asset"
+    },
+    {
+      "Bouncyeffecttype": 2,
+      "Applicationscenario": 1,
+      "Assetid": 201,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Bowl_Walk.asset"
+    },
+    {
+      "Bouncyeffecttype": 2,
+      "Applicationscenario": 2,
+      "Assetid": 202,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Bowl_Run.asset"
+    },
+    {
+      "Bouncyeffecttype": 2,
+      "Applicationscenario": 3,
+      "Assetid": 203,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Dish_Bowl_Sprint.asset"
+    },
+    {
+      "Bouncyeffecttype": 3,
+      "Applicationscenario": 6,
+      "Assetid": 306,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Fish_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 4,
+      "Applicationscenario": 6,
+      "Assetid": 406,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Flower_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 5,
+      "Applicationscenario": 5,
+      "Assetid": 505,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Fruit_HoldShow.asset"
+    },
+    {
+      "Bouncyeffecttype": 5,
+      "Applicationscenario": 6,
+      "Assetid": 506,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Fruit_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 5,
+      "Applicationscenario": 7,
+      "Assetid": 507,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Fruit_Treefall.asset"
+    },
+    {
+      "Bouncyeffecttype": 6,
+      "Applicationscenario": 5,
+      "Assetid": 605,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Grain_HoldShow.asset"
+    },
+    {
+      "Bouncyeffecttype": 6,
+      "Applicationscenario": 6,
+      "Assetid": 606,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Grain_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 7,
+      "Applicationscenario": 6,
+      "Assetid": 706,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_RiverSeafood_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 8,
+      "Applicationscenario": 6,
+      "Assetid": 806,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Seafood_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 9,
+      "Applicationscenario": 5,
+      "Assetid": 905,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Vegetable_HoldShow.asset"
+    },
+    {
+      "Bouncyeffecttype": 9,
+      "Applicationscenario": 6,
+      "Assetid": 906,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Vegetable_CookFall.asset"
+    },
+    {
+      "Bouncyeffecttype": 10,
+      "Applicationscenario": 1,
+      "Assetid": 1001,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Stew_Walk.asset"
+    },
+    {
+      "Bouncyeffecttype": 10,
+      "Applicationscenario": 2,
+      "Assetid": 1002,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Stew_Run.asset"
+    },
+    {
+      "Bouncyeffecttype": 10,
+      "Applicationscenario": 3,
+      "Assetid": 1003,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Stew_Sprint.asset"
+    },
+    {
+      "Bouncyeffecttype": 10,
+      "Applicationscenario": 4,
+      "Assetid": 1004,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Stew_ShowOff.asset"
+    },
+    {
+      "Bouncyeffecttype": 11,
+      "Applicationscenario": 1,
+      "Assetid": 2001,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_BBQ_Walk.asset"
+    },
+    {
+      "Bouncyeffecttype": 11,
+      "Applicationscenario": 2,
+      "Assetid": 2002,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_BBQ_Run.asset"
+    },
+    {
+      "Bouncyeffecttype": 11,
+      "Applicationscenario": 3,
+      "Assetid": 2003,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_BBQ_Sprint.asset"
+    },
+    {
+      "Bouncyeffecttype": 11,
+      "Applicationscenario": 4,
+      "Assetid": 2004,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_BBQ_ShowOff.asset"
+    },
+    {
+      "Bouncyeffecttype": 12,
+      "Applicationscenario": 1,
+      "Assetid": 3001,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Staple_Walk.asset"
+    },
+    {
+      "Bouncyeffecttype": 12,
+      "Applicationscenario": 2,
+      "Assetid": 3002,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Staple_Run.asset"
+    },
+    {
+      "Bouncyeffecttype": 12,
+      "Applicationscenario": 3,
+      "Assetid": 3003,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Staple_Sprint.asset"
+    },
+    {
+      "Bouncyeffecttype": 12,
+      "Applicationscenario": 4,
+      "Assetid": 3004,
+      "Assetpath": "Entity/Furniture/Data/ItemShake/QBounce_Ingredient_Kingdish_Staple_ShowOff.asset"
+    }
+  ]
+}

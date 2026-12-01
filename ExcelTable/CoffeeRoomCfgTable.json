@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Room": "COFFEE_ROOM_TYPE_PUBLIC",
+      "Sceneid": 10027
+    },
+    {
+      "Id": 2,
+      "Room": "COFFEE_ROOM_TYPE_PRIVATE",
+      "Sceneid": 10029
+    }
+  ]
+}

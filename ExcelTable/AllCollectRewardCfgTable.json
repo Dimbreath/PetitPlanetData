@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Allcollectrewardpoolid": 1173,
+      "Rewardid": 1522,
+      "Rewardtype": 1,
+      "Advvideoid": 11001,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1901166516
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 1403634081
+      }
+    },
+    {
+      "Allcollectrewardpoolid": 1173,
+      "Rewardid": 111584,
+      "Rewardtype": 1,
+      "Advvideoid": 11002,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1656201872
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 268901693
+      }
+    },
+    {
+      "Allcollectrewardpoolid": 1173,
+      "Rewardid": 200002,
+      "Rewardtype": 1,
+      "Advvideoid": 11004,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1683872656
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 296572477
+      }
+    },
+    {
+      "Allcollectrewardpoolid": 20026,
+      "Rewardid": 160012,
+      "Rewardtype": 1,
+      "Advvideoid": 11037,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 55943842
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": -688747
+      }
+    },
+    {
+      "Allcollectrewardpoolid": 20027,
+      "Rewardid": 160013,
+      "Rewardtype": 1,
+      "Advvideoid": 11038,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1798754178
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 1742121589
+      }
+    }
+  ]
+}

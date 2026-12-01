@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Decalsetid": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1935390963
+      },
+      "Unlocked": 1,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_Yezhongsiji.png"
+    },
+    {
+      "Decalsetid": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1935390962
+      },
+      "Unlocked": 0,
+      "Unlockbyitemid": 145004,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feixingqiheji.png"
+    },
+    {
+      "Decalsetid": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1935390961
+      },
+      "Unlocked": 0,
+      "Unlockbyitemid": 145005,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvyinchang.png"
+    },
+    {
+      "Decalsetid": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1935390960
+      },
+      "Unlocked": 0,
+      "Unlockbyitemid": 145007,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_luoxueshi.png"
+    }
+  ]
+}

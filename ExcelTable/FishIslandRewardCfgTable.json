@@ -1,0 +1,94 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Rank": 1,
+      "Name": "普通",
+      "Scoretype": 1,
+      "Scorelevel": 0,
+      "Award": 1146,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Money_b"
+    },
+    {
+      "Id": 2,
+      "Rank": 2,
+      "Name": "丰收",
+      "Scoretype": 1,
+      "Scorelevel": 30,
+      "Award": 1147,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Money_b"
+    },
+    {
+      "Id": 3,
+      "Rank": 3,
+      "Name": "大丰收！",
+      "Scoretype": 1,
+      "Scorelevel": 45,
+      "Award": 1148,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Money_b"
+    },
+    {
+      "Id": 4,
+      "Rank": 4,
+      "Name": "满满！",
+      "Scoretype": 1,
+      "Scorelevel": 60,
+      "Award": 1149,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Money_b"
+    },
+    {
+      "Id": 5,
+      "Rank": 5,
+      "Name": "爆护！",
+      "Scoretype": 1,
+      "Scorelevel": 80,
+      "Award": 1150,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Money_b"
+    },
+    {
+      "Id": 7,
+      "Rank": 1,
+      "Name": "普通",
+      "Scoretype": 2,
+      "Scorelevel": 0,
+      "Award": 1151,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Box_b"
+    },
+    {
+      "Id": 8,
+      "Rank": 2,
+      "Name": "丰收",
+      "Scoretype": 2,
+      "Scorelevel": 10,
+      "Award": 1151,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Box_b"
+    },
+    {
+      "Id": 9,
+      "Rank": 3,
+      "Name": "大丰收！",
+      "Scoretype": 2,
+      "Scorelevel": 15,
+      "Award": 1151,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Box_b"
+    },
+    {
+      "Id": 10,
+      "Rank": 4,
+      "Name": "满满！",
+      "Scoretype": 2,
+      "Scorelevel": 20,
+      "Award": 1151,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Box_b"
+    },
+    {
+      "Id": 11,
+      "Rank": 5,
+      "Name": "爆护！",
+      "Scoretype": 2,
+      "Scorelevel": 25,
+      "Award": 1151,
+      "Awardicon": "UISprite/Load/Item/Temporary_WorkIsland_Box_b"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Id": 21500,
+      "Toolitemid": 20001,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21500_P_tools_9802chanziskin01"
+    },
+    {
+      "Id": 21501,
+      "Toolitemid": 20003,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21501_P_tools_9803diaoganskin01"
+    },
+    {
+      "Id": 21502,
+      "Toolitemid": 20004,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21502_P_tools_9804ganhaiqianskin01"
+    },
+    {
+      "Id": 21503,
+      "Toolitemid": 20005,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21503_P_tools_9805buchongwangskin01"
+    },
+    {
+      "Id": 21504,
+      "Toolitemid": 20014,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21504_P_tools_9806sashuitongskin01"
+    },
+    {
+      "Id": 21505,
+      "Toolitemid": 20005,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21505_P_tools_9805xingyebuchongwang"
+    },
+    {
+      "Id": 21506,
+      "Toolitemid": 20001,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/21506_P_tools_9802xingyechanzi"
+    },
+    {
+      "Id": 61386,
+      "Toolitemid": 20006,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/61386_P_tools_9801huijinggaofu"
+    },
+    {
+      "Id": 61445,
+      "Toolitemid": 20014,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/61445_P_tools_9806huatiansashuitong"
+    },
+    {
+      "Id": 61449,
+      "Toolitemid": 20006,
+      "Skinid": 0,
+      "Assetpath": "Entity/Character/Player/98_Tools/61449_P_tools_9801huatiangaofu"
+    }
+  ]
+}

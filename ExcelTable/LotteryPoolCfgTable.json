@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Lotteryid": 1,
+      "Groupid": 1,
+      "Openparam": "1011,0",
+      "Costidcountlist": "200002:150",
+      "Randompoolid": 90000
+    },
+    {
+      "Id": 2,
+      "Lotteryid": 1,
+      "Groupid": 1,
+      "Openparam": "1011,4",
+      "Costidcountlist": "200002:450",
+      "Randompoolid": 90001
+    },
+    {
+      "Id": 3,
+      "Lotteryid": 1,
+      "Groupid": 1,
+      "Openparam": "1011,6",
+      "Costidcountlist": "200002:450",
+      "Randompoolid": 90002
+    }
+  ]
+}

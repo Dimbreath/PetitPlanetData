@@ -1,0 +1,100 @@
+{
+  "Rows": [
+    {
+      "Recipeid": 1150165,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150238 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150007,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagItemChange\": { \"reasonList\": [ 28 ], \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150007 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150042,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150042 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150046,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150046 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150056,
+      "Maxproduce": 5,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031058 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150164,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150164 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150166,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 150361 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150274,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049128 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11150300,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 13076 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152023,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 1000127 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152024,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 1000137 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152027,
+      "Maxproduce": 4,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 1000216 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152028,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 1000217 } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152029,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 152029 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152030,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"bagHaveItemExtension\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 152030 ] } } ] } } } } ] } }",
+      "Bistop": true
+    },
+    {
+      "Recipeid": 11152031,
+      "Maxproduce": 1,
+      "Destroycondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 1000070 } } } ] } }",
+      "Bistop": true
+    }
+  ]
+}

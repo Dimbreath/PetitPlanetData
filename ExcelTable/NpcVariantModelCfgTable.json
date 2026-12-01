@@ -1,0 +1,88 @@
+{
+  "Rows": [
+    {
+      "Order": 1,
+      "Id": 80012,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80012_Baked/NPC_80012Nimiao_Stand"
+    },
+    {
+      "Order": 2,
+      "Id": 80012,
+      "Variantmodelid": 2,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80012_Baked/NPC_80012_Test"
+    },
+    {
+      "Order": 3,
+      "Id": 78012,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_78012_Baked/NPC_78012_Test"
+    },
+    {
+      "Order": 4,
+      "Id": 78011,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_78011_Baked/NPC_78011Matteo_BathrobeNew"
+    },
+    {
+      "Order": 5,
+      "Id": 80001,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80001_Baked/NPC_80001Alai_Lop"
+    },
+    {
+      "Order": 6,
+      "Id": 80002,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80002_Baked/NPC_80002Xiwei_Stand"
+    },
+    {
+      "Order": 7,
+      "Id": 80003,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80003_Baked/NPC_80003Guduomansuo_Lop"
+    },
+    {
+      "Order": 8,
+      "Id": 80006,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80006_Baked/NPC_80006Feile_Stand"
+    },
+    {
+      "Order": 9,
+      "Id": 80008,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80008_Baked/NPC_80008Ruifu_Stand"
+    },
+    {
+      "Order": 10,
+      "Id": 80010,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80010_Baked/NPC_80010Suisui_Stand"
+    },
+    {
+      "Order": 11,
+      "Id": 80011,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_80011_Baked/NPC_80011XIxi_Lop"
+    },
+    {
+      "Order": 12,
+      "Id": 79005,
+      "Variantmodelid": 1,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_79005_Baked/NPC_79005Mile_Lop"
+    },
+    {
+      "Order": 13,
+      "Id": 78011,
+      "Variantmodelid": 2,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_78011_Baked/NPC_78011Matteo_Lop"
+    },
+    {
+      "Order": 14,
+      "Id": 78012,
+      "Variantmodelid": 2,
+      "Variantmodelasset": "Avatar/NPC2/BakedRabbit/NPC_78012_Baked/NPC_78012Maxwell_Loop"
+    }
+  ]
+}

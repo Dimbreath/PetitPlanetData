@@ -1,0 +1,15 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Openduration": [
+        0,
+        1440,
+        4320,
+        10080
+      ],
+      "Resetintervaldays": 7,
+      "Dailywronginputlimit": 20
+    }
+  ]
+}

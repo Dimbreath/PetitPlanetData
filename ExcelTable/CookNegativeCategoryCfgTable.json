@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Id": 2040001,
+      "Proficiencyprobstr": "1:800,2:500,3:200,4:0",
+      "Cookwaretype": 2
+    },
+    {
+      "Id": 2040003,
+      "Proficiencyprobstr": "1:800,2:500,3:200,4:0",
+      "Cookwaretype": 5
+    },
+    {
+      "Id": 2040004,
+      "Proficiencyprobstr": "1:800,2:500,3:200,4:0",
+      "Cookwaretype": 4
+    }
+  ]
+}

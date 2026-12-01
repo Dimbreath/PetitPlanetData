@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Eventid": 1,
+      "Lanternid": 150183,
+      "Activitytime": 80004,
+      "Maxact": 300,
+      "Winact": 50,
+      "Loseact": 30,
+      "Stageaact": 100,
+      "Stageagift": 0,
+      "Stagebact": 200,
+      "Stagebgift": 0,
+      "Stagecact": 300,
+      "Stagecgift": 0,
+      "Stagecgiftpng": "UISprite/Load/BigPic/Springfestival/DAUReward_PlayerLantern"
+    }
+  ]
+}

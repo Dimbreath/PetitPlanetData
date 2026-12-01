@@ -1,0 +1,400 @@
+{
+  "Rows": [
+    {
+      "Functionid": 701,
+      "Desc": "河鱼小鱼",
+      "Component": "CommonTemplate_Fish1.json",
+      "Assetpath": "Entity/Creature/3_Fish/Cre_3fish_smallshadow",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 702,
+      "Desc": "河鱼中鱼",
+      "Component": "CommonTemplate_Fish2.json",
+      "Assetpath": "Entity/Creature/3_Fish/Cre_3fish_mediumshadow",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 703,
+      "Desc": "河鱼大鱼",
+      "Component": "CommonTemplate_Fish3.json",
+      "Assetpath": "Entity/Creature/3_Fish/Cre_3fish_bigshadow",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6601,
+      "Desc": "中难度树干甲虫",
+      "Component": "Creature/CommonTemplate_TreeBeetleLv1.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6602,
+      "Desc": "低难度蝴蝶",
+      "Component": "Creature/CommonTemplate_ButterFlyLv1.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6603,
+      "Desc": "地面甲虫",
+      "Component": "Creature/CommonTemplate_Insect_Grounded.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6604,
+      "Desc": "蜣螂",
+      "Component": "Creature/CommonTemplate_Insect_Dungbeetle.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6605,
+      "Desc": "作物害虫",
+      "Component": "Creature/CommonTemplate_Insect_Pest_Common.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6606,
+      "Desc": "灌木上的甲虫",
+      "Component": "Creature/CommonTemplate_BushBeetle.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6607,
+      "Desc": "蜻蜓",
+      "Component": "Creature/CommonTemplate_Dragonfly.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6608,
+      "Desc": "螳螂",
+      "Component": "Creature/CommonTemplate_Mantis.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6609,
+      "Desc": "高难度树干甲虫",
+      "Component": "Creature/CommonTemplate_TreeBeetleLv2.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6610,
+      "Desc": "中难度蝴蝶",
+      "Component": "Creature/CommonTemplate_ButterFlyLv2.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 6611,
+      "Desc": "趋光飞蛾",
+      "Component": "Creature/CommonTemplate_FireFly.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 10102,
+      "Desc": "昆虫的掉落",
+      "Component": "CommonTemplate_DropItem.json",
+      "Assetpath": null,
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 12000,
+      "Desc": "烹饪菜谱",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/6_DIYCard/108_Item_6DIYCard_pengren.prefab",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101001,
+      "Desc": "DIY卡片的掉落（套组1）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101101,
+      "Desc": "DIY卡片的掉落（套组101）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101102,
+      "Desc": "DIY卡片的掉落（套组102）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101103,
+      "Desc": "DIY卡片的掉落（套组103）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101104,
+      "Desc": "DIY卡片的掉落（套组104）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101105,
+      "Desc": "DIY卡片的掉落（套组105）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101106,
+      "Desc": "DIY卡片的掉落（套组106）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101107,
+      "Desc": "DIY卡片的掉落（套组107）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101108,
+      "Desc": "DIY卡片的掉落（套组108）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101109,
+      "Desc": "DIY卡片的掉落（套组109）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101110,
+      "Desc": "DIY卡片的掉落（套组110）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101111,
+      "Desc": "DIY卡片的掉落（套组111）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101112,
+      "Desc": "DIY卡片的掉落（套组112）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 101113,
+      "Desc": "DIY卡片的掉落（套组113）",
+      "Component": "CommonTemplate_DIYBook.json",
+      "Assetpath": "Entity/Item/99_Prop/Item_99Prop_chuangxiangka",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111001,
+      "Desc": "展示用的DIY卡片（套组1）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111101,
+      "Desc": "展示用的DIY卡片（套组101）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111102,
+      "Desc": "展示用的DIY卡片（套组102）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111103,
+      "Desc": "展示用的DIY卡片（套组103）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111104,
+      "Desc": "展示用的DIY卡片（套组104）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111105,
+      "Desc": "展示用的DIY卡片（套组105）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111106,
+      "Desc": "展示用的DIY卡片（套组106）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111107,
+      "Desc": "展示用的DIY卡片（套组107）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111108,
+      "Desc": "展示用的DIY卡片（套组108）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111109,
+      "Desc": "展示用的DIY卡片（套组109）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111110,
+      "Desc": "展示用的DIY卡片（套组110）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111111,
+      "Desc": "展示用的DIY卡片（套组111）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111112,
+      "Desc": "展示用的DIY卡片（套组112）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    },
+    {
+      "Functionid": 111113,
+      "Desc": "展示用的DIY卡片（套组113）",
+      "Component": "CommonTemplate_DIYBook_Show.json",
+      "Assetpath": "Entity/Item/6_DIYCard/001_Item_6DIYCard_anju_111",
+      "Objecttype": 0,
+      "Sizex": 0,
+      "Sizez": 0
+    }
+  ]
+}

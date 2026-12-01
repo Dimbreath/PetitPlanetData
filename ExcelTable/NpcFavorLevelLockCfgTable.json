@@ -1,0 +1,1830 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 11 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050350
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425986
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803641
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055070003
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2046054 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050344
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425980
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803635
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069997
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2046047 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050345
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425981
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803636
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069998
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2046033 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050346
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425982
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803637
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069999
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2046023 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050347
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425983
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803638
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055070000
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2046006 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050348
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425984
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803639
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055070001
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 11,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2044003 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616050349
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425985
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168803640
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055070002
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031099 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049383
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425019
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802674
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069036
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031060 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049384
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425020
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802675
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069037
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031046 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049385
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425021
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802676
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069038
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2024009 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049388
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425024
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802679
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069041
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 12 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049389
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425025
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802680
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069042
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031033 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049386
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425022
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802677
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069039
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 12,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2031017 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": -1616049387
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": -1460425023
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": -168802678
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -1055069040
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2006003 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751457943
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982616387
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986141388
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312307886
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1005,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1005 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751457942
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982616386
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986141387
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312307887
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2035005 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460826
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619270
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144271
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312305003
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1008 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460825
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619269
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144270
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312305004
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2042017 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460827
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619271
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144272
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312305002
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2042035 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460828
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619272
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144273
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312305001
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2042041 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460829
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619273
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144274
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312305000
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2042060 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460830
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619274
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144275
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304999
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1008,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2042071 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751460831
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982619275
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986144276
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304998
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2020047 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461788
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620232
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145233
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304041
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 2,
+      "Playerarea": 2,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2010003 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461787
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620231
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145232
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304042
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 1,
+      "Playerarea": 2,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1009 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461786
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620230
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145231
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304043
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 2,
+      "Playerarea": 1,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 10077 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461787
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620231
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145232
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304042
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 1,
+      "Playerarea": 1,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 10052 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304043
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 1,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2020048 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461789
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620233
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145234
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304040
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2020049 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461790
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620234
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145235
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304039
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2020051 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461791
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620235
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145236
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304038
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1009,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2020052 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751461792
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982620236
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986145237
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312304037
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2003072 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482933
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641377
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166378
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282896
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2003028 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482934
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641378
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166379
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282895
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2003069 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482930
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641374
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166375
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282899
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4223 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482929
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641373
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166374
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282900
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 1,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 4266 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282901
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 1,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2003070 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482931
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641375
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166376
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282898
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1010,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2003071 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751482932
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982641376
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986166377
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312282897
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1011 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483889
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642333
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167334
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281940
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2041013 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483891
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642335
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167336
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281938
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2026003 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483890
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642334
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167335
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281939
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2041098 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483895
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642339
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167340
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281934
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2041082 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483894
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642338
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167339
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281935
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2041059 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483893
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642337
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167338
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281936
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1011,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2041031 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751483892
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982642336
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986167337
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312281937
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2032050 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485817
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644261
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169262
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280012
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 1,
+      "Playerarea": 1,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1013 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485811
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644255
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169256
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280018
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2032034 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485816
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644260
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169261
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280013
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 2,
+      "Playerarea": 1,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2009006 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485812
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644256
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169257
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280017
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 1,
+      "Playerarea": 2,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 12005 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280018
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 1,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 2,
+      "Playerarea": 2,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 12017 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485812
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644256
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169257
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280017
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2032006 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485813
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644257
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169258
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280016
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2032015 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485814
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644258
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169259
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280015
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1013,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2032026 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751485815
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982644259
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986169260
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312280014
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2040062 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487738
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646182
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171183
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278091
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2040047 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487737
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646181
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171182
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278092
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2040032 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487736
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646180
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171181
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278093
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2040075 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487739
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646183
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171184
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278090
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2033007 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487734
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646178
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171179
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278095
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1015 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487733
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646177
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171178
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278096
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1015,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2040015 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751487735
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982646179
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986171180
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312278094
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1017 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489655
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648099
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173100
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276174
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2034008 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489656
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648100
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173101
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276173
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2043119 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489657
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648101
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173102
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276172
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2043120 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489658
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648102
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173103
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276171
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2043122 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489660
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648104
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173105
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276169
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2043121 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489659
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648103
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173104
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276170
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1017,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2043123 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751489661
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982648105
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986173106
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312276168
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2047049 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490621
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649065
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174066
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275208
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1018 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490616
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649060
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174061
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275213
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2045011 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490617
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649061
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174062
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275212
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2047002 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490618
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649062
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174063
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275211
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2047016 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490619
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649063
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174064
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275210
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2047035 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490620
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649064
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174065
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275209
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1018,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2047076 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751490622
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982649066
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986174067
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312275207
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 7,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049142 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491583
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650027
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175028
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274246
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 5,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049071 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491581
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650025
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175026
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274248
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 4,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049070 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491580
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650024
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175025
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274249
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 3,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049069 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491579
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650023
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175024
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274250
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 2,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2048004 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491578
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650022
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175023
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274251
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 1,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"thresh\": 1, \"npcStateCount\": { \"npcCfgIdList\": [ 1019 ], \"watchingNpcStateList\": [ \"NPC_STATE_IS_FINISH_SECOND_ENCOUNTER\" ] } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491577
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650021
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175022
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274252
+      },
+      "Memojump": 1,
+      "Faovrlockpopup": 1,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    },
+    {
+      "Npcid": 1019,
+      "Favorlevel": 6,
+      "Playerarea": 0,
+      "Levelupcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"taskStage\": { \"taskId\": 2049072 } } } ] } }",
+      "TextidTalknpclockdes": {
+        "A558629AC86B2EC8": 1751491582
+      },
+      "TextidNpclockdes": {
+        "A558629AC86B2EC8": 982650026
+      },
+      "TextidConditiontitle": {
+        "A558629AC86B2EC8": 986175027
+      },
+      "TextidConditiondes": {
+        "A558629AC86B2EC8": -312274247
+      },
+      "Memojump": 0,
+      "Faovrlockpopup": 0,
+      "Faovrlvuppopup": 0,
+      "Continueaddfavor": 0
+    }
+  ]
+}

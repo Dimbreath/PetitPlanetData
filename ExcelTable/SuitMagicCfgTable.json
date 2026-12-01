@@ -1,0 +1,92 @@
+{
+  "Rows": [
+    {
+      "Id": 433,
+      "TextidName": {
+        "A558629AC86B2EC8": -727026149
+      },
+      "Icon": "UI/Common/Sprite/CommonNormal/Img_Common_ClothSpecialEffects",
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1550285023
+      },
+      "Video": "ClothingDisplay/ClothingDisplay_433_XunMengXingHe_enc",
+      "Suitmagicdisplayatl": "ATLState_Avatar_Reaction_XunMengXingHe_XunMengXingHe",
+      "Suitmagicdisplay": "60595;60596;60598;60599",
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1486061401
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 191454470
+      },
+      "Magicclothes": [
+        60595
+      ]
+    },
+    {
+      "Id": 434,
+      "TextidName": {
+        "A558629AC86B2EC8": -727026148
+      },
+      "Icon": "UI/Common/Sprite/CommonNormal/Img_Common_ClothSpecialEffects",
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1550285022
+      },
+      "Video": "ClothingDisplay/ClothingDisplay_434_XunMengXingChen_enc",
+      "Suitmagicdisplayatl": "ATLState_Avatar_Reaction_XunMengXingChen_XunMengXingChen",
+      "Suitmagicdisplay": "60681;60682;60684;60685",
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1486061402
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 191454471
+      },
+      "Magicclothes": [
+        60684
+      ]
+    },
+    {
+      "Id": 438,
+      "TextidName": {
+        "A558629AC86B2EC8": -727026144
+      },
+      "Icon": "UI/Common/Sprite/CommonNormal/Img_Common_ClothSpecialEffects",
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1550285018
+      },
+      "Video": "ClothingDisplay/ClothingDisplay_438_HuaYeManBu_enc",
+      "Suitmagicdisplayatl": "ATLState_Avatar_Reaction_HuaYeManBu_HuaYeManBuReaction",
+      "Suitmagicdisplay": null,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1486061406
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 191454475
+      },
+      "Magicclothes": [
+        60743
+      ]
+    },
+    {
+      "Id": 439,
+      "TextidName": {
+        "A558629AC86B2EC8": -727026143
+      },
+      "Icon": "UI/Common/Sprite/CommonNormal/Img_Common_ClothSpecialEffects",
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1550285017
+      },
+      "Video": "ClothingDisplay/ClothingDisplay_439_HuaYeYouYou_enc",
+      "Suitmagicdisplayatl": "ATLState_Avatar_Reaction_HuaYeYouYou_HuaYeYouYouDisplay",
+      "Suitmagicdisplay": null,
+      "TextidVideottitle": {
+        "A558629AC86B2EC8": 1486061407
+      },
+      "TextidVideodesc": {
+        "A558629AC86B2EC8": 191454476
+      },
+      "Magicclothes": [
+        60733
+      ]
+    }
+  ]
+}

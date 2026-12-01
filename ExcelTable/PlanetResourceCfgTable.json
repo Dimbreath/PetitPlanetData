@@ -1,0 +1,81 @@
+{
+  "Rows": [
+    {
+      "Cfgid": 50130,
+      "Attachmentid": 2,
+      "Name": "半圆形菌",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_MoGu/10093_StarFriends_banyuanxingjun/10093_StarFriends_banyuanxingjun",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_MoGu/10094_StarFriends_banyuanxingjun/10094_StarFriends_banyuanxingjun"
+    },
+    {
+      "Cfgid": 50131,
+      "Attachmentid": 2,
+      "Name": "半球形菌",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_MoGu/10093_StarFriends_Banqiuxingjun/10093_StarFriends_Banqiuxingjun",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_MoGu/10094_StarFriends_Banqiuxingjun/10094_StarFriends_Banqiuxingjun"
+    },
+    {
+      "Cfgid": 50132,
+      "Attachmentid": 2,
+      "Name": "扁平形菌",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_MoGu/10093_StarFriends_Bianyuanxingjun/10093_StarFriends_Bianyuanxingjun",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_MoGu/10094_StarFriends_Bianyuanxingjun/10094_StarFriends_Bianyuanxingjun"
+    },
+    {
+      "Cfgid": 50195,
+      "Attachmentid": 3,
+      "Name": "白色百合",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_StarFriends_Baibaihe/10093_StarFriends_Baibaihe",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_StarFriends_Baibaihe/10094_StarFriends_Baibaihe"
+    },
+    {
+      "Cfgid": 50198,
+      "Attachmentid": 3,
+      "Name": "白色雏菊",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_StarFriends_baichuju/10093_StarFriends_baichuju",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_StarFriends_baichuju/10094_StarFriends_baichuju"
+    },
+    {
+      "Cfgid": 50200,
+      "Attachmentid": 3,
+      "Name": "粉色月季",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_StarFriends_Fenyueji/10093_StarFriends_Fenyueji",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_StarFriends_Fenyueji/10094_StarFriends_Fenyueji"
+    },
+    {
+      "Cfgid": 50295,
+      "Attachmentid": 4,
+      "Name": "李树",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_Tree/10093_StarFriends_LiShu/10093_StarFriends_LiShu",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_Tree/10094_StarFriends_LiShu/10094_StarFriends_LiShu"
+    },
+    {
+      "Cfgid": 50349,
+      "Attachmentid": 4,
+      "Name": "芒果树",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_Tree/10093_StarFriends_MangGuoShu/10093_StarFriends_MangGuoShu",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_Tree/10094_StarFriends_MangGuoShu/10094_StarFriends_MangGuoShu"
+    },
+    {
+      "Cfgid": 52003,
+      "Attachmentid": 3,
+      "Name": "黄向日葵株",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_TaFa_Flower_huangxiangrikui/10093_TaFa_Flower_huangxiangrikui",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_TaFa_Flower_huangxiangrikui/10094_TaFa_Flower_huangxiangrikui"
+    },
+    {
+      "Cfgid": 52009,
+      "Attachmentid": 3,
+      "Name": "紫帝王花株",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_TaFa_Flower_diwanghua/10093_TaFa_Flower_diwanghua",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_TaFa_Flower_diwanghua/10094_TaFa_Flower_diwanghua"
+    },
+    {
+      "Cfgid": 52024,
+      "Attachmentid": 3,
+      "Name": "白朱顶红株",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/TeChan_hua/10093_TaFa_Flower_zhudinghongzhu/10093_TaFa_Flower_zhudinghongzhu",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/TeChan_hua/10094_TaFa_Flower_zhudinghongzhu/10094_TaFa_Flower_zhudinghongzhu"
+    }
+  ]
+}

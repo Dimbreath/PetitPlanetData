@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "络米商店-车场景",
+      "Assetpath": "Scene/Map/4_UI/SceneMap_UI_4S"
+    },
+    {
+      "Id": 2,
+      "Name": "络米商店-房屋场景",
+      "Assetpath": "Scene/Map/4_UI/SceneMap_UI_Mitai"
+    }
+  ]
+}

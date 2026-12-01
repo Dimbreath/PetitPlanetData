@@ -1,0 +1,68 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Bptype": "SINGLE_BP_COMMON",
+      "Goodsid": "planetchnbpnormaltiercny6800",
+      "Purchasingitems": "200019:680",
+      "Instantreward": null,
+      "Dailyreward": null
+    },
+    {
+      "Id": 1002,
+      "Bptype": "SINGLE_BP_LUXURY",
+      "Goodsid": "planetchnbpextratiercny9800",
+      "Purchasingitems": "200019:980",
+      "Instantreward": "200008:500",
+      "Dailyreward": "200008:100"
+    },
+    {
+      "Id": 1003,
+      "Bptype": "SINGLE_BP_COMMON_TO_LUXURY",
+      "Goodsid": "planetchnbpupgradetiercny4000",
+      "Purchasingitems": "200019:400",
+      "Instantreward": "200008:500",
+      "Dailyreward": "200008:100"
+    },
+    {
+      "Id": 1004,
+      "Bptype": "DOUBLE_BP_COMMON",
+      "Goodsid": "planetchndbbpnormaltiercny10800",
+      "Purchasingitems": "200019:1080",
+      "Instantreward": null,
+      "Dailyreward": null
+    },
+    {
+      "Id": 1005,
+      "Bptype": "DOUBLE_BP_LUXURY",
+      "Goodsid": "planetchndbbpextratiercny16800",
+      "Purchasingitems": "200019:1680",
+      "Instantreward": null,
+      "Dailyreward": null
+    },
+    {
+      "Id": 1006,
+      "Bptype": "SINGLE_BP_TO_DOUBLE_BP_COMMON",
+      "Goodsid": "planetchndbbpupgradetiercny4000",
+      "Purchasingitems": "200019:400",
+      "Instantreward": null,
+      "Dailyreward": null
+    },
+    {
+      "Id": 1007,
+      "Bptype": "SINGLE_BP_COMMON_TO_DOUBLE_BP_LUXURY",
+      "Goodsid": "planetchndbbpupgradetiercny12000",
+      "Purchasingitems": "200019:1200",
+      "Instantreward": null,
+      "Dailyreward": null
+    },
+    {
+      "Id": 1008,
+      "Bptype": "SINGLE_BP_LUXURY_TO_DOUBLE_BP_LUXURY",
+      "Goodsid": "planetchndbbpupgradetiercny7000",
+      "Purchasingitems": "200019:700",
+      "Instantreward": null,
+      "Dailyreward": null
+    }
+  ]
+}

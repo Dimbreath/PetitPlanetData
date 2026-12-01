@@ -1,0 +1,89 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Text": "堆叠状态",
+      "Para1": null
+    },
+    {
+      "Id": 2,
+      "Text": "在水边",
+      "Para1": null
+    },
+    {
+      "Id": 3,
+      "Text": "面前有圆坑且手持铲子",
+      "Para1": null
+    },
+    {
+      "Id": 4,
+      "Text": "持有当前道具",
+      "Para1": null
+    },
+    {
+      "Id": 5,
+      "Text": "不持有当前道具",
+      "Para1": null
+    },
+    {
+      "Id": 6,
+      "Text": "在室外",
+      "Para1": null
+    },
+    {
+      "Id": 7,
+      "Text": "在室内",
+      "Para1": null
+    },
+    {
+      "Id": 8,
+      "Text": "联机",
+      "Para1": null
+    },
+    {
+      "Id": 9,
+      "Text": "非联机",
+      "Para1": null
+    },
+    {
+      "Id": 10,
+      "Text": "解锁指定功能",
+      "Para1": "12"
+    },
+    {
+      "Id": 11,
+      "Text": "是否可手持",
+      "Para1": null
+    },
+    {
+      "Id": 12,
+      "Text": "在沙滩&赶海区",
+      "Para1": null
+    },
+    {
+      "Id": 13,
+      "Text": "不在素材星",
+      "Para1": null
+    },
+    {
+      "Id": 14,
+      "Text": "面前有种植坑且手持铲子（废弃）",
+      "Para1": null
+    },
+    {
+      "Id": 15,
+      "Text": "可以取出工具",
+      "Para1": null
+    },
+    {
+      "Id": 16,
+      "Text": "食谱已学习",
+      "Para1": null
+    },
+    {
+      "Id": 17,
+      "Text": "食谱未学习",
+      "Para1": null
+    }
+  ]
+}

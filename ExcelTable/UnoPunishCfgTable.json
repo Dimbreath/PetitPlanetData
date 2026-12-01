@@ -1,0 +1,30 @@
+{
+  "Rows": [
+    {
+      "Id": 2,
+      "Function": "Rolling",
+      "Percentage": [
+        10,
+        40,
+        40,
+        10
+      ],
+      "Num": [
+        8,
+        4,
+        2,
+        0
+      ]
+    },
+    {
+      "Id": 3,
+      "Function": "StarWave",
+      "Percentage": [
+        33
+      ],
+      "Num": [
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 12,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1008,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1009,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1010,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1011,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1013,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1017,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1018,
+      "Catchrate": 1
+    },
+    {
+      "Npcid": 1019,
+      "Catchrate": 1
+    }
+  ]
+}

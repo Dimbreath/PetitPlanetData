@@ -1,0 +1,513 @@
+{
+  "Rows": [
+    {
+      "Id": 20001,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1560967724
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 683172274
+      },
+      "Activityruledetail": 23,
+      "Tab": 1,
+      "Priority": 399,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_7DayPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 2,
+      "Rewardlist": null,
+      "Completesign": 1,
+      "Firstshowselect": 1,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80001,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566508850
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713400
+      },
+      "Activityruledetail": 40,
+      "Tab": 1,
+      "Priority": 999,
+      "Listicon": "UISprite/Load/BigPic/Springfestival/Mainactivity_SPringfestivalTog.png",
+      "Uiprefab": "UI/MainActivity_y1/SpringFestival/SpringFestival_MainactivityPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80020,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566508911
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713461
+      },
+      "Activityruledetail": 46,
+      "Tab": 1,
+      "Priority": 999,
+      "Listicon": "UISprite/Load/BigPic/StarEtiquette/Mainactivity_StarEtiquetteTog.png",
+      "Uiprefab": "UI/MainActivity_y1/StarEtiquette/MainActivity_StarEtiquettePanel",
+      "Activitybg": "UISprite/Load/BigPic/StarEtiquette/KV_MainPage.png",
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": "61406,1;61407,1;61408,1;61409,1;61561,1;61410,1;2439,1;2440,1;2441,1;2442,1;2443,1;2444,1;2445,1;2446,1;2447,1;2448,1;2449,1;2450,1;27552,1;2010340,1;70092,1;200010,1",
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": true,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80030,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566508942
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713492
+      },
+      "Activityruledetail": 49,
+      "Tab": 1,
+      "Priority": 998,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity_y1/NewYearSprint/NewYearSprintPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80036,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566508948
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713498
+      },
+      "Activityruledetail": 44,
+      "Tab": 1,
+      "Priority": 998,
+      "Listicon": null,
+      "Uiprefab": "UI/StarringActivity/Prefab/StarringActivityPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80048,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566508981
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713531
+      },
+      "Activityruledetail": 52,
+      "Tab": 1,
+      "Priority": 100,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel",
+      "Activitybg": "UISprite/Load/BigPic/MainActivityCommon/KV_MainActivity_CB4_01.png",
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": "29013,1",
+      "Completesign": 1,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20006
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521793
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": "UI/MainActivity_y1/PeoplePullPeopletBg_S1/MainActivity_PeoplePullPeopletBg"
+    },
+    {
+      "Id": 80051,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509005
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713555
+      },
+      "Activityruledetail": 53,
+      "Tab": 1,
+      "Priority": 50,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity_y1/WinterSignIn/WinterSignInPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 1,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80052,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509006
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713556
+      },
+      "Activityruledetail": 54,
+      "Tab": 2,
+      "Priority": 399,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity_y1/SocialMediaRedirect/MainActivity_SocialMediaRedirect",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80053,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509007
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713557
+      },
+      "Activityruledetail": 56,
+      "Tab": 2,
+      "Priority": 300,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80053",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20007
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521819
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80054,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509008
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713558
+      },
+      "Activityruledetail": 57,
+      "Tab": 2,
+      "Priority": 300,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80054",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20008
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521820
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80055,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509009
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713559
+      },
+      "Activityruledetail": 58,
+      "Tab": 2,
+      "Priority": 400,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80055",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20009
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521821
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80056,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509010
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713560
+      },
+      "Activityruledetail": 59,
+      "Tab": 2,
+      "Priority": 400,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80056",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20010
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521822
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80057,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509011
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713561
+      },
+      "Activityruledetail": 60,
+      "Tab": 2,
+      "Priority": 350,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80057",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20011
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521823
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80058,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509012
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713562
+      },
+      "Activityruledetail": 61,
+      "Tab": 1,
+      "Priority": 40,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80058",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20012
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521824
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80059,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509013
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713563
+      },
+      "Activityruledetail": 62,
+      "Tab": 1,
+      "Priority": 350,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity_y1/OBThanksLetter/MainActivity_OBThanksLetterPanel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 0,
+      "Rewardlist": "61412,1;61413,1;200006,100;90048,1;90010,2;90039,2;2010024,2",
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 80067,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1566509042
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 688713592
+      },
+      "Activityruledetail": 64,
+      "Tab": 2,
+      "Priority": 398,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity/MainActivity_Normal/MainActivity_ItemRewardPanel_80067",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 0,
+      "Newrednote": 1,
+      "Rewardlist": null,
+      "Completesign": 0,
+      "Firstshowselect": 0,
+      "Jumptolist": [
+        20013
+      ],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 1488521854
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    },
+    {
+      "Id": 91001,
+      "TextidActivityname": {
+        "A558629AC86B2EC8": 1567462162
+      },
+      "TextidActivitydesc": {
+        "A558629AC86B2EC8": 689666712
+      },
+      "Activityruledetail": 34,
+      "Tab": 1,
+      "Priority": 398,
+      "Listicon": null,
+      "Uiprefab": "UI/MainActivity_y2/LaunchEvent/progress_reward_panel",
+      "Activitybg": null,
+      "TextidActivitystarttips": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardrednote": 1,
+      "Newrednote": 2,
+      "Rewardlist": null,
+      "Completesign": 1,
+      "Firstshowselect": 0,
+      "Jumptolist": [],
+      "TextidJumptobuttonname": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardlistplus": false,
+      "Backgroundprefab": null
+    }
+  ]
+}

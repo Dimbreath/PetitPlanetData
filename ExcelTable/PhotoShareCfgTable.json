@@ -1,0 +1,274 @@
+{
+  "Rows": [
+    {
+      "Shareid": 1,
+      "Shareplatform": "SINA_WEIBO",
+      "Name": "新浪微博",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Weibo.png",
+      "Datasorting": 5,
+      "Show": true
+    },
+    {
+      "Shareid": 2,
+      "Shareplatform": "QQ_FRIENDS",
+      "Name": "QQ好友",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_QQ.png",
+      "Datasorting": 8,
+      "Show": true
+    },
+    {
+      "Shareid": 3,
+      "Shareplatform": "QQ_ZONE",
+      "Name": "QQ空间",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_QQkongjian.png",
+      "Datasorting": 9,
+      "Show": true
+    },
+    {
+      "Shareid": 4,
+      "Shareplatform": "WECHAT_FRIENDS",
+      "Name": "微信好友",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Weixin.png",
+      "Datasorting": 6,
+      "Show": true
+    },
+    {
+      "Shareid": 5,
+      "Shareplatform": "WECHAT_TIMELINE",
+      "Name": "微信朋友圈",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Pengyouquan.png",
+      "Datasorting": 7,
+      "Show": true
+    },
+    {
+      "Shareid": 6,
+      "Shareplatform": "BILIBILI",
+      "Name": "哔哩哔哩",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Bizhan.png",
+      "Datasorting": 4,
+      "Show": true
+    },
+    {
+      "Shareid": 7,
+      "Shareplatform": "DOUYIN_PUBLISH",
+      "Name": "抖音动态",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "Datasorting": 3,
+      "Show": true
+    },
+    {
+      "Shareid": 8,
+      "Shareplatform": "DOUYIN_IM",
+      "Name": "抖音好友",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 9,
+      "Shareplatform": "XIAOHONGSHU_PUBLISH",
+      "Name": "小红书",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Xiaohongshu.png",
+      "Datasorting": 2,
+      "Show": true
+    },
+    {
+      "Shareid": 10,
+      "Shareplatform": "KUAISHOU_PUBLISH",
+      "Name": "快手发布",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Kuaishou.png",
+      "Datasorting": 10,
+      "Show": true
+    },
+    {
+      "Shareid": 11,
+      "Shareplatform": "KUAISHOU_IM",
+      "Name": "快手好友",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Kuaishou.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 12,
+      "Shareplatform": "HYPERION_INSTANT",
+      "Name": "米游社",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "Datasorting": 1,
+      "Show": false
+    },
+    {
+      "Shareid": 13,
+      "Shareplatform": "HYPERION_FORWARDINSTANT",
+      "Name": "米游社转发动态",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 14,
+      "Shareplatform": "HYPERION_POST",
+      "Name": "米游社帖子",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 15,
+      "Shareplatform": "HYPERION_IMAGE",
+      "Name": "米游社图片",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "Datasorting": 1,
+      "Show": true
+    },
+    {
+      "Shareid": 16,
+      "Shareplatform": "HYPERION_COMMENT",
+      "Name": "米游社评论",
+      "Type": "Domestic",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Miyoushe.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 17,
+      "Shareplatform": "TWITTER",
+      "Name": "X",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_X.png",
+      "Datasorting": 11,
+      "Show": true
+    },
+    {
+      "Shareid": 18,
+      "Shareplatform": "FACEBOOK",
+      "Name": "Facebook",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Facebook.png",
+      "Datasorting": 13,
+      "Show": true
+    },
+    {
+      "Shareid": 19,
+      "Shareplatform": "MESSENGER",
+      "Name": "FacebookMessenger",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Collection.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 20,
+      "Shareplatform": "INSTAGRAM",
+      "Name": "Instagram",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Instagram.png",
+      "Datasorting": 12,
+      "Show": true
+    },
+    {
+      "Shareid": 21,
+      "Shareplatform": "HoYoLAB_POST",
+      "Name": "HoYoLAB帖子",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "Datasorting": 18,
+      "Show": true
+    },
+    {
+      "Shareid": 22,
+      "Shareplatform": "HoYoLAB_IMAGE",
+      "Name": "HoYoLAB图片",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 23,
+      "Shareplatform": "HoYoLAB_COMMENT",
+      "Name": "HoYoLAB评论",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 24,
+      "Shareplatform": "HoYoLAB_TEMPLATE",
+      "Name": "HoYoLAB模版分享",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Hoyolab.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 25,
+      "Shareplatform": "WHATSAPP",
+      "Name": "WHATSAPP",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_WhatsApp.png",
+      "Datasorting": 17,
+      "Show": true
+    },
+    {
+      "Shareid": 26,
+      "Shareplatform": "TIKTOK_PUBLISH",
+      "Name": "TikTok",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Douyin.png",
+      "Datasorting": 19,
+      "Show": true
+    },
+    {
+      "Shareid": 27,
+      "Shareplatform": "KAKAO_STORY",
+      "Name": "KakaoStory",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Tab_Collection.png",
+      "Datasorting": 999,
+      "Show": false
+    },
+    {
+      "Shareid": 28,
+      "Shareplatform": "LINE",
+      "Name": "Line",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Line.png",
+      "Datasorting": 15,
+      "Show": true
+    },
+    {
+      "Shareid": 29,
+      "Shareplatform": "DISCORD",
+      "Name": "Discord",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Discord.png",
+      "Datasorting": 14,
+      "Show": true
+    },
+    {
+      "Shareid": 30,
+      "Shareplatform": "PINTEREST",
+      "Name": "Pinterest",
+      "Type": "Foreign",
+      "Icon": "UISprite/Load/PhotoAlbum/Icon_PhotoAlbum_Share_Pinterest.png",
+      "Datasorting": 16,
+      "Show": true
+    }
+  ]
+}

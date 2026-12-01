@@ -1,0 +1,53 @@
+{
+  "Rows": [
+    {
+      "Stockid": 1,
+      "Stockname": "玩家仓库",
+      "Stocktype": 1,
+      "Ownerid": 0,
+      "Stockspaceid": "1,2,3,4,5"
+    },
+    {
+      "Stockid": 2,
+      "Stockname": "幻雪仓库",
+      "Stocktype": 2,
+      "Ownerid": 1005,
+      "Stockspaceid": "101"
+    },
+    {
+      "Stockid": 3,
+      "Stockname": "绵朵仓库",
+      "Stocktype": 3,
+      "Ownerid": 12,
+      "Stockspaceid": "102"
+    },
+    {
+      "Stockid": 4,
+      "Stockname": "伊佐奇仓库",
+      "Stocktype": 6,
+      "Ownerid": 1009,
+      "Stockspaceid": "103"
+    },
+    {
+      "Stockid": 5,
+      "Stockname": "云果仓库",
+      "Stocktype": 7,
+      "Ownerid": 1010,
+      "Stockspaceid": "104"
+    },
+    {
+      "Stockid": 6,
+      "Stockname": "多杰朗仓库",
+      "Stocktype": 8,
+      "Ownerid": 1011,
+      "Stockspaceid": "105"
+    },
+    {
+      "Stockid": 7,
+      "Stockname": "巴彦仓库",
+      "Stocktype": 9,
+      "Ownerid": 1012,
+      "Stockspaceid": "106"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Remark": null,
+      "Cost": 30,
+      "Flowerconvert": "200023_5",
+      "Failurefragment": "200023_3",
+      "Candyegradient": false
+    },
+    {
+      "Id": 2,
+      "Remark": null,
+      "Cost": 3,
+      "Flowerconvert": "200023_20",
+      "Failurefragment": "200023_12",
+      "Candyegradient": true
+    },
+    {
+      "Id": 3,
+      "Remark": null,
+      "Cost": 2,
+      "Flowerconvert": "200023_30",
+      "Failurefragment": "200023_18",
+      "Candyegradient": true
+    },
+    {
+      "Id": 4,
+      "Remark": null,
+      "Cost": 1,
+      "Flowerconvert": "200023_50",
+      "Failurefragment": "200023_30",
+      "Candyegradient": true
+    }
+  ]
+}

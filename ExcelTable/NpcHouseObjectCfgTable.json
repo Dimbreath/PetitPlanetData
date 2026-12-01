@@ -1,0 +1,886 @@
+{
+  "Rows": [
+    {
+      "Houseid": 1101,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "2.774,0,3.035",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1101,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "0.308,0,1.8",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1101,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "3.3,0,1.5",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1101,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "0.3,0,3.3",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1101,
+      "Objectid": 5,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1101,
+      "Objectid": 6,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "0.3,0.6,2.1",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 10,
+      "Configid": 1601,
+      "Position": "3.3,0,0.3",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "0.283,0.497,3.285",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "0.233,0.599,1.588",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 11,
+      "Configid": 1601,
+      "Position": "3.3,1.152,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "0.3,0,3.3",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "2.774,0,3.035",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 5,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 6,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "0.308,0,1.8",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 1102,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "3.3,0,1.5",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1201,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "3.3,0,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 1201,
+      "Objectid": 2,
+      "Configid": 1316,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1201,
+      "Objectid": 3,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1201,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "0.45,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 1201,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "3.3,0,3",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 2,
+      "Configid": 1316,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 3,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "0.45,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "3.3,0,3",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "1.8,0,1.8",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "1.8,0,1.2",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "1.2,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 1202,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "3.3,0,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100301,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "1.2,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100301,
+      "Objectid": 3,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100301,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "3.15,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100301,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "0.3,0,2.4",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100301,
+      "Objectid": 2,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "3.3,0,0.6",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "0.3,0,1.2",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "2.4,0,3.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "0.18,0.567,1.2",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "3.15,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 3,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "1.2,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "0.3,0,2.4",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100302,
+      "Objectid": 2,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "0,1.2,2.1",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "1.5,0.005,1.8",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "2.4,1.2,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 4,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 5,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "2.7,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100401,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "0.6,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 12,
+      "Configid": 1601,
+      "Position": "1.5,0,1.8",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "1.5,0.005,1.8",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "2.4,1.2,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 4,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 5,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "2.7,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "0.6,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "3.3,0,0.9",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "0.3,0,0.9",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 10,
+      "Configid": 1601,
+      "Position": "0.3,0,1.8",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "0,1.2,2.1",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100402,
+      "Objectid": 11,
+      "Configid": 1601,
+      "Position": "2.7,0,0.9",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "1.5,0,2.1",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "2.26,0,1.128",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "2.174,0,2.119",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "0.45,0,1.682",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "0.3,0,0.3",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "1.5,0,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100501,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "2.1,0,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "3.3,0,2.1",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "0.45,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 15,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 14,
+      "Configid": 1601,
+      "Position": "0.3,0,0.6",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 13,
+      "Configid": 1601,
+      "Position": "0,1.5,3",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 12,
+      "Configid": 1601,
+      "Position": "1.2,0,3.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 10,
+      "Configid": 1601,
+      "Position": "3.3,0,3.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 11,
+      "Configid": 1601,
+      "Position": "2.7,0,0.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "2.4,0,2.7",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "3.3,0,0.9",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "0.3,0,1.2",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 2,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 1,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "1.3,1.3,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100502,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "2.4,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "2.4,1.116,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 1,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 2,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "2.4,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "3.3,0,2.4",
+      "Rotation": "0,-90,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "0.75,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "0.3,0,0.9",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "2.4,0,2.7",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 14,
+      "Configid": 1601,
+      "Position": "1.5,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 11,
+      "Configid": 1601,
+      "Position": "1.5,0.40198,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 23,
+      "Configid": 1601,
+      "Position": "0,1.35,1.8",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 10,
+      "Configid": 1601,
+      "Position": "2.7,0,0.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 21,
+      "Configid": 1601,
+      "Position": "0.9,0,0.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 20,
+      "Configid": 1601,
+      "Position": "0.6,0,2.85",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 19,
+      "Configid": 1601,
+      "Position": "0.9,0.5027,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 22,
+      "Configid": 1601,
+      "Position": "1.05,0.005,2.55",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 17,
+      "Configid": 1601,
+      "Position": "0.6,0,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 16,
+      "Configid": 1601,
+      "Position": "0.517,0.5027,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 15,
+      "Configid": 1601,
+      "Position": "0.6,1.358,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 13,
+      "Configid": 1601,
+      "Position": "0.3,0,0.3",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 12,
+      "Configid": 1601,
+      "Position": "0,1.334,3",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 18,
+      "Configid": 1601,
+      "Position": "3.3,0,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100503,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "3.3,0,3.3",
+      "Rotation": "0,-180,0"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "0.6,0,3.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "0,1.2,1.2",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "0.9,0,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "1.8,0,1.8",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "3.15,0,0.75",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 6,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100801,
+      "Objectid": 7,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 9,
+      "Configid": 1601,
+      "Position": "1.807,0,3.246",
+      "Rotation": "0,180,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 1,
+      "Configid": 1601,
+      "Position": "0.6,0,3.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 2,
+      "Configid": 1601,
+      "Position": "0,1.2,1.2",
+      "Rotation": "-90,0,-90"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 3,
+      "Configid": 1601,
+      "Position": "0.9,0,1.5",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 4,
+      "Configid": 1601,
+      "Position": "1.8,0,1.8",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 5,
+      "Configid": 1601,
+      "Position": "3.15,0,0.75",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 6,
+      "Configid": 1601,
+      "Position": "0.3,0,2.4",
+      "Rotation": "0,90,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 7,
+      "Configid": 1601,
+      "Position": "0.3,0,0.3",
+      "Rotation": "0,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 8,
+      "Configid": 1601,
+      "Position": "2.98,1.4,3.6",
+      "Rotation": "-90,0,0"
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 10,
+      "Configid": 1644,
+      "Position": null,
+      "Rotation": null
+    },
+    {
+      "Houseid": 100802,
+      "Objectid": 11,
+      "Configid": 1341,
+      "Position": null,
+      "Rotation": null
+    }
+  ]
+}

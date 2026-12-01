@@ -1,0 +1,340 @@
+{
+  "Rows": [
+    {
+      "Secid": 101,
+      "Name": "身体",
+      "Fstclassify": 1,
+      "Displayid": 1
+    },
+    {
+      "Secid": 201,
+      "Name": "眼睛",
+      "Fstclassify": 2,
+      "Displayid": 2
+    },
+    {
+      "Secid": 301,
+      "Name": "眉毛",
+      "Fstclassify": 3,
+      "Displayid": 2
+    },
+    {
+      "Secid": 401,
+      "Name": "嘴巴",
+      "Fstclassify": 4,
+      "Displayid": 2
+    },
+    {
+      "Secid": 501,
+      "Name": "腮红",
+      "Fstclassify": 5,
+      "Displayid": 2
+    },
+    {
+      "Secid": 601,
+      "Name": "面部彩绘",
+      "Fstclassify": 6,
+      "Displayid": 2
+    },
+    {
+      "Secid": 701,
+      "Name": "双扎发",
+      "Fstclassify": 7,
+      "Displayid": 2
+    },
+    {
+      "Secid": 702,
+      "Name": "单扎发",
+      "Fstclassify": 7,
+      "Displayid": 2
+    },
+    {
+      "Secid": 703,
+      "Name": "短披发",
+      "Fstclassify": 7,
+      "Displayid": 2
+    },
+    {
+      "Secid": 704,
+      "Name": "中披发",
+      "Fstclassify": 7,
+      "Displayid": 2
+    },
+    {
+      "Secid": 705,
+      "Name": "长披发",
+      "Fstclassify": 7,
+      "Displayid": 2
+    },
+    {
+      "Secid": 801,
+      "Name": "连体套装",
+      "Fstclassify": 8,
+      "Displayid": 1
+    },
+    {
+      "Secid": 901,
+      "Name": "连体裤",
+      "Fstclassify": 9,
+      "Displayid": 6
+    },
+    {
+      "Secid": 903,
+      "Name": "连衣裙",
+      "Fstclassify": 9,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1001,
+      "Name": "背心",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1002,
+      "Name": "T恤",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1003,
+      "Name": "衬衫",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1004,
+      "Name": "卫衣",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1005,
+      "Name": "毛衣",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1006,
+      "Name": "外套",
+      "Fstclassify": 10,
+      "Displayid": 5
+    },
+    {
+      "Secid": 1101,
+      "Name": "短裙",
+      "Fstclassify": 11,
+      "Displayid": 7
+    },
+    {
+      "Secid": 1102,
+      "Name": "长裙",
+      "Fstclassify": 11,
+      "Displayid": 7
+    },
+    {
+      "Secid": 1103,
+      "Name": "短裤",
+      "Fstclassify": 11,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1104,
+      "Name": "中长裤",
+      "Fstclassify": 11,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1105,
+      "Name": "长裤",
+      "Fstclassify": 11,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1201,
+      "Name": "凉鞋",
+      "Fstclassify": 12,
+      "Displayid": 10
+    },
+    {
+      "Secid": 1202,
+      "Name": "皮鞋",
+      "Fstclassify": 12,
+      "Displayid": 10
+    },
+    {
+      "Secid": 1203,
+      "Name": "高帮鞋",
+      "Fstclassify": 12,
+      "Displayid": 10
+    },
+    {
+      "Secid": 1204,
+      "Name": "靴子",
+      "Fstclassify": 12,
+      "Displayid": 10
+    },
+    {
+      "Secid": 1301,
+      "Name": "船袜",
+      "Fstclassify": 13,
+      "Displayid": 9
+    },
+    {
+      "Secid": 1302,
+      "Name": "短袜",
+      "Fstclassify": 13,
+      "Displayid": 9
+    },
+    {
+      "Secid": 1303,
+      "Name": "长袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1304,
+      "Name": "中筒袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1305,
+      "Name": "高筒袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1306,
+      "Name": "小腿袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1307,
+      "Name": "长筒袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1308,
+      "Name": "连裤袜",
+      "Fstclassify": 13,
+      "Displayid": 8
+    },
+    {
+      "Secid": 1401,
+      "Name": "短手套",
+      "Fstclassify": 14,
+      "Displayid": 12
+    },
+    {
+      "Secid": 1402,
+      "Name": "中手套",
+      "Fstclassify": 14,
+      "Displayid": 11
+    },
+    {
+      "Secid": 1403,
+      "Name": "长手套",
+      "Fstclassify": 14,
+      "Displayid": 11
+    },
+    {
+      "Secid": 1404,
+      "Name": "露手指手套",
+      "Fstclassify": 14,
+      "Displayid": 11
+    },
+    {
+      "Secid": 1501,
+      "Name": "帽子",
+      "Fstclassify": 15,
+      "Displayid": 3
+    },
+    {
+      "Secid": 1502,
+      "Name": "头饰",
+      "Fstclassify": 15,
+      "Displayid": 3
+    },
+    {
+      "Secid": 1503,
+      "Name": "头盔",
+      "Fstclassify": 15,
+      "Displayid": 3
+    },
+    {
+      "Secid": 1504,
+      "Name": "后戴帽子",
+      "Fstclassify": 15,
+      "Displayid": 3
+    },
+    {
+      "Secid": 1601,
+      "Name": "眼部饰品",
+      "Fstclassify": 16,
+      "Displayid": 2
+    },
+    {
+      "Secid": 1701,
+      "Name": "鼻嘴部饰品",
+      "Fstclassify": 17,
+      "Displayid": 2
+    },
+    {
+      "Secid": 1801,
+      "Name": "全脸饰品",
+      "Fstclassify": 18,
+      "Displayid": 2
+    },
+    {
+      "Secid": 1901,
+      "Name": "上背部饰品",
+      "Fstclassify": 19,
+      "Displayid": 14
+    },
+    {
+      "Secid": 1902,
+      "Name": "腰部饰品",
+      "Fstclassify": 19,
+      "Displayid": 14
+    },
+    {
+      "Secid": 1903,
+      "Name": "全背饰品",
+      "Fstclassify": 19,
+      "Displayid": 14
+    },
+    {
+      "Secid": 2001,
+      "Name": "手持饰品",
+      "Fstclassify": 20,
+      "Displayid": 0
+    },
+    {
+      "Secid": 2101,
+      "Name": "手链",
+      "Fstclassify": 21,
+      "Displayid": 12
+    },
+    {
+      "Secid": 2102,
+      "Name": "戒指",
+      "Fstclassify": 21,
+      "Displayid": 12
+    },
+    {
+      "Secid": 2103,
+      "Name": "全手饰品",
+      "Fstclassify": 21,
+      "Displayid": 12
+    },
+    {
+      "Secid": 2201,
+      "Name": "耳环",
+      "Fstclassify": 22,
+      "Displayid": 3
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "Rows": [
+    {
+      "Rewardgroupid": 1,
+      "Level": 1,
+      "Rewardid": 111616,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 1,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 1,
+      "Level": 3,
+      "Rewardid": 111758,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 1,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 1,
+      "Level": 5,
+      "Rewardid": 27520,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 1,
+      "Level": 6,
+      "Rewardid": 201001,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 1,
+      "Rewardid": 111605,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 3,
+      "Rewardid": 111603,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 5,
+      "Rewardid": 27521,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 2,
+      "Level": 6,
+      "Rewardid": 201004,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 1,
+      "Rewardid": 111762,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 3,
+      "Rewardid": 111761,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 5,
+      "Rewardid": 27518,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 3,
+      "Level": 6,
+      "Rewardid": 201002,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 1,
+      "Rewardid": 111877,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 3,
+      "Rewardid": 111878,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 5,
+      "Rewardid": 27522,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 5,
+      "Level": 6,
+      "Rewardid": 201006,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 1,
+      "Rewardid": 111942,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 3,
+      "Rewardid": 111943,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 5,
+      "Rewardid": 27519,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 6,
+      "Level": 6,
+      "Rewardid": 201009,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 1,
+      "Rewardid": 112116,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 3,
+      "Rewardid": 112117,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 5,
+      "Rewardid": 27523,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 7,
+      "Level": 6,
+      "Rewardid": 201011,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 1,
+      "Rewardid": 112080,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 3,
+      "Rewardid": 112093,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 5,
+      "Rewardid": 27540,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 8,
+      "Level": 6,
+      "Rewardid": 201014,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 1,
+      "Rewardid": 112105,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 3,
+      "Rewardid": 112106,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 5,
+      "Rewardid": 27539,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 9,
+      "Level": 6,
+      "Rewardid": 201006,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 1,
+      "Rewardid": 112142,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002302
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 2,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 3,
+      "Rewardid": 112143,
+      "Rewardtype": 2,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002304
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 4,
+      "Rewardid": 200002,
+      "Rewardtype": 4,
+      "Rewardnode": 1,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 100,
+      "Rewardperformid": 0
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 5,
+      "Rewardid": 27541,
+      "Rewardtype": 1,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002301
+    },
+    {
+      "Rewardgroupid": 10,
+      "Level": 6,
+      "Rewardid": 201013,
+      "Rewardtype": 3,
+      "Rewardnode": 2,
+      "TextidRewardname": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Rewardnum": 1,
+      "Rewardperformid": 1000002306
+    }
+  ]
+}

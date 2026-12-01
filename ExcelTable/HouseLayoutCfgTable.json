@@ -1,0 +1,94 @@
+{
+  "Rows": [
+    {
+      "Sceneid": 80000,
+      "Name": "房车",
+      "Cameracfgid": 11,
+      "Editlookat": "1.2,0.65,1.14"
+    },
+    {
+      "Sceneid": 80001,
+      "Name": "露营帐篷",
+      "Cameracfgid": 11,
+      "Editlookat": "1.2,0.65,1"
+    },
+    {
+      "Sceneid": 80002,
+      "Name": "新默认房型",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80004,
+      "Name": "云果的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80005,
+      "Name": "伊佐奇的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80006,
+      "Name": "多杰朗的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80007,
+      "Name": "绵朵的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80008,
+      "Name": "幻雪的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80010,
+      "Name": "萨飞里的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80012,
+      "Name": "哈佩诺的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80013,
+      "Name": "纳蕾娜的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80014,
+      "Name": "热贝尔的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80030,
+      "Name": "鹤玉的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80031,
+      "Name": "蛮蛮的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    },
+    {
+      "Sceneid": 80032,
+      "Name": "缇卡的家",
+      "Cameracfgid": 9,
+      "Editlookat": "1.75,1,1.75"
+    }
+  ]
+}

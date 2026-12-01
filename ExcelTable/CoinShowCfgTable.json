@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Pricestrategyid": 1,
+      "Index": 1,
+      "Coinid": 200020,
+      "Showadd": 0
+    },
+    {
+      "Pricestrategyid": 1,
+      "Index": 2,
+      "Coinid": 200010,
+      "Showadd": 1
+    },
+    {
+      "Pricestrategyid": 2,
+      "Index": 1,
+      "Coinid": 200020,
+      "Showadd": 0
+    },
+    {
+      "Pricestrategyid": 2,
+      "Index": 2,
+      "Coinid": 200010,
+      "Showadd": 1
+    },
+    {
+      "Pricestrategyid": 3,
+      "Index": 1,
+      "Coinid": 200029,
+      "Showadd": 0
+    },
+    {
+      "Pricestrategyid": 3,
+      "Index": 2,
+      "Coinid": 200010,
+      "Showadd": 1
+    }
+  ]
+}

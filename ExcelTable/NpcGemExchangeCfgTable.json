@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Interactionid": 13,
+      "Stoneid": 30137,
+      "Exchangegroup": 1324,
+      "Cost": 0
+    },
+    {
+      "Id": 2,
+      "Interactionid": 13,
+      "Stoneid": 30138,
+      "Exchangegroup": 1327,
+      "Cost": 1
+    },
+    {
+      "Id": 3,
+      "Interactionid": 13,
+      "Stoneid": 30139,
+      "Exchangegroup": 1326,
+      "Cost": 1
+    },
+    {
+      "Id": 4,
+      "Interactionid": 13,
+      "Stoneid": 30140,
+      "Exchangegroup": 1325,
+      "Cost": 1
+    },
+    {
+      "Id": 5,
+      "Interactionid": 13,
+      "Stoneid": 30141,
+      "Exchangegroup": 30183,
+      "Cost": 0
+    },
+    {
+      "Id": 6,
+      "Interactionid": 16,
+      "Stoneid": 30128,
+      "Exchangegroup": 35011,
+      "Cost": 1
+    }
+  ]
+}

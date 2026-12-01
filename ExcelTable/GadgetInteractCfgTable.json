@@ -1,0 +1,70 @@
+{
+  "Rows": [
+    {
+      "Id": 2,
+      "Initstate": 6,
+      "Costitem1id": 30008,
+      "Costitem1count": 1,
+      "Costitem2id": 0,
+      "Costitem2count": 0,
+      "Costitem3id": 0,
+      "Costitem3count": 0,
+      "Action1type": "GADGET_INTERACT_ACT_SET_STATE",
+      "Action1params": "51",
+      "Action2type": null,
+      "Action2params": null,
+      "Action3type": null,
+      "Action3params": null,
+      "Freestatelist": [
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "Id": 3,
+      "Initstate": 6,
+      "Costitem1id": 30008,
+      "Costitem1count": 5,
+      "Costitem2id": 0,
+      "Costitem2count": 0,
+      "Costitem3id": 0,
+      "Costitem3count": 0,
+      "Action1type": "GADGET_INTERACT_ACT_SET_STATE",
+      "Action1params": "51",
+      "Action2type": null,
+      "Action2params": null,
+      "Action3type": null,
+      "Action3params": null,
+      "Freestatelist": [
+        51,
+        52,
+        53,
+        54
+      ]
+    },
+    {
+      "Id": 4,
+      "Initstate": 6,
+      "Costitem1id": 0,
+      "Costitem1count": 0,
+      "Costitem2id": 0,
+      "Costitem2count": 0,
+      "Costitem3id": 0,
+      "Costitem3count": 0,
+      "Action1type": "GADGET_INTERACT_ACT_SET_STATE",
+      "Action1params": "51",
+      "Action2type": null,
+      "Action2params": null,
+      "Action3type": null,
+      "Action3params": null,
+      "Freestatelist": [
+        51,
+        52,
+        53,
+        54
+      ]
+    }
+  ]
+}

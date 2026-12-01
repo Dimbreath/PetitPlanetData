@@ -1,0 +1,589 @@
+{
+  "Rows": [
+    {
+      "Plantlevel": 1,
+      "Nummax": 10,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 1,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 1,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 2,
+      "Nummax": 10,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 2,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 2,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 2,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 3,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 3,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 3,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 3,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 3,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 4,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 5,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 6,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 7,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 8,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 55,
+      "Time": 880
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 9,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 60,
+      "Time": 960
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 55,
+      "Time": 880
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 10,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 55,
+      "Time": 880
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 60,
+      "Time": 960
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 65,
+      "Time": 1040
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 11,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 100,
+      "Time": 1440
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 70,
+      "Time": 1120
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 65,
+      "Time": 1040
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 60,
+      "Time": 960
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 55,
+      "Time": 880
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 12,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 55,
+      "Time": 880
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 60,
+      "Time": 960
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 50,
+      "Time": 800
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 70,
+      "Time": 1120
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 65,
+      "Time": 1040
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 45,
+      "Time": 720
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 75,
+      "Time": 1200
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 35,
+      "Time": 560
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 30,
+      "Time": 480
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 25,
+      "Time": 400
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 20,
+      "Time": 320
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 15,
+      "Time": 240
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 7,
+      "Time": 160
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 40,
+      "Time": 640
+    },
+    {
+      "Plantlevel": 13,
+      "Nummax": 100,
+      "Time": 1440
+    }
+  ]
+}

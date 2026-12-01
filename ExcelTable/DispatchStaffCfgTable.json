@@ -1,0 +1,18 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spinteractionid": 9,
+      "Choicepolicy": 2,
+      "Dispatchstafftag": "1079987221,1627209080",
+      "Dispatchstaffcount": 5
+    },
+    {
+      "Id": 2,
+      "Spinteractionid": 9,
+      "Choicepolicy": 1,
+      "Dispatchstafftag": "1644472879",
+      "Dispatchstaffcount": 1
+    }
+  ]
+}

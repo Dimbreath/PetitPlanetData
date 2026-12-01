@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": 1617719794
+      },
+      "Starttime": 0,
+      "Endtime": 0,
+      "Visualeffect": null,
+      "Soundeffect": null,
+      "Point": 30,
+      "Type": "ENUM_BEAT_GRADE_PERFECT"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": 1617719796
+      },
+      "Starttime": 0,
+      "Endtime": 0,
+      "Visualeffect": null,
+      "Soundeffect": null,
+      "Point": 15,
+      "Type": "ENUM_BEAT_GRADE_GOOD"
+    }
+  ]
+}

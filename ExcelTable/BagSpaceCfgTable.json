@@ -1,0 +1,156 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Bagid": 1,
+      "Bagrank": 1,
+      "Bagspace": 32,
+      "Unlockcondition": null,
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 2,
+      "Bagid": 1,
+      "Bagrank": 2,
+      "Bagspace": 40,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 3,
+      "Bagid": 1,
+      "Bagrank": 3,
+      "Bagspace": 48,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 4,
+      "Bagid": 1,
+      "Bagrank": 4,
+      "Bagspace": 56,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 5,
+      "Bagid": 1,
+      "Bagrank": 5,
+      "Bagspace": 64,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 6,
+      "Bagid": 1,
+      "Bagrank": 6,
+      "Bagspace": 72,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 7,
+      "Bagid": 1,
+      "Bagrank": 7,
+      "Bagspace": 80,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 8,
+      "Bagid": 1,
+      "Bagrank": 8,
+      "Bagspace": 88,
+      "Unlockcondition": "22021|22022|22023|22024|22025|22026|22027",
+      "Backpacktabsorting": 1
+    },
+    {
+      "Id": 9,
+      "Bagid": 2,
+      "Bagrank": 1,
+      "Bagspace": 32,
+      "Unlockcondition": null,
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 10,
+      "Bagid": 2,
+      "Bagrank": 2,
+      "Bagspace": 40,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 11,
+      "Bagid": 2,
+      "Bagrank": 3,
+      "Bagspace": 48,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 12,
+      "Bagid": 2,
+      "Bagrank": 4,
+      "Bagspace": 56,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 13,
+      "Bagid": 2,
+      "Bagrank": 5,
+      "Bagspace": 64,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 14,
+      "Bagid": 2,
+      "Bagrank": 6,
+      "Bagspace": 72,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 15,
+      "Bagid": 2,
+      "Bagrank": 7,
+      "Bagspace": 80,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 16,
+      "Bagid": 2,
+      "Bagrank": 8,
+      "Bagspace": 88,
+      "Unlockcondition": "22028|22029|22030|22031|22032|22033|22034",
+      "Backpacktabsorting": 4
+    },
+    {
+      "Id": 17,
+      "Bagid": 3,
+      "Bagrank": 1,
+      "Bagspace": -1,
+      "Unlockcondition": null,
+      "Backpacktabsorting": 5
+    },
+    {
+      "Id": 18,
+      "Bagid": 9,
+      "Bagrank": 1,
+      "Bagspace": -1,
+      "Unlockcondition": null,
+      "Backpacktabsorting": 3
+    },
+    {
+      "Id": 19,
+      "Bagid": 10,
+      "Bagrank": 1,
+      "Bagspace": -1,
+      "Unlockcondition": null,
+      "Backpacktabsorting": 2
+    }
+  ]
+}

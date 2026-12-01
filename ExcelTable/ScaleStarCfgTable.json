@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Upperbound": 3,
+      "Starlevel": 1
+    },
+    {
+      "Upperbound": 52,
+      "Starlevel": 2
+    },
+    {
+      "Upperbound": 100,
+      "Starlevel": 3
+    }
+  ]
+}

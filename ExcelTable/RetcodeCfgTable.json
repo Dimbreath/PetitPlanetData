@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Retcode": 10,
+      "Process": 10,
+      "Name": "RetStopRegister"
+    },
+    {
+      "Retcode": 11,
+      "Process": 11,
+      "Name": "RetStopServer"
+    },
+    {
+      "Retcode": 17,
+      "Process": 10,
+      "Name": "RetAccountNotExist"
+    },
+    {
+      "Retcode": 20,
+      "Process": 12,
+      "Name": "RetClientForceUpdate"
+    },
+    {
+      "Retcode": 21,
+      "Process": 10,
+      "Name": "RetBlackUid"
+    },
+    {
+      "Retcode": 22,
+      "Process": 12,
+      "Name": "RetLoginDbFail"
+    },
+    {
+      "Retcode": 33,
+      "Process": 10,
+      "Name": "RetExceedRegisterRate"
+    }
+  ]
+}

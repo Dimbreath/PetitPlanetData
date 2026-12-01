@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Maxbet": 5,
+      "Costtkt": 1,
+      "Accrualtime": 30,
+      "Lotterycostid": 200007,
+      "Gzimouidisplaytime": 20,
+      "Gzimouidisplayrange": 8,
+      "Prizecollectionid": 10333,
+      "Dailyextrarewardlimit": 3
+    }
+  ]
+}

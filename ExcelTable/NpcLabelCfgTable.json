@@ -1,0 +1,1969 @@
+{
+  "Rows": [
+    {
+      "Npcid": 11,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2235",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2236",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2532",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20022",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20024",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1605788176",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "194689530",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 2,
+      "Labelsource": "1637",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 16
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "388911016",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 17
+    },
+    {
+      "Npcid": 11,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_11_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -143624925
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2046033",
+      "Npctalk": 1000002401,
+      "Orderindex": 26
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "30079",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010322",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1861",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20020",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20024",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "784656847",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_12_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -143595134
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2024011",
+      "Npctalk": 1000002401,
+      "Orderindex": 14
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 11,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "34",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20035",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "21",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 18,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "1974432427",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 13
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1160515",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "540710551",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 12,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "50000",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "60342",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "88152312",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010060",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1510",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1005_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "32",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1165",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "30020",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "784656847",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20021",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "30023",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1005,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "21",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "1755289241",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1008_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -656414340
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2042017",
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 18,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20033",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "30131",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010058",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "583365340",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1322850354",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1309208687",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "30050",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1494237850",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1008,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "1547059850",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1009_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -656384549
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2020052",
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "1547059850",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20029",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "27321528",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1528694001",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "242481332",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "33",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010057",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1599",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1413",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1009,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "44052",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 27,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1010_2",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655729146
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2003028",
+      "Npctalk": 1000002401,
+      "Orderindex": 14
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010056",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20033",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20022",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 11,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1617856128",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "721186218",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "120795024",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20016",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "583365340",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1010_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655729147
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2003070",
+      "Npctalk": 1000002401,
+      "Orderindex": 13
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1804759615",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "30109",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010062",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1010,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "30161",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 12,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "331871480",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010059",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1629",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1088018162",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "958023880",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20027",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1974432427",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1011_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655699356
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2026008",
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20035",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "33",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 11,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1471186601",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1011,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20016",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1528",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 18,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "933641493",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "30060",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 2,
+      "Labelsource": "2010033",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20027",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1571314128",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1471186601",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 5,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2121",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1160371",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1666",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1584",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1013,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1013_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655639774
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2032015",
+      "Npctalk": 1000002401,
+      "Orderindex": 12
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 2,
+      "Labelsource": "1162",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1410674724",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20029",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "997066593",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20025",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 5
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 5,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1829",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2128",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010068",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2129",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "20034",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1017,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1017_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655520610
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 1000002401,
+      "Unlockparam": "2043121",
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 26,
+      "Labelemotion": 100,
+      "Labelstyle": 3,
+      "Labelsource": "NpcStar_Ability_1018_1",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": -655490819
+      },
+      "Unlockway": 1,
+      "Unlockvalue": 0,
+      "Unlockparam": "2047002",
+      "Npctalk": 1000002401,
+      "Orderindex": 26
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "36761318",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 16
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 11,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1605788176",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 11
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 17,
+      "Labelemotion": 4,
+      "Labelstyle": 2,
+      "Labelsource": "50000",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 17
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "1160575",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010323",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2244",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "30265",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20029",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "583365340",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "54",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1804759615",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1018,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "778805171",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 10,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "2146247943",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 10
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 1,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2417",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 1
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 2,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2010075",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 2
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 3,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "2289",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 3
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 4,
+      "Labelemotion": 1,
+      "Labelstyle": 2,
+      "Labelsource": "50367",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 3,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 4
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 6,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20024",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 0,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 6
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 7,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "20022",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 7
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 8,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "1368036611",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 8
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 9,
+      "Labelemotion": 2,
+      "Labelstyle": 1,
+      "Labelsource": "30060",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 9
+    },
+    {
+      "Npcid": 1019,
+      "Unlockindex": 16,
+      "Labelemotion": 4,
+      "Labelstyle": 1,
+      "Labelsource": "1309208687",
+      "TextidUnlocktext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Unlockway": 2,
+      "Unlockvalue": 0,
+      "Unlockparam": null,
+      "Npctalk": 1000002401,
+      "Orderindex": 16
+    }
+  ]
+}

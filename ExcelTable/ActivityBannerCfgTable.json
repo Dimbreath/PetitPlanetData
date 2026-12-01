@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Activityid": 80018,
+      "Sceneid": "13",
+      "Timebeforestart": "10:00",
+      "Textidbeforestart": "ActivityBanner_BeforeStart",
+      "Timebeforeend": "10:00",
+      "Textidbeforeend": "ActivityBanner_BeforeEnd",
+      "Interval": 60,
+      "Channel": 0,
+      "Hudtipshowmode": 0,
+      "Hudshowduration": 0,
+      "Hudpriority": 0,
+      "Hudicon": null
+    },
+    {
+      "Activityid": 80026,
+      "Sceneid": "13",
+      "Timebeforestart": "10:00",
+      "Textidbeforestart": "ActivityBanner_BeforeStart",
+      "Timebeforeend": "10:00",
+      "Textidbeforeend": "ActivityBanner_BeforeEnd",
+      "Interval": 60,
+      "Channel": 0,
+      "Hudtipshowmode": 0,
+      "Hudshowduration": 0,
+      "Hudpriority": 0,
+      "Hudicon": null
+    },
+    {
+      "Activityid": 80031,
+      "Sceneid": "2;13;80002",
+      "Timebeforestart": "5:00",
+      "Textidbeforestart": "NewYear_Firework_Tips1",
+      "Timebeforeend": null,
+      "Textidbeforeend": null,
+      "Interval": 120,
+      "Channel": 1,
+      "Hudtipshowmode": 1,
+      "Hudshowduration": 5,
+      "Hudpriority": 1,
+      "Hudicon": "UISprite/Load/HudCountdownTipIcon/Icon_Hud_Countdown_NewYearSprint.png"
+    }
+  ]
+}

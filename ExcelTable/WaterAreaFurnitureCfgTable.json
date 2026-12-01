@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 2169,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    },
+    {
+      "Id": 2170,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    },
+    {
+      "Id": 2214,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    },
+    {
+      "Id": 2279,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    },
+    {
+      "Id": 2281,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    },
+    {
+      "Id": 2282,
+      "Placenoiseid": 9,
+      "Disablecreaturespawn": 1
+    }
+  ]
+}

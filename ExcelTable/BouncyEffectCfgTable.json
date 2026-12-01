@@ -1,0 +1,79 @@
+{
+  "Rows": [
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 90062,
+      "Bouncyeffecttype": 1
+    },
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 90063,
+      "Bouncyeffecttype": 1
+    },
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 90064,
+      "Bouncyeffecttype": 1
+    },
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 2040020,
+      "Bouncyeffecttype": 10
+    },
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 2040021,
+      "Bouncyeffecttype": 11
+    },
+    {
+      "TagIngredients": "QBounce_Special",
+      "Itemid": 2040022,
+      "Bouncyeffecttype": 12
+    },
+    {
+      "TagIngredients": "容器_盘",
+      "Itemid": 0,
+      "Bouncyeffecttype": 1
+    },
+    {
+      "TagIngredients": "容器_碗",
+      "Itemid": 0,
+      "Bouncyeffecttype": 2
+    },
+    {
+      "TagIngredients": "食材_水果",
+      "Itemid": 0,
+      "Bouncyeffecttype": 5
+    },
+    {
+      "TagIngredients": "食材_河鲜",
+      "Itemid": 0,
+      "Bouncyeffecttype": 7
+    },
+    {
+      "TagIngredients": "食材_海鲜",
+      "Itemid": 0,
+      "Bouncyeffecttype": 8
+    },
+    {
+      "TagIngredients": "食材_蔬菜",
+      "Itemid": 0,
+      "Bouncyeffecttype": 9
+    },
+    {
+      "TagIngredients": "食材_谷物",
+      "Itemid": 0,
+      "Bouncyeffecttype": 6
+    },
+    {
+      "TagIngredients": "食材_鱼",
+      "Itemid": 0,
+      "Bouncyeffecttype": 3
+    },
+    {
+      "TagIngredients": "食材_鲜花",
+      "Itemid": 0,
+      "Bouncyeffecttype": 4
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350987
+      },
+      "Weight": 1
+    },
+    {
+      "Id": 2,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350988
+      },
+      "Weight": 1
+    },
+    {
+      "Id": 3,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350989
+      },
+      "Weight": 1
+    },
+    {
+      "Id": 4,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350990
+      },
+      "Weight": 1
+    },
+    {
+      "Id": 5,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350991
+      },
+      "Weight": 1
+    },
+    {
+      "Id": 6,
+      "TextidStrategykey": {
+        "A558629AC86B2EC8": 603350992
+      },
+      "Weight": 1
+    }
+  ]
+}

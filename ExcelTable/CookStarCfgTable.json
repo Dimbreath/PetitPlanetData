@@ -1,0 +1,72 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Cooklv": 1,
+      "Fromproficiency": 0,
+      "Star1permyriad": 10000,
+      "Star2permyriad": 0,
+      "Star3permyriad": 0,
+      "Extrapricepermyriad": 0,
+      "Unlockcontent": null,
+      "TextidProficiencyname": {
+        "A558629AC86B2EC8": 203534269
+      },
+      "Proficiencyicon": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2,
+      "Cooklv": 2,
+      "Fromproficiency": 10,
+      "Star1permyriad": 10000,
+      "Star2permyriad": 0,
+      "Star3permyriad": 0,
+      "Extrapricepermyriad": 1000,
+      "Unlockcontent": "COOK_STAR_UNLOCK_CONTENT_BATCH_COOK",
+      "TextidProficiencyname": {
+        "A558629AC86B2EC8": 203534270
+      },
+      "Proficiencyicon": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 425725917
+      }
+    },
+    {
+      "Id": 3,
+      "Cooklv": 3,
+      "Fromproficiency": 50,
+      "Star1permyriad": 9000,
+      "Star2permyriad": 1000,
+      "Star3permyriad": 0,
+      "Extrapricepermyriad": 1500,
+      "Unlockcontent": null,
+      "TextidProficiencyname": {
+        "A558629AC86B2EC8": 203534271
+      },
+      "Proficiencyicon": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 425725918
+      }
+    },
+    {
+      "Id": 4,
+      "Cooklv": 4,
+      "Fromproficiency": 100,
+      "Star1permyriad": 8500,
+      "Star2permyriad": 1500,
+      "Star3permyriad": 0,
+      "Extrapricepermyriad": 2000,
+      "Unlockcontent": null,
+      "TextidProficiencyname": {
+        "A558629AC86B2EC8": 203534272
+      },
+      "Proficiencyicon": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 425725919
+      }
+    }
+  ]
+}

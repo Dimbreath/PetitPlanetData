@@ -1,0 +1,44 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -268482876
+      },
+      "RuleTextid": "RuifuGames_StorySoupRules",
+      "TextidRuleTitle": {
+        "A558629AC86B2EC8": -2020155442
+      }
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -268482875
+      },
+      "RuleTextid": "RuifuGames_ChengyuRules",
+      "TextidRuleTitle": {
+        "A558629AC86B2EC8": -2020155441
+      }
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -268482873
+      },
+      "RuleTextid": "RuifuGames_StoryRules",
+      "TextidRuleTitle": {
+        "A558629AC86B2EC8": -2020155439
+      }
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -268482872
+      },
+      "RuleTextid": "RuifuGames_WordSoupRules",
+      "TextidRuleTitle": {
+        "A558629AC86B2EC8": -2020155438
+      }
+    }
+  ]
+}

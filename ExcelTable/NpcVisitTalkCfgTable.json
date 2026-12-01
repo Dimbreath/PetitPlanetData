@@ -1,0 +1,69 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Npcid": 1010,
+      "Key": "Blueprint_Food_Comment_Yunguo_1"
+    },
+    {
+      "Id": 1001,
+      "Npcid": 1007,
+      "Key": "Blueprint_Food_Comment_Mobai_1"
+    },
+    {
+      "Id": 1001,
+      "Npcid": 1010,
+      "Key": "Blueprint_Food_Comment_Yunguo_3"
+    },
+    {
+      "Id": 1002,
+      "Npcid": 1007,
+      "Key": "Blueprint_Food_Comment_Mobai_2"
+    },
+    {
+      "Id": 1002,
+      "Npcid": 1010,
+      "Key": "Blueprint_Food_Comment_Yunguo_2"
+    },
+    {
+      "Id": 1002,
+      "Npcid": 1007,
+      "Key": "Blueprint_Food_Comment_Mobai_3"
+    },
+    {
+      "Id": 1002,
+      "Npcid": 1010,
+      "Key": "Blueprint_Food_Comment_Yunguo_3"
+    },
+    {
+      "Id": 2001,
+      "Npcid": 1007,
+      "Key": "Blueprint_Corp_Comment_Mobai_1"
+    },
+    {
+      "Id": 2001,
+      "Npcid": 1010,
+      "Key": "Blueprint_Corp_Comment_Yunguo_2"
+    },
+    {
+      "Id": 2001,
+      "Npcid": 1010,
+      "Key": "Blueprint_Corp_Comment_Yunguo_1"
+    },
+    {
+      "Id": 2002,
+      "Npcid": 1007,
+      "Key": "Blueprint_Corp_Comment_Mobai_2"
+    },
+    {
+      "Id": 2002,
+      "Npcid": 1010,
+      "Key": "Blueprint_Corp_Comment_Yunguo_3"
+    },
+    {
+      "Id": 2002,
+      "Npcid": 1007,
+      "Key": "Blueprint_Corp_Comment_Mobai_3"
+    }
+  ]
+}

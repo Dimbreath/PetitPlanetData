@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Icon": "UISprite/Load/QteGame/Img_QteGame_Main_Up",
+      "Keycode": 1
+    },
+    {
+      "Id": 2,
+      "Icon": "UISprite/Load/QteGame/Img_QteGame_Main_Left",
+      "Keycode": 2
+    },
+    {
+      "Id": 3,
+      "Icon": "UISprite/Load/QteGame/Img_QteGame_Main_Down",
+      "Keycode": 3
+    },
+    {
+      "Id": 4,
+      "Icon": "UISprite/Load/QteGame/Img_QteGame_Main_Right",
+      "Keycode": 4
+    }
+  ]
+}

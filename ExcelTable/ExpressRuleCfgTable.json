@@ -1,0 +1,54 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Rarity": 0,
+      "Spacepercent": 0,
+      "Homepercent": 0,
+      "Rarityforfood": 1,
+      "Extrafee": 0,
+      "Price": 10,
+      "Time": 20
+    },
+    {
+      "Id": 2,
+      "Rarity": 1,
+      "Spacepercent": 0,
+      "Homepercent": 0,
+      "Rarityforfood": 1,
+      "Extrafee": 0,
+      "Price": 20,
+      "Time": 30
+    },
+    {
+      "Id": 3,
+      "Rarity": 1,
+      "Spacepercent": 0,
+      "Homepercent": 0,
+      "Rarityforfood": 2,
+      "Extrafee": 0,
+      "Price": 30,
+      "Time": 40
+    },
+    {
+      "Id": 4,
+      "Rarity": 2,
+      "Spacepercent": 0,
+      "Homepercent": 0,
+      "Rarityforfood": 2,
+      "Extrafee": 0,
+      "Price": 40,
+      "Time": 50
+    },
+    {
+      "Id": 5,
+      "Rarity": 2,
+      "Spacepercent": 0,
+      "Homepercent": 0,
+      "Rarityforfood": 3,
+      "Extrafee": 0,
+      "Price": 50,
+      "Time": 90
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "Rows": [
+    {
+      "Taskid": 800361,
+      "Tasktype": 1,
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -277526960
+      },
+      "Tasktracker": 8051,
+      "Taskreward": null,
+      "Activityid": 80036,
+      "Unlockcondition": null,
+      "Unlocktime": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptolist": []
+    },
+    {
+      "Taskid": 800362,
+      "Tasktype": 1,
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -277526959
+      },
+      "Tasktracker": 8052,
+      "Taskreward": null,
+      "Activityid": 80036,
+      "Unlockcondition": null,
+      "Unlocktime": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptolist": []
+    },
+    {
+      "Taskid": 800363,
+      "Tasktype": 1,
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -277526958
+      },
+      "Tasktracker": 8053,
+      "Taskreward": null,
+      "Activityid": 80036,
+      "Unlockcondition": null,
+      "Unlocktime": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptolist": []
+    },
+    {
+      "Taskid": 800364,
+      "Tasktype": 1,
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -277526957
+      },
+      "Tasktracker": 8054,
+      "Taskreward": null,
+      "Activityid": 80036,
+      "Unlockcondition": null,
+      "Unlocktime": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptolist": []
+    },
+    {
+      "Taskid": 800365,
+      "Tasktype": 2,
+      "TextidTaskdesc": {
+        "A558629AC86B2EC8": -277526956
+      },
+      "Tasktracker": 8055,
+      "Taskreward": null,
+      "Activityid": 80036,
+      "Unlockcondition": null,
+      "Unlocktime": null,
+      "TextidUnlockdesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "Jumptolist": []
+    }
+  ]
+}

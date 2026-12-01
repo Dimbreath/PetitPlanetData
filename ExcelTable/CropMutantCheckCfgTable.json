@@ -1,0 +1,29 @@
+{
+  "Rows": [
+    {
+      "Commonnum": 0,
+      "Commonweight": 9000,
+      "Mutantweight": 1000
+    },
+    {
+      "Commonnum": 1,
+      "Commonweight": 8000,
+      "Mutantweight": 2000
+    },
+    {
+      "Commonnum": 2,
+      "Commonweight": 5000,
+      "Mutantweight": 5000
+    },
+    {
+      "Commonnum": 3,
+      "Commonweight": 4000,
+      "Mutantweight": 6000
+    },
+    {
+      "Commonnum": 4,
+      "Commonweight": 0,
+      "Mutantweight": 10000
+    }
+  ]
+}

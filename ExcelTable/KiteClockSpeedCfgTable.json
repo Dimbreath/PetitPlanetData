@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Pointsstat": 0,
+      "Pointsspeed": 180
+    },
+    {
+      "Id": 2,
+      "Pointsstat": 60,
+      "Pointsspeed": 250
+    },
+    {
+      "Id": 3,
+      "Pointsstat": 100,
+      "Pointsspeed": 310
+    },
+    {
+      "Id": 4,
+      "Pointsstat": 150,
+      "Pointsspeed": 360
+    }
+  ]
+}

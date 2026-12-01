@@ -1,0 +1,20 @@
+{
+  "Rows": [
+    {
+      "Id": 14,
+      "Decorationfileaddress": "UISprite/Load/ChatBubble/ChatBublbe_NPC_14"
+    },
+    {
+      "Id": 80001,
+      "Decorationfileaddress": "UISprite/Load/ChatBubble/ChatBublbe_NPC_80001"
+    },
+    {
+      "Id": 80003,
+      "Decorationfileaddress": "UISprite/Load/ChatBubble/ChatBublbe_NPC_80003"
+    },
+    {
+      "Id": 80008,
+      "Decorationfileaddress": "UISprite/Load/ChatBubble/ChatBublbe_NPC_80008"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "Rows": [
+    {
+      "Placecfgid": 1,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/1.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/1.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 2,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/2.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/2.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 100,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/100.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/100.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 101,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/101.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/101.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 102,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/102.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/102.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 103,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/103.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/103.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 104,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/104.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/104.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 105,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/105.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/105.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 106,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/106.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/106.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 200,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/200.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/200.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 201,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/201.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/201.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 202,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/202.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/202.asset",
+      "Modelorientationmode": "FU"
+    },
+    {
+      "Placecfgid": 203,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/203.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/203.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 204,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/204.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/204.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 205,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/205.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/205.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 206,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/206.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/206.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 207,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/207.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/207.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 208,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/208.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/208.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 209,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/209.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/209.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 210,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/202.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/202.asset",
+      "Modelorientationmode": "FU"
+    },
+    {
+      "Placecfgid": 300,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/300.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/300.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 301,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/301.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/301.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 302,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/302.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/302.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 303,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/303.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/303.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 400,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/400.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/400.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 401,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/401.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/401.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 500,
+      "Normalplacecfgid": null,
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/500.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 501,
+      "Normalplacecfgid": null,
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/501.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 4021,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/4021.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/4021.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 4022,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/4022.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/4022.asset",
+      "Modelorientationmode": "UF"
+    },
+    {
+      "Placecfgid": 4023,
+      "Normalplacecfgid": "ScriptData/Placement/normalplacecfgid/4023.asset",
+      "Editorplacecfgid": "ScriptData/Placement/editorplacecfgid/4023.asset",
+      "Modelorientationmode": "UF"
+    }
+  ]
+}

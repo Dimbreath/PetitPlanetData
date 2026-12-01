@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Messageboradtype": "MESSAGE_BOARD_MAX_ITEM_COUNT",
+      "Value": 100
+    },
+    {
+      "Id": 2,
+      "Messageboradtype": "MESSAGE_BOARD_PLAYER_DAILY_MESSAGE_COUNT",
+      "Value": 3
+    },
+    {
+      "Id": 3,
+      "Messageboradtype": "MESSAGE_BOARD_CONTENT_MAX_LENGTH",
+      "Value": 100
+    },
+    {
+      "Id": 4,
+      "Messageboradtype": "MESSAGE_BOARD_NOTE_MAX_LENGTH",
+      "Value": 60
+    }
+  ]
+}

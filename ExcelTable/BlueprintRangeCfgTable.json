@@ -1,0 +1,79 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Blueprinttype": "MinRange",
+      "Paramslist": "6,6"
+    },
+    {
+      "Id": 2,
+      "Blueprinttype": "MaxRange",
+      "Paramslist": "20,20"
+    },
+    {
+      "Id": 3,
+      "Blueprinttype": "BlueprintPaleID",
+      "Paramslist": "20099"
+    },
+    {
+      "Id": 4,
+      "Blueprinttype": "TagRate",
+      "Paramslist": "0.5"
+    },
+    {
+      "Id": 5,
+      "Blueprinttype": "Rank2Rate",
+      "Paramslist": "0.5"
+    },
+    {
+      "Id": 6,
+      "Blueprinttype": "Rank3Rate",
+      "Paramslist": "0.5"
+    },
+    {
+      "Id": 7,
+      "Blueprinttype": "TagRateTips",
+      "Paramslist": "Blueprint_Result_Tips_1"
+    },
+    {
+      "Id": 8,
+      "Blueprinttype": "Rank2RateTips",
+      "Paramslist": "Blueprint_Result_Tips_2"
+    },
+    {
+      "Id": 9,
+      "Blueprinttype": "Rank3RateTips",
+      "Paramslist": "Blueprint_Result_Tips_2"
+    },
+    {
+      "Id": 10,
+      "Blueprinttype": "DecorationTips",
+      "Paramslist": "Blueprint_Result_Tips_3"
+    },
+    {
+      "Id": 11,
+      "Blueprinttype": "BlueprintScene",
+      "Paramslist": "2"
+    },
+    {
+      "Id": 12,
+      "Blueprinttype": "SmallRange",
+      "Paramslist": "8,8"
+    },
+    {
+      "Id": 13,
+      "Blueprinttype": "MiddleRange",
+      "Paramslist": "12,12"
+    },
+    {
+      "Id": 14,
+      "Blueprinttype": "BigRange",
+      "Paramslist": "16,16"
+    },
+    {
+      "Id": 15,
+      "Blueprinttype": "DailyNpcShowcaseTimes",
+      "Paramslist": "3"
+    }
+  ]
+}

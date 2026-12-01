@@ -1,0 +1,25 @@
+{
+  "Rows": [
+    {
+      "Npcid": 12,
+      "Socialmin": 0.5,
+      "Socialmax": 1,
+      "Socialrecovery": 0.0001,
+      "Noveltymin": 0.5,
+      "Noveltymax": 1,
+      "Noveltyrecovery": 0.0001,
+      "Observemin": 0.5,
+      "Observemax": 1,
+      "Observerecovery": 0.0001,
+      "Restmin": 0.5,
+      "Restmax": 1,
+      "Restrecovery": 0.0001,
+      "Structuremin": 0.5,
+      "Structuremax": 1,
+      "Structurerecovery": 0.0001,
+      "Activitymin": 0.5,
+      "Activitymax": 1,
+      "Activityrecovery": 0.0001
+    }
+  ]
+}

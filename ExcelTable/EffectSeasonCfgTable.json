@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Entityid": 50333,
+      "SeasonType": 0,
+      "SeasonKey": "Spring",
+      "Effectpath": "Eff_Season_Petal",
+      "Shakeeffectpath": "Eff_Season_Petal_Shake",
+      "Effectindex": 0,
+      "Weatherstateallowed": [
+        "CLEAR;SUNNY;CLOUDY;RAIN_CLOUDY"
+      ]
+    },
+    {
+      "Id": 2,
+      "Entityid": 50333,
+      "SeasonType": 0,
+      "SeasonKey": "Autumn",
+      "Effectpath": "Eff_Season_Petal",
+      "Shakeeffectpath": "Eff_Season_Petal_Shake",
+      "Effectindex": 2,
+      "Weatherstateallowed": [
+        "CLEAR;SUNNY;CLOUDY;RAIN_CLOUDY"
+      ]
+    },
+    {
+      "Id": 3,
+      "Entityid": 50337,
+      "SeasonType": 0,
+      "SeasonKey": "Spring",
+      "Effectpath": "Eff_Season_Petal",
+      "Shakeeffectpath": "Eff_Season_Petal_Shake",
+      "Effectindex": 1,
+      "Weatherstateallowed": [
+        "CLEAR;SUNNY;CLOUDY;RAIN_CLOUDY"
+      ]
+    },
+    {
+      "Id": 4,
+      "Entityid": 50337,
+      "SeasonType": 0,
+      "SeasonKey": "Autumn",
+      "Effectpath": "Eff_Season_Petal",
+      "Shakeeffectpath": "Eff_Season_Petal_Shake",
+      "Effectindex": 3,
+      "Weatherstateallowed": [
+        "CLEAR;SUNNY;CLOUDY;RAIN_CLOUDY"
+      ]
+    }
+  ]
+}

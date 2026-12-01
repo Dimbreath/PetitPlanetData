@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Cookwareid": 2000021,
+      "Cookwarename": "煮锅",
+      "Cookwaretype": 2,
+      "Fireplacetype": null,
+      "Cookwarespace": 2,
+      "Condimentspace": 0,
+      "Ingredientstype": "食材_素菜,食材_荤菜,食材_海胆,食材_鲜花,食材_肉,食材_蛋,食材_奶",
+      "Isdefaultunlocked": 1
+    },
+    {
+      "Cookwareid": 2000022,
+      "Cookwarename": "烤箱",
+      "Cookwaretype": 4,
+      "Fireplacetype": null,
+      "Cookwarespace": 2,
+      "Condimentspace": 0,
+      "Ingredientstype": "食材_素菜,食材_荤菜,食材_海胆,食材_肉,食材_蛋,食材_奶",
+      "Isdefaultunlocked": 0
+    },
+    {
+      "Cookwareid": 2000023,
+      "Cookwarename": "榨汁机",
+      "Cookwaretype": 5,
+      "Fireplacetype": null,
+      "Cookwarespace": 2,
+      "Condimentspace": 0,
+      "Ingredientstype": "食材_素菜,食材_水果,食材_谷物,食材_贝类,食材_蛋,食材_奶",
+      "Isdefaultunlocked": 0
+    }
+  ]
+}

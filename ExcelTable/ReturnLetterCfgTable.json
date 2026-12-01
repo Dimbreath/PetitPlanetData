@@ -1,0 +1,169 @@
+{
+  "Rows": [
+    {
+      "Npcid": 0,
+      "Conditionid": 1,
+      "Letterid": 3101
+    },
+    {
+      "Npcid": 0,
+      "Conditionid": 2,
+      "Letterid": 3102
+    },
+    {
+      "Npcid": 0,
+      "Conditionid": 3,
+      "Letterid": 3103
+    },
+    {
+      "Npcid": 11,
+      "Conditionid": 1,
+      "Letterid": 3134
+    },
+    {
+      "Npcid": 11,
+      "Conditionid": 2,
+      "Letterid": 3135
+    },
+    {
+      "Npcid": 11,
+      "Conditionid": 3,
+      "Letterid": 3136
+    },
+    {
+      "Npcid": 12,
+      "Conditionid": 1,
+      "Letterid": 3110
+    },
+    {
+      "Npcid": 12,
+      "Conditionid": 2,
+      "Letterid": 3111
+    },
+    {
+      "Npcid": 12,
+      "Conditionid": 3,
+      "Letterid": 3112
+    },
+    {
+      "Npcid": 1008,
+      "Conditionid": 1,
+      "Letterid": 3104
+    },
+    {
+      "Npcid": 1008,
+      "Conditionid": 2,
+      "Letterid": 3105
+    },
+    {
+      "Npcid": 1008,
+      "Conditionid": 3,
+      "Letterid": 3106
+    },
+    {
+      "Npcid": 1009,
+      "Conditionid": 1,
+      "Letterid": 3119
+    },
+    {
+      "Npcid": 1009,
+      "Conditionid": 2,
+      "Letterid": 3120
+    },
+    {
+      "Npcid": 1009,
+      "Conditionid": 3,
+      "Letterid": 3121
+    },
+    {
+      "Npcid": 1010,
+      "Conditionid": 1,
+      "Letterid": 3113
+    },
+    {
+      "Npcid": 1010,
+      "Conditionid": 2,
+      "Letterid": 3114
+    },
+    {
+      "Npcid": 1010,
+      "Conditionid": 3,
+      "Letterid": 3115
+    },
+    {
+      "Npcid": 1011,
+      "Conditionid": 1,
+      "Letterid": 3116
+    },
+    {
+      "Npcid": 1011,
+      "Conditionid": 2,
+      "Letterid": 3117
+    },
+    {
+      "Npcid": 1011,
+      "Conditionid": 3,
+      "Letterid": 3118
+    },
+    {
+      "Npcid": 1013,
+      "Conditionid": 1,
+      "Letterid": 3122
+    },
+    {
+      "Npcid": 1013,
+      "Conditionid": 2,
+      "Letterid": 3123
+    },
+    {
+      "Npcid": 1013,
+      "Conditionid": 3,
+      "Letterid": 3124
+    },
+    {
+      "Npcid": 1017,
+      "Conditionid": 1,
+      "Letterid": 3128
+    },
+    {
+      "Npcid": 1017,
+      "Conditionid": 2,
+      "Letterid": 3129
+    },
+    {
+      "Npcid": 1017,
+      "Conditionid": 3,
+      "Letterid": 3130
+    },
+    {
+      "Npcid": 1018,
+      "Conditionid": 1,
+      "Letterid": 3137
+    },
+    {
+      "Npcid": 1018,
+      "Conditionid": 2,
+      "Letterid": 3138
+    },
+    {
+      "Npcid": 1018,
+      "Conditionid": 3,
+      "Letterid": 3139
+    },
+    {
+      "Npcid": 1019,
+      "Conditionid": 1,
+      "Letterid": 3131
+    },
+    {
+      "Npcid": 1019,
+      "Conditionid": 2,
+      "Letterid": 3132
+    },
+    {
+      "Npcid": 1019,
+      "Conditionid": 3,
+      "Letterid": 3133
+    }
+  ]
+}

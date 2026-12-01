@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Description": "学习街市舞台玩法",
+      "Taskname": "Street_StartUpTask_Name1",
+      "Taskdescription": "Street_StartUpTask_1",
+      "Trackerid": 11001,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_02.png"
+    },
+    {
+      "Id": 2,
+      "Description": "使用兑换处",
+      "Taskname": "Street_StartUpTask_Name2",
+      "Taskdescription": "Street_StartUpTask_2",
+      "Trackerid": 11002,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_03.png"
+    },
+    {
+      "Id": 3,
+      "Description": "使用戏法商人转盘",
+      "Taskname": "Street_StartUpTask_Name3",
+      "Taskdescription": "Street_StartUpTask_3",
+      "Trackerid": 11003,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_05.png"
+    },
+    {
+      "Id": 4,
+      "Description": "体验野咖啡",
+      "Taskname": "Street_StartUpTask_Name4",
+      "Taskdescription": "Street_StartUpTask_4",
+      "Trackerid": 11004,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_04.png"
+    },
+    {
+      "Id": 5,
+      "Description": "在街市椅子上坐下",
+      "Taskname": "Street_StartUpTask_Name6",
+      "Taskdescription": "Street_StartUpTask_6",
+      "Trackerid": 11006,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_01.png"
+    },
+    {
+      "Id": 6,
+      "Description": "参与篝火兔玩法",
+      "Taskname": "Street_StartUpTask_Name7",
+      "Taskdescription": "Street_StartUpTask_7",
+      "Trackerid": 11007,
+      "Icon": "UISprite/Load/GalacticBazaar/Img_GalacticBazaar_MissionTip_07.png"
+    }
+  ]
+}

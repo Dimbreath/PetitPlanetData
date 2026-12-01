@@ -1,0 +1,67 @@
+{
+  "Rows": [
+    {
+      "Id": 6,
+      "Npcid": 7,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -1125921451
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Smile"
+    },
+    {
+      "Id": 7,
+      "Npcid": 7,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": -1125921450
+      },
+      "Actiontag": "ATLState_Avatar_Reaction_Think"
+    },
+    {
+      "Id": 1,
+      "Npcid": 1017,
+      "Type": 1,
+      "TextidBubble": {
+        "A558629AC86B2EC8": 0
+      },
+      "Actiontag": "ATLState_Avatar_Fullbody_Move_Idle_Locomotion_Idleing"
+    },
+    {
+      "Id": 2,
+      "Npcid": 1017,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": 1153361521
+      },
+      "Actiontag": "ATLState_Avatar_Perform_RightSign"
+    },
+    {
+      "Id": 3,
+      "Npcid": 1017,
+      "Type": 2,
+      "TextidBubble": {
+        "A558629AC86B2EC8": 1153361522
+      },
+      "Actiontag": "ATLState_Avatar_Perform_RightSign"
+    },
+    {
+      "Id": 4,
+      "Npcid": 1017,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": 1153361523
+      },
+      "Actiontag": "ATLState_Avatar_Perform_FalseSign"
+    },
+    {
+      "Id": 5,
+      "Npcid": 1017,
+      "Type": 3,
+      "TextidBubble": {
+        "A558629AC86B2EC8": 1153361524
+      },
+      "Actiontag": "ATLState_Avatar_Perform_FalseSign"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Stockspaceid": 1,
+      "Stockrank": 1,
+      "Stockspace": 50,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 2,
+      "Stockspaceid": 2,
+      "Stockrank": 2,
+      "Stockspace": 100,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"finishConstructionOrderExtension\": { \"orderCfgIdList\": [ 102 ] } } } ] } }"
+    },
+    {
+      "Id": 3,
+      "Stockspaceid": 3,
+      "Stockrank": 3,
+      "Stockspace": 150,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"finishConstructionOrderExtension\": { \"orderCfgIdList\": [ 103 ] } } } ] } }"
+    },
+    {
+      "Id": 4,
+      "Stockspaceid": 4,
+      "Stockrank": 4,
+      "Stockspace": 200,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"finishConstructionOrderExtension\": { \"orderCfgIdList\": [ 104 ] } } } ] } }"
+    },
+    {
+      "Id": 5,
+      "Stockspaceid": 5,
+      "Stockrank": 5,
+      "Stockspace": 300,
+      "Unlockcondition": "{ \"childList\": { \"nodeList\": [ { \"leaf\": { \"finishConstructionOrderExtension\": { \"orderCfgIdList\": [ 105 ] } } } ] } }"
+    },
+    {
+      "Id": 6,
+      "Stockspaceid": 101,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 7,
+      "Stockspaceid": 102,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 8,
+      "Stockspaceid": 103,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 9,
+      "Stockspaceid": 104,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 10,
+      "Stockspaceid": 105,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 11,
+      "Stockspaceid": 106,
+      "Stockrank": 1,
+      "Stockspace": 1000,
+      "Unlockcondition": null
+    }
+  ]
+}

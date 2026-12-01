@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Rank": 0,
+      "Dyeconsumptioncount": 1,
+      "Dyeconsumptionid": 87000
+    },
+    {
+      "Rank": 1,
+      "Dyeconsumptioncount": 2,
+      "Dyeconsumptionid": 87000
+    },
+    {
+      "Rank": 2,
+      "Dyeconsumptioncount": 3,
+      "Dyeconsumptionid": 87000
+    },
+    {
+      "Rank": 3,
+      "Dyeconsumptioncount": 4,
+      "Dyeconsumptionid": 87000
+    }
+  ]
+}

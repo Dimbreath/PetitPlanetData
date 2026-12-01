@@ -1,0 +1,48 @@
+{
+  "Rows": [
+    {
+      "Npcid": 0,
+      "Watercount": 40
+    },
+    {
+      "Npcid": 11,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 12,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1008,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1009,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1010,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1011,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1013,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1017,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1018,
+      "Watercount": 10
+    },
+    {
+      "Npcid": 1019,
+      "Watercount": 10
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Shelvesgroup": "1,2"
+    },
+    {
+      "Id": 4,
+      "Shelvesgroup": "4,5"
+    },
+    {
+      "Id": 5,
+      "Shelvesgroup": "6"
+    },
+    {
+      "Id": 6,
+      "Shelvesgroup": "8"
+    },
+    {
+      "Id": 7,
+      "Shelvesgroup": "9"
+    },
+    {
+      "Id": 8,
+      "Shelvesgroup": "10"
+    },
+    {
+      "Id": 9,
+      "Shelvesgroup": "11,12"
+    },
+    {
+      "Id": 10,
+      "Shelvesgroup": "14"
+    },
+    {
+      "Id": 11,
+      "Shelvesgroup": "1,2,3"
+    },
+    {
+      "Id": 12,
+      "Shelvesgroup": "11,12,13"
+    },
+    {
+      "Id": 13,
+      "Shelvesgroup": "15"
+    },
+    {
+      "Id": 14,
+      "Shelvesgroup": "16"
+    },
+    {
+      "Id": 15,
+      "Shelvesgroup": "17"
+    }
+  ]
+}

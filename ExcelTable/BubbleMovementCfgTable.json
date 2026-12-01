@@ -1,0 +1,22 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Variable": "MoveChangeSpeed",
+      "Description": "改变运动速率",
+      "Value": 50
+    },
+    {
+      "Id": 2,
+      "Variable": "BubbleVelocity",
+      "Description": "运动的速度",
+      "Value": 60
+    },
+    {
+      "Id": 3,
+      "Variable": "ExistTime",
+      "Description": "存在的时间",
+      "Value": 4
+    }
+  ]
+}

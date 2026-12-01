@@ -1,0 +1,452 @@
+{
+  "Rows": [
+    {
+      "Favortype": 1,
+      "Favorlevel": 1,
+      "Favorlevelrange": 0,
+      "Favorupexp": 0,
+      "Rewardtype": 1,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237656
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119057
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877759
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449357040
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830983
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 2,
+      "Favorlevelrange": 0,
+      "Favorupexp": 0,
+      "Rewardtype": 2,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237655
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119056
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877760
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830982
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 3,
+      "Favorlevelrange": 1,
+      "Favorupexp": 20,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237654
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119055
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877761
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449357038
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830981
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 4,
+      "Favorlevelrange": 1,
+      "Favorupexp": 29,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237653
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119054
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877762
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830980
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 5,
+      "Favorlevelrange": 1,
+      "Favorupexp": 29,
+      "Rewardtype": 3,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237652
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119053
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877763
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830979
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 6,
+      "Favorlevelrange": 3,
+      "Favorupexp": 39,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237651
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119052
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877764
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449357035
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830978
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 7,
+      "Favorlevelrange": 3,
+      "Favorupexp": 49,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237650
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119051
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877765
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830977
+      }
+    },
+    {
+      "Favortype": 1,
+      "Favorlevel": 8,
+      "Favorlevelrange": 4,
+      "Favorupexp": 80,
+      "Rewardtype": 4,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710237649
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379119050
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751877766
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449357033
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830976
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 1,
+      "Favorlevelrange": 0,
+      "Favorupexp": 0,
+      "Rewardtype": 1,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236695
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118096
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878720
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449356079
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830022
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 2,
+      "Favorlevelrange": 0,
+      "Favorupexp": 0,
+      "Rewardtype": 2,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 0,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236694
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118095
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878721
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830021
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 3,
+      "Favorlevelrange": 1,
+      "Favorupexp": 20,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 0,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236693
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118094
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878722
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449356077
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830020
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 4,
+      "Favorlevelrange": 1,
+      "Favorupexp": 22,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236692
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118093
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878723
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830019
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 5,
+      "Favorlevelrange": 1,
+      "Favorupexp": 22,
+      "Rewardtype": 3,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236691
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118092
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878724
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830018
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 6,
+      "Favorlevelrange": 3,
+      "Favorupexp": 34,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236690
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118091
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878725
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449356074
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830017
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 7,
+      "Favorlevelrange": 3,
+      "Favorupexp": 34,
+      "Rewardtype": 0,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236689
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118090
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878726
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830016
+      }
+    },
+    {
+      "Favortype": 2,
+      "Favorlevel": 8,
+      "Favorlevelrange": 4,
+      "Favorupexp": 60,
+      "Rewardtype": 4,
+      "Rewardparam": 0,
+      "Photopermission": 1,
+      "Travelpermission": 1,
+      "TextidRewarddesc": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidRewardtitlepopup": {
+        "A558629AC86B2EC8": -710236688
+      },
+      "TextidRewarddescpopup": {
+        "A558629AC86B2EC8": -1379118089
+      },
+      "TextidFavortitle": {
+        "A558629AC86B2EC8": 1751878727
+      },
+      "TextidFavortitledesc": {
+        "A558629AC86B2EC8": -1449356072
+      },
+      "TextidFavordes": {
+        "A558629AC86B2EC8": -1920830015
+      }
+    }
+  ]
+}

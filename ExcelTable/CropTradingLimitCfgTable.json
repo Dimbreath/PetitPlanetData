@@ -1,0 +1,9 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Sellnumberlimit": 200,
+      "Sellrandomnumber": 2
+    }
+  ]
+}

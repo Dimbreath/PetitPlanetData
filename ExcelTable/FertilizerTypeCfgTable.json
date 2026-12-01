@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 20080,
+      "Effecttype": "PROLIFIC",
+      "Baseoutputpermyriads": 5000,
+      "Extraoutputpermyriads": 0,
+      "Extraoutputcondition": null,
+      "Extraoutputpriority": 1
+    },
+    {
+      "Id": 20081,
+      "Effecttype": "SUPERIOR",
+      "Baseoutputpermyriads": 2500,
+      "Extraoutputpermyriads": 2000,
+      "Extraoutputcondition": "N_MIN:8,K_MIN:2",
+      "Extraoutputpriority": 3
+    },
+    {
+      "Id": 20082,
+      "Effecttype": "FASTER",
+      "Baseoutputpermyriads": 2500,
+      "Extraoutputpermyriads": 2000,
+      "Extraoutputcondition": "P_MIN:6,K_MIN:2",
+      "Extraoutputpriority": 2
+    }
+  ]
+}

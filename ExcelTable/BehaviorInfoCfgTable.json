@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Behaviorid": 1,
+      "Icon": "UISprite\\Load\\LeMi\\Lemi_Image_Gameplay.png",
+      "Titletext": "behavior_1",
+      "Contenttext": "contentText_1"
+    },
+    {
+      "Behaviorid": 2,
+      "Icon": "UISprite\\Load\\LeMi\\Lemi_Image_Neighbor.png",
+      "Titletext": "behavior_2",
+      "Contenttext": "contentText_2"
+    },
+    {
+      "Behaviorid": 3,
+      "Icon": "UISprite\\Load\\LeMi\\Lemi_Image_Season.png",
+      "Titletext": "behavior_3",
+      "Contenttext": "contentText_3"
+    },
+    {
+      "Behaviorid": 4,
+      "Icon": "UISprite\\Load\\LeMi\\Lemi_Image_Social.png",
+      "Titletext": "behavior_4",
+      "Contenttext": "contentText_4"
+    },
+    {
+      "Behaviorid": 5,
+      "Icon": "UISprite\\Load\\LeMi\\Lemi_Image_Worldedit.png",
+      "Titletext": "behavior_5",
+      "Contenttext": "contentText_5"
+    },
+    {
+      "Behaviorid": 6,
+      "Icon": "UISprite/Load/LeMi/Lemi_Image_AqibaoState.png",
+      "Titletext": "behavior_6",
+      "Contenttext": "contentText_6"
+    }
+  ]
+}

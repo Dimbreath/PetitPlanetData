@@ -1,0 +1,67 @@
+{
+  "Rows": [
+    {
+      "Npclikelv": 1,
+      "Minscore": 0,
+      "Npcmood": "ReactionExtra_Laugh",
+      "Captionid": 9011,
+      "Captiontime": 2,
+      "Favorexp": 3,
+      "Npcinteractloop": 0
+    },
+    {
+      "Npclikelv": 2,
+      "Minscore": 400,
+      "Npcmood": "ReactionExtra_Laugh",
+      "Captionid": 9012,
+      "Captiontime": 2,
+      "Favorexp": 4,
+      "Npcinteractloop": 1
+    },
+    {
+      "Npclikelv": 3,
+      "Minscore": 620,
+      "Npcmood": "ReactionExtra_Smile",
+      "Captionid": 9010,
+      "Captiontime": 2,
+      "Favorexp": 6,
+      "Npcinteractloop": 2
+    },
+    {
+      "Npclikelv": 4,
+      "Minscore": 20000,
+      "Npcmood": "ReactionExtra_Laugh",
+      "Captionid": 9020,
+      "Captiontime": 4,
+      "Favorexp": 0,
+      "Npcinteractloop": 0
+    },
+    {
+      "Npclikelv": 4,
+      "Minscore": 20001,
+      "Npcmood": "ReactionExtra_Smile",
+      "Captionid": 9021,
+      "Captiontime": 4,
+      "Favorexp": 0,
+      "Npcinteractloop": 0
+    },
+    {
+      "Npclikelv": 4,
+      "Minscore": 20002,
+      "Npcmood": "ReactionExtra_Laugh",
+      "Captionid": 9022,
+      "Captiontime": 4,
+      "Favorexp": 0,
+      "Npcinteractloop": 0
+    },
+    {
+      "Npclikelv": 4,
+      "Minscore": 20003,
+      "Npcmood": "ReactionExtra_Smile",
+      "Captionid": 9023,
+      "Captiontime": 4,
+      "Favorexp": 0,
+      "Npcinteractloop": 0
+    }
+  ]
+}

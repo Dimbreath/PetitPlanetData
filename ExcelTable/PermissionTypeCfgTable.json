@@ -1,0 +1,64 @@
+{
+  "Rows": [
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 344216385
+      },
+      "Permissiontype": 0,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -2093824958
+      },
+      "Options": "0,1,2",
+      "Initialchoice": 1
+    },
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 344216386
+      },
+      "Permissiontype": 1,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -2093824957
+      },
+      "Options": "1,2",
+      "Initialchoice": 0
+    },
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 344216387
+      },
+      "Permissiontype": 2,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -2093824956
+      },
+      "Options": null,
+      "Initialchoice": 0
+    },
+    {
+      "Permissionid": 2,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 344217346
+      },
+      "Permissiontype": 0,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -2093823997
+      },
+      "Options": null,
+      "Initialchoice": 0
+    },
+    {
+      "Permissionid": 2,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 344217347
+      },
+      "Permissiontype": 1,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -2093823996
+      },
+      "Options": null,
+      "Initialchoice": 1
+    }
+  ]
+}

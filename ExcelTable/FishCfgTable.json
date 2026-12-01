@@ -1,0 +1,998 @@
+{
+  "Rows": [
+    {
+      "Id": 41001,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750453
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41002,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750454
+      },
+      "Getpath": "big_bite_easy_river"
+    },
+    {
+      "Id": 41003,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750455
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41004,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750456
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41005,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750457
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41006,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750458
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41007,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750459
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41008,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750460
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41009,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750461
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41010,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750483
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41011,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750484
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41012,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750485
+      },
+      "Getpath": "big_bite_easy_river"
+    },
+    {
+      "Id": 41013,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750486
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41014,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750487
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41015,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750488
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41016,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750489
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41017,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750490
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41018,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750491
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41019,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750492
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41020,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750514
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41021,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750515
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41022,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750516
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41023,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750517
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41024,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750518
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41048,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750584
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41049,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750585
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41050,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750607
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41051,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750608
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41052,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750609
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41053,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750610
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41054,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750611
+      },
+      "Getpath": "mid_bite_normal_river"
+    },
+    {
+      "Id": 41055,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750612
+      },
+      "Getpath": "small_bite_normal_river_groupfish"
+    },
+    {
+      "Id": 41056,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750613
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41058,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750615
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41059,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750616
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41060,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750638
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41061,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750639
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41062,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750640
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41064,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750642
+      },
+      "Getpath": "mid_bite_normal_river"
+    },
+    {
+      "Id": 41066,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750644
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41067,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750645
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41068,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750646
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41069,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750647
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41070,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750669
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41071,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750670
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41072,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750671
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41073,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750672
+      },
+      "Getpath": "small_bite_normal_river_groupfish"
+    },
+    {
+      "Id": 41074,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750673
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41075,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750674
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41077,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750676
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41079,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750678
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41080,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750700
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41081,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750701
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41082,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750702
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41083,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750703
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41084,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750704
+      },
+      "Getpath": "mid_bite_easy_river"
+    },
+    {
+      "Id": 41085,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750705
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41086,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750706
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41087,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750707
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41088,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750708
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41097,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750738
+      },
+      "Getpath": "small_bite_easy_river_groupfish"
+    },
+    {
+      "Id": 41098,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750739
+      },
+      "Getpath": "small_bite_normal2_river_groupfish"
+    },
+    {
+      "Id": 41099,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976750740
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41100,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751413
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41101,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751414
+      },
+      "Getpath": "mid_bite_normal2_river"
+    },
+    {
+      "Id": 41102,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751415
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41103,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751416
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41104,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751417
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41105,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751418
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41106,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751419
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41107,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751420
+      },
+      "Getpath": "big_bite_hard_river"
+    },
+    {
+      "Id": 41119,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976751453
+      },
+      "Getpath": "big_bite_normal_river"
+    },
+    {
+      "Id": 41251,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752530
+      },
+      "Getpath": "mid_bite_easy_sea"
+    },
+    {
+      "Id": 41252,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752531
+      },
+      "Getpath": "small_run_easy_sea_groupfish"
+    },
+    {
+      "Id": 41253,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752532
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 41254,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752533
+      },
+      "Getpath": "mid_bite_easy_sea"
+    },
+    {
+      "Id": 41255,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752534
+      },
+      "Getpath": "big_run_rage_sea"
+    },
+    {
+      "Id": 41256,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752535
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41257,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752536
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41258,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752537
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41259,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752538
+      },
+      "Getpath": "big_run_slow_heavy_sea"
+    },
+    {
+      "Id": 41260,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752560
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41261,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752561
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41262,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752562
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41263,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752563
+      },
+      "Getpath": "small_run_easy_sea_groupfish"
+    },
+    {
+      "Id": 41264,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752564
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41265,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752565
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41266,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752566
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41267,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752567
+      },
+      "Getpath": "mid_run_hard22_sea"
+    },
+    {
+      "Id": 41268,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752568
+      },
+      "Getpath": "mid_bite_easy_sea"
+    },
+    {
+      "Id": 41269,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752569
+      },
+      "Getpath": "small_run_hard22_sea_groupfish"
+    },
+    {
+      "Id": 41270,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752591
+      },
+      "Getpath": "big_bite_easy_sea"
+    },
+    {
+      "Id": 41271,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752592
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41272,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752593
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41273,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752594
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41274,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752595
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41275,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752596
+      },
+      "Getpath": "big_run_rage_sea"
+    },
+    {
+      "Id": 41276,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752597
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41277,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752598
+      },
+      "Getpath": "small_bite_easy_sea_groupfish"
+    },
+    {
+      "Id": 41278,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752599
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41279,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752600
+      },
+      "Getpath": "mid_run_hard22_sea"
+    },
+    {
+      "Id": 41280,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752622
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41281,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752623
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41282,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752624
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 41283,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752625
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 41284,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752626
+      },
+      "Getpath": "big_run_rage_sea"
+    },
+    {
+      "Id": 41285,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752627
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41286,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752628
+      },
+      "Getpath": "mid_bite_easy_sea"
+    },
+    {
+      "Id": 41287,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752629
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41288,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752630
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41289,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752631
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 41290,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752653
+      },
+      "Getpath": "small_run_hard22_sea_groupfish"
+    },
+    {
+      "Id": 41291,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752654
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41292,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752655
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41293,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752656
+      },
+      "Getpath": "mid_run_hard22_sea"
+    },
+    {
+      "Id": 41294,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752657
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41295,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752658
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41296,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752659
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41297,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752660
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41298,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752661
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41299,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976752662
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41300,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753335
+      },
+      "Getpath": "small_run_hard22_sea_groupfish"
+    },
+    {
+      "Id": 41301,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753336
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41302,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753337
+      },
+      "Getpath": "small_run_hard22_sea_groupfish"
+    },
+    {
+      "Id": 41303,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753338
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41304,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753339
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41305,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753340
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41307,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753342
+      },
+      "Getpath": "big_run_slow_heavy_sea"
+    },
+    {
+      "Id": 41309,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753344
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41318,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753374
+      },
+      "Getpath": "mid_run_easy_sea"
+    },
+    {
+      "Id": 41319,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753375
+      },
+      "Getpath": "big_run_easy_sea"
+    },
+    {
+      "Id": 41320,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753397
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41321,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753398
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41322,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753399
+      },
+      "Getpath": "small_run_normal12_sea_groupfish"
+    },
+    {
+      "Id": 41323,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753400
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41324,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753401
+      },
+      "Getpath": "mid_run_normal12_sea"
+    },
+    {
+      "Id": 41325,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753402
+      },
+      "Getpath": "big_run_normal15_sea"
+    },
+    {
+      "Id": 41326,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753403
+      },
+      "Getpath": "big_run_rage_sea"
+    },
+    {
+      "Id": 41327,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753404
+      },
+      "Getpath": "big_run_slow_heavy_sea"
+    },
+    {
+      "Id": 41328,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753405
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 41329,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976753406
+      },
+      "Getpath": "big_run_switch_fast_sea"
+    },
+    {
+      "Id": 48001,
+      "TextidArea": {
+        "A558629AC86B2EC8": 976958990
+      },
+      "Getpath": "big_bite_easy_river"
+    }
+  ]
+}

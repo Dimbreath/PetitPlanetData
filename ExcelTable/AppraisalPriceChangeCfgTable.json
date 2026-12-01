@@ -1,0 +1,46 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Changetext": "超级增长",
+      "Changepercentage": 0.6,
+      "Feverchangepercentage": 0.5
+    },
+    {
+      "Id": 2,
+      "Changetext": "大幅增长",
+      "Changepercentage": 0.4,
+      "Feverchangepercentage": 0.35
+    },
+    {
+      "Id": 3,
+      "Changetext": "中幅增长",
+      "Changepercentage": 0.2,
+      "Feverchangepercentage": 0.25
+    },
+    {
+      "Id": 4,
+      "Changetext": "小幅增长",
+      "Changepercentage": 0.1,
+      "Feverchangepercentage": 0.15
+    },
+    {
+      "Id": 5,
+      "Changetext": "小幅减少",
+      "Changepercentage": -0.05,
+      "Feverchangepercentage": 0
+    },
+    {
+      "Id": 6,
+      "Changetext": "中幅减少",
+      "Changepercentage": -0.1,
+      "Feverchangepercentage": 0
+    },
+    {
+      "Id": 7,
+      "Changetext": "大幅减少",
+      "Changepercentage": -0.2,
+      "Feverchangepercentage": 0
+    }
+  ]
+}

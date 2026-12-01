@@ -1,0 +1,479 @@
+{
+  "Rows": [
+    {
+      "Animgroup": "CB1新书",
+      "Animstate": "Idle",
+      "Animname": "PerformItem_BookIdle"
+    },
+    {
+      "Animgroup": "CB1新书",
+      "Animstate": "UseEnd",
+      "Animname": "PerformItem_BookReadEnd"
+    },
+    {
+      "Animgroup": "CB1新书",
+      "Animstate": "UseLoop",
+      "Animname": "PerformItem_BookReadLoop"
+    },
+    {
+      "Animgroup": "CB1新书",
+      "Animstate": "UseLv2",
+      "Animname": "PerformItem_BookTurnPage"
+    },
+    {
+      "Animgroup": "CB1新书",
+      "Animstate": "UseStart",
+      "Animname": "PerformItem_BookReadStart"
+    },
+    {
+      "Animgroup": "CB1新扫把",
+      "Animstate": "Idle",
+      "Animname": "PerformItem_BroomIdle"
+    },
+    {
+      "Animgroup": "CB1新扫把",
+      "Animstate": "UseEnd",
+      "Animname": "PerformItem_BroomSweepEnd"
+    },
+    {
+      "Animgroup": "CB1新扫把",
+      "Animstate": "UseLoop",
+      "Animname": "PerformItem_BroomSweepLoop"
+    },
+    {
+      "Animgroup": "CB1新扫把",
+      "Animstate": "UseStart",
+      "Animname": "PerformItem_BroomSweepStart"
+    },
+    {
+      "Animgroup": "CB1新相机",
+      "Animstate": "Idle",
+      "Animname": "PerformItem_CameraIdle"
+    },
+    {
+      "Animgroup": "CB1新相机",
+      "Animstate": "UseEnd",
+      "Animname": "PerformItem_CameraRaiseEnd"
+    },
+    {
+      "Animgroup": "CB1新相机",
+      "Animstate": "UseLoop",
+      "Animname": "PerformItem_CameraRaiseLoop"
+    },
+    {
+      "Animgroup": "CB1新相机",
+      "Animstate": "UseLv2",
+      "Animname": "PerformItem_CameraTakePhoto"
+    },
+    {
+      "Animgroup": "CB1新相机",
+      "Animstate": "UseStart",
+      "Animname": "PerformItem_CameraRaiseStart"
+    },
+    {
+      "Animgroup": "TypeD伞",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeD_Idle"
+    },
+    {
+      "Animgroup": "TypeD伞",
+      "Animstate": "UseEnd",
+      "Animname": "HoldTypeD_Unequip"
+    },
+    {
+      "Animgroup": "TypeD伞",
+      "Animstate": "UseLoop",
+      "Animname": "HoldTypeD_EquippedIdle"
+    },
+    {
+      "Animgroup": "TypeD伞",
+      "Animstate": "UseLv2",
+      "Animname": "HoldTypeD_RotatingUmbrella"
+    },
+    {
+      "Animgroup": "TypeD伞",
+      "Animstate": "UseStart",
+      "Animname": "HoldTypeD_Equip"
+    },
+    {
+      "Animgroup": "临时新_杯",
+      "Animstate": "Idle",
+      "Animname": "Food_ HandleCup"
+    },
+    {
+      "Animgroup": "临时新_杯",
+      "Animstate": "Use",
+      "Animname": "Cook_Eat_Cup"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeB_Idle"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "MoveMixer",
+      "Animname": "HoldTypeB_MoveMixer"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitEnd",
+      "Animname": "HoldTypeB_SitEnd"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitLoop",
+      "Animname": "HoldTypeB_SitLoop"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitStart",
+      "Animname": "HoldTypeB_SitStart"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitUseEnd",
+      "Animname": "HoldTypeB_SitReadEnd"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitUseLoop",
+      "Animname": "HoldTypeB_SitReadLoop"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitUseLv2",
+      "Animname": "HoldTypeB_SitTurnPage"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "SitUseStart",
+      "Animname": "HoldTypeB_SitReadStart"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "UseEnd",
+      "Animname": "HoldTypeB_ReadEnd"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "UseLoop",
+      "Animname": "HoldTypeB_ReadLoop"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "UseLv2",
+      "Animname": "HoldTypeB_TurnPage"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "UseStart",
+      "Animname": "HoldTypeB_ReadStart"
+    },
+    {
+      "Animgroup": "书",
+      "Animstate": "Walk",
+      "Animname": "HoldTypeB_Walk"
+    },
+    {
+      "Animgroup": "弹簧杆",
+      "Animstate": "Idle",
+      "Animname": "JumpBar_Idle"
+    },
+    {
+      "Animgroup": "弹簧杆",
+      "Animstate": "Use",
+      "Animname": "FishEmpty"
+    },
+    {
+      "Animgroup": "扫把",
+      "Animstate": "Idle",
+      "Animname": "BroomIdle"
+    },
+    {
+      "Animgroup": "扫把",
+      "Animstate": "MoveMixer",
+      "Animname": "BroomMixerMove"
+    },
+    {
+      "Animgroup": "扫把",
+      "Animstate": "Use",
+      "Animname": "BroomSweep"
+    },
+    {
+      "Animgroup": "扫把",
+      "Animstate": "Walk",
+      "Animname": "BroomWalk"
+    },
+    {
+      "Animgroup": "捕虫网",
+      "Animstate": "Idle",
+      "Animname": "InsectNetIdle"
+    },
+    {
+      "Animgroup": "斧子",
+      "Animstate": "Idle",
+      "Animname": "AxeIdle"
+    },
+    {
+      "Animgroup": "星球种子袋",
+      "Animstate": "Idle",
+      "Animname": "Food_HandlePlate"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeA_Idle"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "SitEnd",
+      "Animname": "HoldTypeA_SitEnd"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "SitLoop",
+      "Animname": "HoldTypeA_SitLoop"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "SitStart",
+      "Animname": "HoldTypeA_SitStart"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "SitUse",
+      "Animname": "HoldTypeA_SitDrink"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "Use",
+      "Animname": "HoldTypeA_Drink"
+    },
+    {
+      "Animgroup": "杯子",
+      "Animstate": "UseOnTable",
+      "Animname": "HoldProps_SitDownToDrink"
+    },
+    {
+      "Animgroup": "洒水桶",
+      "Animstate": "Idle",
+      "Animname": "WaterBucketIdle"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeA_Idle"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "Use",
+      "Animname": "HoldTypeA_Use"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "Use2",
+      "Animname": "HoldTypeA_Use2"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "UseEnd",
+      "Animname": "HoldTypeA_WaterEnd"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "UseLoop",
+      "Animname": "HoldTypeA_WaterLoop"
+    },
+    {
+      "Animgroup": "浇花壶",
+      "Animstate": "UseStart",
+      "Animname": "HoldTypeA_WaterStart"
+    },
+    {
+      "Animgroup": "滚筒刷",
+      "Animstate": "Idle",
+      "Animname": "BrushIdle"
+    },
+    {
+      "Animgroup": "烟花筒",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeC_Idle"
+    },
+    {
+      "Animgroup": "烟花筒",
+      "Animstate": "UseEnd",
+      "Animname": "HoldTypeC_LightUpEnd"
+    },
+    {
+      "Animgroup": "烟花筒",
+      "Animstate": "UseLoop",
+      "Animname": "HoldTypeC_LightUpLoop"
+    },
+    {
+      "Animgroup": "烟花筒",
+      "Animstate": "UseStart",
+      "Animname": "HoldTypeC_LightUpStart"
+    },
+    {
+      "Animgroup": "烹饪_杯",
+      "Animstate": "Idle",
+      "Animname": "Food_HandleCup"
+    },
+    {
+      "Animgroup": "烹饪_杯",
+      "Animstate": "Use",
+      "Animname": "Food_DrinkWithCup"
+    },
+    {
+      "Animgroup": "烹饪_杯",
+      "Animstate": "UseOnTable",
+      "Animname": "HoldProps_SitDownToDrink"
+    },
+    {
+      "Animgroup": "烹饪_水果",
+      "Animstate": "Idle",
+      "Animname": "Food_HandleFruit"
+    },
+    {
+      "Animgroup": "烹饪_水果",
+      "Animstate": "Use",
+      "Animname": "Food_EatFruit"
+    },
+    {
+      "Animgroup": "烹饪_玻璃杯",
+      "Animstate": "Idle",
+      "Animname": "Food_HandleGlass"
+    },
+    {
+      "Animgroup": "烹饪_玻璃杯",
+      "Animstate": "Use",
+      "Animname": "Food_DrinkWithGlass"
+    },
+    {
+      "Animgroup": "烹饪_玻璃杯",
+      "Animstate": "UseOnTable",
+      "Animname": "HoldProps_SitDownToDrink"
+    },
+    {
+      "Animgroup": "烹饪_盘",
+      "Animstate": "Idle",
+      "Animname": "Food_HandlePlate"
+    },
+    {
+      "Animgroup": "烹饪_盘",
+      "Animstate": "Use",
+      "Animname": "Food_EatWithPlate"
+    },
+    {
+      "Animgroup": "烹饪_盘",
+      "Animstate": "UseOnTable",
+      "Animname": "Cook_EatOnTable_Bowl"
+    },
+    {
+      "Animgroup": "烹饪_碗",
+      "Animstate": "Idle",
+      "Animname": "Food_HandleBowl"
+    },
+    {
+      "Animgroup": "烹饪_碗",
+      "Animstate": "Use",
+      "Animname": "Food_EatWithBowl"
+    },
+    {
+      "Animgroup": "烹饪_碗",
+      "Animstate": "UseOnTable",
+      "Animname": "Cook_EatOnTable_Bowl"
+    },
+    {
+      "Animgroup": "相机",
+      "Animstate": "Idle",
+      "Animname": "TakeCameraIdle"
+    },
+    {
+      "Animgroup": "种子袋",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeE_Idle"
+    },
+    {
+      "Animgroup": "种子袋",
+      "Animstate": "Use",
+      "Animname": "HoldTypeE_Use"
+    },
+    {
+      "Animgroup": "种子袋",
+      "Animstate": "Use2",
+      "Animname": "HoldTypeE_Use2"
+    },
+    {
+      "Animgroup": "肥料",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeE_Idle"
+    },
+    {
+      "Animgroup": "肥料",
+      "Animstate": "Use",
+      "Animname": "HoldTypeE_Use"
+    },
+    {
+      "Animgroup": "蓝图木桩",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeC_Idle"
+    },
+    {
+      "Animgroup": "计算器",
+      "Animstate": "Equip",
+      "Animname": "Calculator_IdleStart"
+    },
+    {
+      "Animgroup": "计算器",
+      "Animstate": "Idle",
+      "Animname": "Calculator_Idle"
+    },
+    {
+      "Animgroup": "计算器",
+      "Animstate": "Unequip",
+      "Animname": "Calculator_IdleEnd"
+    },
+    {
+      "Animgroup": "计算器",
+      "Animstate": "Use",
+      "Animname": "Calculator_CalculatorPerform"
+    },
+    {
+      "Animgroup": "赶海钳",
+      "Animstate": "Idle",
+      "Animname": "ReachpliersIdle"
+    },
+    {
+      "Animgroup": "钓竿",
+      "Animstate": "Idle",
+      "Animname": "FishingRodIdle"
+    },
+    {
+      "Animgroup": "铲子",
+      "Animstate": "Idle",
+      "Animname": "ShovelIdle"
+    },
+    {
+      "Animgroup": "露卡",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeE_Idle"
+    },
+    {
+      "Animgroup": "驱虫香薰",
+      "Animstate": "Idle",
+      "Animname": "HoldTypeF_Idle"
+    },
+    {
+      "Animgroup": "驱虫香薰",
+      "Animstate": "Use",
+      "Animname": "HoldTypeF_Use"
+    },
+    {
+      "Animgroup": "驱虫香薰",
+      "Animstate": "Use2",
+      "Animname": "HoldTypeF_Use2"
+    }
+  ]
+}

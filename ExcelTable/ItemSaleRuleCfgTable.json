@@ -1,0 +1,156 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tag": "木材",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 10
+    },
+    {
+      "Id": 2,
+      "Tag": "木材",
+      "Quality": 1,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 10
+    },
+    {
+      "Id": 3,
+      "Tag": "Diy素材",
+      "Quality": 0,
+      "Remark": "所有可用于制作的基本素材",
+      "Priceparameter": 0.5,
+      "Maxnum": 10
+    },
+    {
+      "Id": 4,
+      "Tag": "Diy素材",
+      "Quality": 1,
+      "Remark": "所有可用于制作的基本素材",
+      "Priceparameter": 0.5,
+      "Maxnum": 10
+    },
+    {
+      "Id": 5,
+      "Tag": "Diy素材",
+      "Quality": 2,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 5
+    },
+    {
+      "Id": 6,
+      "Tag": "矿产",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 10
+    },
+    {
+      "Id": 7,
+      "Tag": "矿产",
+      "Quality": 1,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 5
+    },
+    {
+      "Id": 8,
+      "Tag": "昆虫",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 9,
+      "Tag": "昆虫",
+      "Quality": 2,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 10,
+      "Tag": "鱼",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 11,
+      "Tag": "鱼",
+      "Quality": 2,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 12,
+      "Tag": "赶海生物",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 13,
+      "Tag": "赶海生物",
+      "Quality": 2,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 14,
+      "Tag": "创想卡",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 15,
+      "Tag": "创想卡",
+      "Quality": 1,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 1
+    },
+    {
+      "Id": 16,
+      "Tag": "新春福袋用",
+      "Quality": 1,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 5
+    },
+    {
+      "Id": 17,
+      "Tag": "作物果实",
+      "Quality": 0,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 5
+    },
+    {
+      "Id": 18,
+      "Tag": "作物果实",
+      "Quality": 1,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 5
+    },
+    {
+      "Id": 19,
+      "Tag": "作物果实",
+      "Quality": 2,
+      "Remark": null,
+      "Priceparameter": 0.5,
+      "Maxnum": 3
+    }
+  ]
+}

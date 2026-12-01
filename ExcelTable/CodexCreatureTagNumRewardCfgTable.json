@@ -1,0 +1,67 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tag": "鱼",
+      "Creaturenum": 20,
+      "Randompoolid": 10001,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 2,
+      "Tag": "鱼",
+      "Creaturenum": 45,
+      "Randompoolid": 10002,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 3,
+      "Tag": "鱼",
+      "Creaturenum": 70,
+      "Randompoolid": 10003,
+      "Rewardshowtype": 1
+    },
+    {
+      "Id": 4,
+      "Tag": "赶海生物",
+      "Creaturenum": 10,
+      "Randompoolid": 10001,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 5,
+      "Tag": "赶海生物",
+      "Creaturenum": 20,
+      "Randompoolid": 10002,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 6,
+      "Tag": "赶海生物",
+      "Creaturenum": 30,
+      "Randompoolid": 10003,
+      "Rewardshowtype": 1
+    },
+    {
+      "Id": 7,
+      "Tag": "昆虫",
+      "Creaturenum": 15,
+      "Randompoolid": 10001,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 8,
+      "Tag": "昆虫",
+      "Creaturenum": 30,
+      "Randompoolid": 10002,
+      "Rewardshowtype": 0
+    },
+    {
+      "Id": 9,
+      "Tag": "昆虫",
+      "Creaturenum": 50,
+      "Randompoolid": 10003,
+      "Rewardshowtype": 1
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666281
+      },
+      "Owner": 0,
+      "Housetype": "HOUSE_TYPE_PLAYER_HOME",
+      "Sceneid": 80002,
+      "Locatingtool": 27012
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666280
+      },
+      "Owner": 0,
+      "Housetype": "HOUSE_TYPE_MUSEUM",
+      "Sceneid": 0,
+      "Locatingtool": 27010
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666279
+      },
+      "Owner": 1010,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_YUNGUO",
+      "Sceneid": 80004,
+      "Locatingtool": 27013
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666277
+      },
+      "Owner": 1009,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_YIZUOQI",
+      "Sceneid": 80005,
+      "Locatingtool": 27015
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666276
+      },
+      "Owner": 1011,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_DUOJIEMING",
+      "Sceneid": 80006,
+      "Locatingtool": 27016
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666275
+      },
+      "Owner": 12,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_MIANDUO",
+      "Sceneid": 80007,
+      "Locatingtool": 27017
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666274
+      },
+      "Owner": 1005,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_HUANXUE",
+      "Sceneid": 80008,
+      "Locatingtool": 27018
+    },
+    {
+      "Id": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": -516666273
+      },
+      "Owner": 3,
+      "Housetype": "HOUSE_TYPE_GELIAN_STORE",
+      "Sceneid": 9,
+      "Locatingtool": 27019
+    },
+    {
+      "Id": 10,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214521
+      },
+      "Owner": 1013,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_SAFEILI",
+      "Sceneid": 80010,
+      "Locatingtool": 27020
+    },
+    {
+      "Id": 11,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214522
+      },
+      "Owner": 0,
+      "Housetype": "HOUSE_TYPE_DOCK",
+      "Sceneid": 0,
+      "Locatingtool": 27025
+    },
+    {
+      "Id": 12,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214523
+      },
+      "Owner": 1017,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_HAPEINUO",
+      "Sceneid": 80012,
+      "Locatingtool": 27022
+    },
+    {
+      "Id": 13,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214524
+      },
+      "Owner": 1015,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_NALEINA",
+      "Sceneid": 80013,
+      "Locatingtool": 27023
+    },
+    {
+      "Id": 14,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214525
+      },
+      "Owner": 1008,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_REBEIER",
+      "Sceneid": 80014,
+      "Locatingtool": 27024
+    },
+    {
+      "Id": 15,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214526
+      },
+      "Owner": 0,
+      "Housetype": "HOUSE_TYPE_MAIN_LAND_STATION",
+      "Sceneid": 0,
+      "Locatingtool": 27021
+    },
+    {
+      "Id": 16,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214527
+      },
+      "Owner": 1019,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_HEYU",
+      "Sceneid": 80030,
+      "Locatingtool": 27026
+    },
+    {
+      "Id": 17,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214528
+      },
+      "Owner": 11,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_MANMAN",
+      "Sceneid": 80031,
+      "Locatingtool": 27027
+    },
+    {
+      "Id": 18,
+      "TextidName": {
+        "A558629AC86B2EC8": 1163214529
+      },
+      "Owner": 1018,
+      "Housetype": "HOUSE_TYPE_NPC_HOME_TIKA",
+      "Sceneid": 80032,
+      "Locatingtool": 27028
+    }
+  ]
+}

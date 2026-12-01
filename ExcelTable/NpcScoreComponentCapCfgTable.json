@@ -1,0 +1,382 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "QuestId": 1,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 2,
+      "QuestId": 1,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 3,
+      "QuestId": 1,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 4,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 5,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 6,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 7,
+      "QuestId": 5,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 8,
+      "QuestId": 5,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 9,
+      "QuestId": 5,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 10,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 11,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 12,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 13,
+      "QuestId": 7,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 14,
+      "QuestId": 7,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 15,
+      "QuestId": 7,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 16,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 17,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 18,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 19,
+      "QuestId": 9,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 20,
+      "QuestId": 9,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 21,
+      "QuestId": 9,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 22,
+      "QuestId": 10,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 23,
+      "QuestId": 10,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 24,
+      "QuestId": 10,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 25,
+      "QuestId": 11,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 26,
+      "QuestId": 11,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 27,
+      "QuestId": 11,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 28,
+      "QuestId": 12,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 29,
+      "QuestId": 12,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 30,
+      "QuestId": 12,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 31,
+      "QuestId": 13,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 32,
+      "QuestId": 13,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 33,
+      "QuestId": 13,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 34,
+      "QuestId": 14,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 35,
+      "QuestId": 14,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 36,
+      "QuestId": 14,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 37,
+      "QuestId": 15,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 38,
+      "QuestId": 15,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 39,
+      "QuestId": 15,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 40,
+      "QuestId": 16,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 41,
+      "QuestId": 16,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 42,
+      "QuestId": 16,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 43,
+      "QuestId": 17,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 44,
+      "QuestId": 17,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 45,
+      "QuestId": 17,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 46,
+      "QuestId": 18,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 47,
+      "QuestId": 18,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 48,
+      "QuestId": 18,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 49,
+      "QuestId": 19,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 50,
+      "QuestId": 19,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 51,
+      "QuestId": 19,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 52,
+      "QuestId": 20,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 53,
+      "QuestId": 20,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 54,
+      "QuestId": 20,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 55,
+      "QuestId": 21,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 56,
+      "QuestId": 21,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 57,
+      "QuestId": 21,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    },
+    {
+      "Id": 58,
+      "QuestId": 22,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 350
+    },
+    {
+      "Id": 59,
+      "QuestId": 22,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 250
+    },
+    {
+      "Id": 60,
+      "QuestId": 22,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 200
+    },
+    {
+      "Id": 61,
+      "QuestId": 23,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "Cap": 450
+    },
+    {
+      "Id": 62,
+      "QuestId": 23,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_STYLE",
+      "Cap": 350
+    },
+    {
+      "Id": 63,
+      "QuestId": 23,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_SUPPLEMENTARY",
+      "Cap": 600
+    }
+  ]
+}

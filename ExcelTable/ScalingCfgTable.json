@@ -1,0 +1,76 @@
+{
+  "Rows": [
+    {
+      "Scaleid": 1,
+      "Minsize": 1,
+      "Maxsize": 10,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 10,
+      "Maxsize": 20,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 20,
+      "Maxsize": 30,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 30,
+      "Maxsize": 40,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 40,
+      "Maxsize": 50,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 50,
+      "Maxsize": 60,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 60,
+      "Maxsize": 70,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 70,
+      "Maxsize": 80,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 80,
+      "Maxsize": 90,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 90,
+      "Maxsize": 100,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 100,
+      "Maxsize": 220,
+      "Scaling": 1
+    },
+    {
+      "Scaleid": 1,
+      "Minsize": 220,
+      "Maxsize": 99999,
+      "Scaling": 1
+    }
+  ]
+}

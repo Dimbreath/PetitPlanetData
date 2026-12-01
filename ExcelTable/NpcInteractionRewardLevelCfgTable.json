@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Interactionid": 13,
+      "Value": 1,
+      "Type": "tag",
+      "Reward": 30001,
+      "Spreward": false
+    },
+    {
+      "Id": 2,
+      "Interactionid": 13,
+      "Value": 1,
+      "Type": "id",
+      "Reward": 30141,
+      "Spreward": true
+    },
+    {
+      "Id": 3,
+      "Interactionid": 13,
+      "Value": 1,
+      "Type": "id",
+      "Reward": 30131,
+      "Spreward": false
+    },
+    {
+      "Id": 4,
+      "Interactionid": 13,
+      "Value": 1,
+      "Type": "id",
+      "Reward": 30138,
+      "Spreward": false
+    },
+    {
+      "Id": 5,
+      "Interactionid": 13,
+      "Value": 2,
+      "Type": "tag",
+      "Reward": 1627209080,
+      "Spreward": false
+    },
+    {
+      "Id": 6,
+      "Interactionid": 16,
+      "Value": 1,
+      "Type": "id",
+      "Reward": 152052,
+      "Spreward": false
+    }
+  ]
+}

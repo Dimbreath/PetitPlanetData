@@ -1,0 +1,104 @@
+{
+  "Rows": [
+    {
+      "Gamepoolid": 1,
+      "Gameid": 1,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 15,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 12,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 11,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 6,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 16,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 4,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 3,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 2,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 1,
+      "Gameid": 5,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 15,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 1,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 2,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 3,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 4,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 5,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 6,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 11,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 12,
+      "Weight": 100
+    },
+    {
+      "Gamepoolid": 2,
+      "Gameid": 16,
+      "Weight": 100
+    }
+  ]
+}

@@ -1,0 +1,7408 @@
+{
+  "Rows": [
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 128,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 14,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 157,
+      "TextidName": {
+        "A558629AC86B2EC8": 0
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 2,
+      "Num": [],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 10012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2080020678
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 8,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 26004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081122916
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152705
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152706
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152707
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具"
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152708
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 14,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27010,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152734
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27012,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152736
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27013,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152737
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27015,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152739
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27016,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152740
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27017,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152741
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27018,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152742
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 16,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 16,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27019,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152743
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152765
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152767
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27023,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152768
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152769
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152770
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152771
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152772
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 27028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2081152773
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -4,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -2,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -2,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -2,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80002,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485294
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 10,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80003,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485295
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485296
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485297
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 10,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80006,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485298
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 14,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": null
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 14,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80007,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485299
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 14,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80008,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485300
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 12,
+      "Houseareay2": 14,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80020,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485354
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80022,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485356
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80024,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485358
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80025,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485359
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80026,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485360
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80027,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485361
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80028,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485362
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80030,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485385
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80031,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485386
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80032,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485387
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80033,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485388
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80036,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485391
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 30,
+      "Houseareay2": 22,
+      "Zonepath": "ScriptData/ZoneRule/guangchang_2.asset",
+      "Option": 0,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 16,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 16,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80039,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485394
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 14,
+      "Houseareay2": 18,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80040,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485416
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 8,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80044,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485420
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80045,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485421
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80053,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485450
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80054,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485451
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80055,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485452
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80056,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485453
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80066,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485484
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 32,
+      "Houseareay2": 76,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80067,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485485
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80068,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485486
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80069,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485487
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80070,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485509
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80071,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485510
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 2,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": -2,
+      "Houseareay1": -2,
+      "Houseareax2": 12,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "树;矿石矿"
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu2.asset",
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "花;草;灌木;蘑菇;土坑;土包;花株"
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": "ScriptData/ZoneRule/ZoneRule_fangwu1.asset",
+      "Option": 1,
+      "Type": 1,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 5,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 80072,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086485511
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 10,
+      "Houseareay2": 12,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 82004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544878
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 12,
+      "Houseareax2": 0,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 4,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 82004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544878
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 12,
+      "Houseareax2": 0,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 3,
+      "Type": 1,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;植物;动物;服装"
+    },
+    {
+      "Id": 82004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544878
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 12,
+      "Houseareax2": 0,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 7,
+      "Type": 2,
+      "Num": [
+        1,
+        15
+      ],
+      "Tag": "矿石矿"
+    },
+    {
+      "Id": 82004,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544878
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 12,
+      "Houseareax2": 0,
+      "Houseareay2": 10,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    },
+    {
+      "Id": 82005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544879
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 18,
+      "Houseareay2": 16,
+      "Zonepath": null,
+      "Option": 3,
+      "Type": 0,
+      "Num": [],
+      "Tag": "素材;特殊道具;家具;动物;服装;食物"
+    },
+    {
+      "Id": 82005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544879
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 18,
+      "Houseareay2": 16,
+      "Zonepath": null,
+      "Option": 7,
+      "Type": 0,
+      "Num": [],
+      "Tag": null
+    },
+    {
+      "Id": 82005,
+      "TextidName": {
+        "A558629AC86B2EC8": 2086544879
+      },
+      "Houseareax1": 0,
+      "Houseareay1": 0,
+      "Houseareax2": 18,
+      "Houseareay2": 16,
+      "Zonepath": null,
+      "Option": 6,
+      "Type": 1,
+      "Num": [],
+      "Tag": "建筑"
+    }
+  ]
+}

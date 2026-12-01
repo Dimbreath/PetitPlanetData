@@ -1,0 +1,73 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Gamename": "SNOWDRIFT",
+      "Startconditiontype": 2,
+      "Startconditionid": "SURFACESNOW",
+      "Refreshtime": 1,
+      "Ecologyregioncfgid": 16,
+      "Randompoolid": 70003,
+      "Nummax": 5,
+      "Pos1nummax": 2,
+      "Pos2nummax": 3,
+      "Space1num": "2,2:1:30269;4,4:1:30270;4,2:1:30270;3,2:1:30270",
+      "Space2num": "2,2:1:30271;4,4:1:30272",
+      "Defaultsize": 0,
+      "Blacklist1": [
+        2076,
+        2077,
+        2078,
+        1837,
+        2094,
+        150084,
+        1854,
+        2139,
+        2285,
+        2180,
+        2447,
+        1291,
+        2257,
+        2448,
+        2456,
+        1269,
+        2194,
+        10183,
+        10188,
+        2000002
+      ]
+    },
+    {
+      "Id": 2,
+      "Gamename": "SNOWBALL",
+      "Startconditiontype": 2,
+      "Startconditionid": "SURFACESNOW",
+      "Refreshtime": 1,
+      "Ecologyregioncfgid": 16,
+      "Randompoolid": 70004,
+      "Nummax": 8,
+      "Pos1nummax": 0,
+      "Pos2nummax": 0,
+      "Space1num": null,
+      "Space2num": "30273",
+      "Defaultsize": 0.15,
+      "Blacklist1": []
+    },
+    {
+      "Id": 3,
+      "Gamename": "SNOWBALL",
+      "Startconditiontype": 2,
+      "Startconditionid": "SURFACESNOW",
+      "Refreshtime": 1,
+      "Ecologyregioncfgid": 16,
+      "Randompoolid": 70004,
+      "Nummax": 99,
+      "Pos1nummax": 0,
+      "Pos2nummax": 0,
+      "Space1num": "15227",
+      "Space2num": "30273",
+      "Defaultsize": 0.15,
+      "Blacklist1": []
+    }
+  ]
+}

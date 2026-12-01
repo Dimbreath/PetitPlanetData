@@ -1,0 +1,270 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402510
+      },
+      "Isprimary": 0,
+      "Storegroupid": 1,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 2,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402511
+      },
+      "Isprimary": 0,
+      "Storegroupid": 2,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 3,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402512
+      },
+      "Isprimary": 0,
+      "Storegroupid": 3,
+      "Goodsnum": 3,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 4,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402513
+      },
+      "Isprimary": 0,
+      "Storegroupid": 4,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 5,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402514
+      },
+      "Isprimary": 0,
+      "Storegroupid": 5,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 6,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402515
+      },
+      "Isprimary": 0,
+      "Storegroupid": 6,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 7,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402516
+      },
+      "Isprimary": 0,
+      "Storegroupid": 7,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 8,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402517
+      },
+      "Isprimary": 0,
+      "Storegroupid": 8,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 9,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_FIXED",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Furniture.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 1392402518
+      },
+      "Isprimary": 0,
+      "Storegroupid": 14,
+      "Goodsnum": 0,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 10,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DIRECT_BUY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Thing.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804898
+      },
+      "Isprimary": 0,
+      "Storegroupid": 13,
+      "Goodsnum": 0,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 11,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804899
+      },
+      "Isprimary": 0,
+      "Storegroupid": 9,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 12,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804900
+      },
+      "Isprimary": 0,
+      "Storegroupid": 10,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 13,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804901
+      },
+      "Isprimary": 0,
+      "Storegroupid": 11,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 14,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804902
+      },
+      "Isprimary": 0,
+      "Storegroupid": 12,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    },
+    {
+      "Id": 15,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_FIXED",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Furniture.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804903
+      },
+      "Isprimary": 0,
+      "Storegroupid": 88,
+      "Goodsnum": 0,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 17,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_FIXED",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Furniture.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804905
+      },
+      "Isprimary": 0,
+      "Storegroupid": 86,
+      "Goodsnum": 0,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 18,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804906
+      },
+      "Isprimary": 0,
+      "Storegroupid": 85,
+      "Goodsnum": 8,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 20,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_FIXED",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804929
+      },
+      "Isprimary": 0,
+      "Storegroupid": 87,
+      "Goodsnum": 0,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 1
+    },
+    {
+      "Id": 21,
+      "Tabstype": "TV_SHOP_TABS_LUOMI",
+      "Pagetype": "TV_SHOP_PAGE_DAILY",
+      "Icon": "UISprite/Load/TVShopping/Img_TVShopping_Tab_Daily.png",
+      "TextidPagename": {
+        "A558629AC86B2EC8": 214804930
+      },
+      "Isprimary": 0,
+      "Storegroupid": 16,
+      "Goodsnum": 1,
+      "Freshweightfactor": 0,
+      "Isguestavailable": 0
+    }
+  ]
+}

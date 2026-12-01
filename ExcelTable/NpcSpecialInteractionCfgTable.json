@@ -1,0 +1,121 @@
+{
+  "Rows": [
+    {
+      "Id": 2,
+      "Npcid": 12,
+      "Interactiontype": "RANDOM_GIFT",
+      "Costs": "TAG|创想卡|2",
+      "Paramstr": "991205",
+      "Dailylimit": 1,
+      "Rewardlimit": true
+    },
+    {
+      "Id": 3,
+      "Npcid": 1011,
+      "Interactiontype": "HAT_MERCHANT",
+      "Costs": null,
+      "Paramstr": "1",
+      "Dailylimit": 2,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 4,
+      "Npcid": 1005,
+      "Interactiontype": "RANDOM_GIFT",
+      "Costs": null,
+      "Paramstr": "90005",
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 8,
+      "Npcid": 1009,
+      "Interactiontype": "INSECT_FIGHT",
+      "Costs": null,
+      "Paramstr": "{\"win_reward\": 1313, \"lose_reward\": 1314, \"race_config\": [{\"tag_id\": 33, \"weight\": 100, \"star\": [20, 60, 20], \"rank\": [30, 50, 20],\"exclude_tag_ids\":[10002] }], \"rank_point\": [5, 20, 30] }",
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 9,
+      "Npcid": 1013,
+      "Interactiontype": "DISPATCH",
+      "Costs": null,
+      "Paramstr": "{\"reward_letter_id\": 3412, \"pending_timeout\": 1800, \"dispatch_offset\": 2}",
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 10,
+      "Npcid": 1008,
+      "Interactiontype": "RANDOM_GIFT",
+      "Costs": null,
+      "Paramstr": "90007",
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 11,
+      "Npcid": 1015,
+      "Interactiontype": "ATTRACTION",
+      "Costs": null,
+      "Paramstr": "{\"duration\": 300, \"prepare_timeout\": 600, \"ecology\": [ {\"id\": 10021000, \"weight\": 10}, { \"id\": 10022000, \"weight\": 10}, { \"id\": 10041000, \"weight\": 10}, { \"id\": 10042000, \"weight\": 20 }, {\"id\": 40041000, \"weight\": 10}, {\"id\": 40042000, \"weight\": 10}, {\"id\": 40021000, \"weight\": 10}, {\"id\": 40022000, \"weight\": 10} ], \"ecology_count\": 5, \"distance\": 5}",
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 12,
+      "Npcid": 1017,
+      "Interactiontype": "QUIZ",
+      "Costs": null,
+      "Paramstr": "{\"quiz_id_begin\": 1, \"quiz_id_end\": 20, \"reward_id\": 101705, \"lose_reward_id\": 101706}",
+      "Dailylimit": 1,
+      "Rewardlimit": true
+    },
+    {
+      "Id": 13,
+      "Npcid": 1008,
+      "Interactiontype": "GEM",
+      "Costs": null,
+      "Paramstr": "{\"favor_level\": 4}",
+      "Dailylimit": 3,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 14,
+      "Npcid": 11,
+      "Interactiontype": "QTE",
+      "Costs": null,
+      "Paramstr": null,
+      "Dailylimit": 1,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 15,
+      "Npcid": 11,
+      "Interactiontype": "QTE",
+      "Costs": null,
+      "Paramstr": null,
+      "Dailylimit": 999,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 16,
+      "Npcid": 1008,
+      "Interactiontype": "GEM",
+      "Costs": null,
+      "Paramstr": "{\"favor_level\": 0}",
+      "Dailylimit": 999,
+      "Rewardlimit": false
+    },
+    {
+      "Id": 17,
+      "Npcid": 11,
+      "Interactiontype": "QTE",
+      "Costs": null,
+      "Paramstr": null,
+      "Dailylimit": 999,
+      "Rewardlimit": false
+    }
+  ]
+}

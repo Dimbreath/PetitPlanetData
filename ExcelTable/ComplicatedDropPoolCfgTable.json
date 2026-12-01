@@ -1,0 +1,149 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Randompoollist": "1128",
+      "Weight": 200
+    },
+    {
+      "Id": 2,
+      "Randompoollist": "1001",
+      "Weight": 200
+    },
+    {
+      "Id": 3,
+      "Randompoollist": "1128",
+      "Weight": 200
+    },
+    {
+      "Id": 3,
+      "Randompoollist": "90007",
+      "Weight": 50
+    },
+    {
+      "Id": 3,
+      "Randompoollist": "1001",
+      "Weight": 100
+    },
+    {
+      "Id": 4,
+      "Randompoollist": "1128,1128,1128,1128,1128,1128,1128,1128,1128,1128,1128,1128,1128,1128,1128",
+      "Weight": 100
+    },
+    {
+      "Id": 5,
+      "Randompoollist": "1128",
+      "Weight": 101
+    },
+    {
+      "Id": 6,
+      "Randompoollist": "1128",
+      "Weight": 50
+    },
+    {
+      "Id": 6,
+      "Randompoollist": "1128,1128",
+      "Weight": 50
+    },
+    {
+      "Id": 7,
+      "Randompoollist": "1128,1128,1128",
+      "Weight": 103
+    },
+    {
+      "Id": 8,
+      "Randompoollist": "1128,1128",
+      "Weight": 104
+    },
+    {
+      "Id": 9,
+      "Randompoollist": "1173",
+      "Weight": 0
+    },
+    {
+      "Id": 10,
+      "Randompoollist": "1174",
+      "Weight": 0
+    },
+    {
+      "Id": 11,
+      "Randompoollist": "1175",
+      "Weight": 0
+    },
+    {
+      "Id": 12,
+      "Randompoollist": "1176",
+      "Weight": 0
+    },
+    {
+      "Id": 13,
+      "Randompoollist": "1177",
+      "Weight": 0
+    },
+    {
+      "Id": 14,
+      "Randompoollist": "1178",
+      "Weight": 0
+    },
+    {
+      "Id": 15,
+      "Randompoollist": "1179",
+      "Weight": 0
+    },
+    {
+      "Id": 16,
+      "Randompoollist": "1180",
+      "Weight": 0
+    },
+    {
+      "Id": 17,
+      "Randompoollist": "1181",
+      "Weight": 0
+    },
+    {
+      "Id": 18,
+      "Randompoollist": "1182",
+      "Weight": 0
+    },
+    {
+      "Id": 19,
+      "Randompoollist": "1183",
+      "Weight": 0
+    },
+    {
+      "Id": 20,
+      "Randompoollist": "1184",
+      "Weight": 0
+    },
+    {
+      "Id": 21,
+      "Randompoollist": "1185",
+      "Weight": 0
+    },
+    {
+      "Id": 22,
+      "Randompoollist": "1186",
+      "Weight": 0
+    },
+    {
+      "Id": 23,
+      "Randompoollist": "1187",
+      "Weight": 0
+    },
+    {
+      "Id": 24,
+      "Randompoollist": "1188",
+      "Weight": 0
+    },
+    {
+      "Id": 25,
+      "Randompoollist": "1189",
+      "Weight": 0
+    },
+    {
+      "Id": 26,
+      "Randompoollist": "1190",
+      "Weight": 0
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Volumeratio": 17,
+      "Risetime": 6,
+      "Radiusofrevolution": 450,
+      "Inclination": 142,
+      "Azimuth": 119,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 2,
+      "Volumeratio": 13,
+      "Risetime": 9,
+      "Radiusofrevolution": 440,
+      "Inclination": 529,
+      "Azimuth": 105,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 3,
+      "Volumeratio": 25,
+      "Risetime": 10,
+      "Radiusofrevolution": 453,
+      "Inclination": 142,
+      "Azimuth": 381,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 4,
+      "Volumeratio": 15,
+      "Risetime": 13,
+      "Radiusofrevolution": 460,
+      "Inclination": 206,
+      "Azimuth": 485,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 5,
+      "Volumeratio": 20,
+      "Risetime": 15,
+      "Radiusofrevolution": 450,
+      "Inclination": 157,
+      "Azimuth": 359,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 6,
+      "Volumeratio": 23,
+      "Risetime": 17,
+      "Radiusofrevolution": 440,
+      "Inclination": 158,
+      "Azimuth": 214,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 7,
+      "Volumeratio": 17,
+      "Risetime": 20,
+      "Radiusofrevolution": 465,
+      "Inclination": 150,
+      "Azimuth": 3,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 8,
+      "Volumeratio": 21,
+      "Risetime": 22,
+      "Radiusofrevolution": 460,
+      "Inclination": 159,
+      "Azimuth": 556,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 9,
+      "Volumeratio": 19,
+      "Risetime": 1,
+      "Radiusofrevolution": 460,
+      "Inclination": 527,
+      "Azimuth": 98,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    },
+    {
+      "Id": 10,
+      "Volumeratio": 20,
+      "Risetime": 4,
+      "Radiusofrevolution": 460,
+      "Inclination": 164,
+      "Azimuth": 210,
+      "Periodofrevolution": 24,
+      "Timelock": 12,
+      "Firstreward": 0,
+      "Npcluka": 0
+    }
+  ]
+}

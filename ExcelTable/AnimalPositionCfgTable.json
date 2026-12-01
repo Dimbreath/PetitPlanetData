@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Positionid": 1,
+      "Attachmentid": 4,
+      "Name": "1号NPC位"
+    },
+    {
+      "Positionid": 2,
+      "Attachmentid": 5,
+      "Name": "2号NPC位"
+    },
+    {
+      "Positionid": 3,
+      "Attachmentid": 6,
+      "Name": "3号NPC位"
+    }
+  ]
+}

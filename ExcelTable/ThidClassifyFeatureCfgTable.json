@@ -1,0 +1,193 @@
+{
+  "Rows": [
+    {
+      "Thidid": 80102,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 80105,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 80106,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 80107,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 80108,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 90301,
+      "Idle": 1,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 90302,
+      "Idle": 1,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 90303,
+      "Idle": 1,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 90304,
+      "Idle": 1,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 90310,
+      "Idle": 1,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150102,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 25,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150103,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 26,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150202,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 2,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150203,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 3,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150207,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 18,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150208,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 17,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150209,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 20,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150210,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 19,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150211,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 28,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150212,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 27,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 150301,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 24,
+      "Disableexpression": 0
+    },
+    {
+      "Thidid": 160101,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    },
+    {
+      "Thidid": 160102,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    },
+    {
+      "Thidid": 170101,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    },
+    {
+      "Thidid": 170102,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    },
+    {
+      "Thidid": 180101,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    },
+    {
+      "Thidid": 180102,
+      "Idle": 0,
+      "Ifchangehairdecor": 0,
+      "Hairdecor": 0,
+      "Disableexpression": 1
+    }
+  ]
+}

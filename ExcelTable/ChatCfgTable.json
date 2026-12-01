@@ -1,0 +1,26 @@
+{
+  "Rows": [
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": -77906992
+      },
+      "Permissiontype": 0,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -1968894509
+      },
+      "Initialchoice": 1
+    },
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": -77906991
+      },
+      "Permissiontype": 1,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": -1968894508
+      },
+      "Initialchoice": 0
+    }
+  ]
+}

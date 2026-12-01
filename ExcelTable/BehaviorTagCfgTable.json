@@ -1,0 +1,340 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Title": "移动家具",
+      "Tag0": "移动家具",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 2,
+      "Title": "钓鱼",
+      "Tag0": "钓鱼",
+      "Tag1": "采集",
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 3,
+      "Title": "赶海",
+      "Tag0": "赶海",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 4,
+      "Title": "砍树",
+      "Tag0": "砍树",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 5,
+      "Title": "摇树",
+      "Tag0": "摇树",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 6,
+      "Title": "切换工具",
+      "Tag0": "切换工具",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 7,
+      "Title": "捡东西",
+      "Tag0": "捡东西",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 8,
+      "Title": "坐",
+      "Tag0": "坐",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 9,
+      "Title": "躺",
+      "Tag0": "躺",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 10,
+      "Title": "对话",
+      "Tag0": "对话",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 11,
+      "Title": "手持物品",
+      "Tag0": "手持物品",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 12,
+      "Title": "放下物品",
+      "Tag0": "放下物品",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 13,
+      "Title": "拍照",
+      "Tag0": "拍照",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 14,
+      "Title": "播放蒙太奇",
+      "Tag0": "播放蒙太奇",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 15,
+      "Title": "捕虫",
+      "Tag0": "捕虫",
+      "Tag1": "采集",
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 18,
+      "Title": "站起",
+      "Tag0": "站起",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 19,
+      "Title": "起床",
+      "Tag0": "起床",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 20,
+      "Title": "睡觉",
+      "Tag0": "睡觉",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 21,
+      "Title": "醒来",
+      "Tag0": "醒来",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 22,
+      "Title": "沉思",
+      "Tag0": "沉思",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 23,
+      "Title": "玩家反应",
+      "Tag0": "玩家反应",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 24,
+      "Title": "牵手",
+      "Tag0": "牵手",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 1001,
+      "Title": "观察虫虫",
+      "Tag0": "观察虫虫",
+      "Tag1": "休闲",
+      "Tag2": "观察",
+      "Tag3": null
+    },
+    {
+      "Id": 1002,
+      "Title": "读书",
+      "Tag0": "读书",
+      "Tag1": "休闲",
+      "Tag2": "读书",
+      "Tag3": null
+    },
+    {
+      "Id": 9999,
+      "Title": "其他通用交互",
+      "Tag0": null,
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 10000,
+      "Title": "做体操",
+      "Tag0": "做体操",
+      "Tag1": "休闲",
+      "Tag2": "体操",
+      "Tag3": null
+    },
+    {
+      "Id": 10001,
+      "Title": "做瑜伽",
+      "Tag0": "做瑜伽",
+      "Tag1": "休闲",
+      "Tag2": "瑜伽",
+      "Tag3": null
+    },
+    {
+      "Id": 10002,
+      "Title": "跳舞",
+      "Tag0": "跳舞",
+      "Tag1": "跳舞",
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 10003,
+      "Title": "赠花开始",
+      "Tag0": null,
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90000,
+      "Title": "使用一个未知的演出道具（漏配了）",
+      "Tag0": null,
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90001,
+      "Title": "使用计算器",
+      "Tag0": "使用计算器",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90002,
+      "Title": "使用芒草扫把",
+      "Tag0": "使用芒草扫把",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90003,
+      "Title": "使用相机",
+      "Tag0": "使用相机",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90004,
+      "Title": "使用礼物盒",
+      "Tag0": "使用礼物盒",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90005,
+      "Title": "使用多多纸板",
+      "Tag0": "使用多多纸板",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90006,
+      "Title": "使用罗罗纸板",
+      "Tag0": "使用罗罗纸板",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90007,
+      "Title": "使用饮料（测试用）",
+      "Tag0": "使用饮料（测试用）",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90008,
+      "Title": "使用植物学",
+      "Tag0": "使用植物学",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90009,
+      "Title": "使用游园会烟花",
+      "Tag0": "使用游园会烟花",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90010,
+      "Title": "使用星红烟花",
+      "Tag0": "使用星红烟花",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90011,
+      "Title": "使用星绿烟花",
+      "Tag0": "使用星绿烟花",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    },
+    {
+      "Id": 90012,
+      "Title": "使用星蓝烟花",
+      "Tag0": "使用星蓝烟花",
+      "Tag1": null,
+      "Tag2": null,
+      "Tag3": null
+    }
+  ]
+}

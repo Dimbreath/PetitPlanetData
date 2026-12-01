@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Coinid": 200010,
+      "Exchangecoinid": 200019,
+      "Exchangerate": 1
+    },
+    {
+      "Coinid": 200014,
+      "Exchangecoinid": 200002,
+      "Exchangerate": 1
+    },
+    {
+      "Coinid": 200020,
+      "Exchangecoinid": 200010,
+      "Exchangerate": 80
+    },
+    {
+      "Coinid": 200020,
+      "Exchangecoinid": 200019,
+      "Exchangerate": 80
+    },
+    {
+      "Coinid": 200029,
+      "Exchangecoinid": 200010,
+      "Exchangerate": 60
+    },
+    {
+      "Coinid": 200029,
+      "Exchangecoinid": 200019,
+      "Exchangerate": 60
+    }
+  ]
+}

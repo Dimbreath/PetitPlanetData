@@ -1,0 +1,556 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478689605
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837874229
+      },
+      "Practicetime": 20625,
+      "Gametime": 64375,
+      "Practicebpm": 90,
+      "Totalpoints": 26,
+      "Totalscore": 4120,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 110,
+      "Gamemusic": "632612328,1273938234",
+      "Gametimejson": "Data/Json/RhythmShow/SpaceWalking_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/StarRoamingGuide",
+      "Previewmusic": "632612328,1273938234"
+    },
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478689604
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837874228
+      },
+      "Practicetime": 20625,
+      "Gametime": 64375,
+      "Practicebpm": 90,
+      "Totalpoints": 34,
+      "Totalscore": 5080,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 110,
+      "Gamemusic": "632612328,1273938234",
+      "Gametimejson": "Data/Json/RhythmShow/SpaceWalking_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/StarRoamingGuide",
+      "Previewmusic": "632612328,1273938234"
+    },
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478689603
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837874227
+      },
+      "Practicetime": 20625,
+      "Gametime": 64375,
+      "Practicebpm": 90,
+      "Totalpoints": 47,
+      "Totalscore": 6640,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 110,
+      "Gamemusic": "632612328,1273938234",
+      "Gametimejson": "Data/Json/RhythmShow/SpaceWalking_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/StarRoamingGuide",
+      "Previewmusic": "632612328,1273938234"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478688644
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837873268
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 32,
+      "Totalscore": 4840,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 150,
+      "Gamemusic": "632612328,1820555457",
+      "Gametimejson": "Data/Json/RhythmShow/SummerWithoutHomework_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/NoHomeworkSummer",
+      "Previewmusic": "632612328,1820555457"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478688643
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837873267
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 47,
+      "Totalscore": 6640,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 150,
+      "Gamemusic": "632612328,1820555457",
+      "Gametimejson": "Data/Json/RhythmShow/SummerWithoutHomework_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/NoHomeworkSummer",
+      "Previewmusic": "632612328,1820555457"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478688642
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837873266
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 64,
+      "Totalscore": 8680,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 150,
+      "Gamemusic": "632612328,1820555457",
+      "Gametimejson": "Data/Json/RhythmShow/SummerWithoutHomework_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/NoHomeworkSummer",
+      "Previewmusic": "632612328,1820555457"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478687683
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837872307
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 30,
+      "Totalscore": 4600,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1839845258",
+      "Gametimejson": "Data/Json/RhythmShow/LetWindGo_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/OutingInProgress",
+      "Previewmusic": "632612328,1839845258"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478687682
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837872306
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 42,
+      "Totalscore": 6040,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1839845258",
+      "Gametimejson": "Data/Json/RhythmShow/LetWindGo_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/OutingInProgress",
+      "Previewmusic": "632612328,1839845258"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478687681
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837872305
+      },
+      "Practicetime": 20625,
+      "Gametime": 88500,
+      "Practicebpm": 90,
+      "Totalpoints": 48,
+      "Totalscore": 6760,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1839845258",
+      "Gametimejson": "Data/Json/RhythmShow/LetWindGo_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/OutingInProgress",
+      "Previewmusic": "632612328,1839845258"
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478686722
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837871346
+      },
+      "Practicetime": 20625,
+      "Gametime": 77500,
+      "Practicebpm": 90,
+      "Totalpoints": 36,
+      "Totalscore": 5320,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 132,
+      "Gamemusic": "632612328,1333898704",
+      "Gametimejson": "Data/Json/RhythmShow/WhyNotDance_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Why_Don’t_We_Dance",
+      "Previewmusic": "632612328,1333898704"
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478686721
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837871345
+      },
+      "Practicetime": 20625,
+      "Gametime": 77500,
+      "Practicebpm": 90,
+      "Totalpoints": 48,
+      "Totalscore": 6760,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 132,
+      "Gamemusic": "632612328,1333898704",
+      "Gametimejson": "Data/Json/RhythmShow/WhyNotDance_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Why_Don’t_We_Dance",
+      "Previewmusic": "632612328,1333898704"
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478686720
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837871344
+      },
+      "Practicetime": 20625,
+      "Gametime": 77500,
+      "Practicebpm": 90,
+      "Totalpoints": 61,
+      "Totalscore": 8320,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 132,
+      "Gamemusic": "632612328,1333898704",
+      "Gametimejson": "Data/Json/RhythmShow/WhyNotDance_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Why_Don’t_We_Dance",
+      "Previewmusic": "632612328,1333898704"
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478685761
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837870385
+      },
+      "Practicetime": 20625,
+      "Gametime": 94000,
+      "Practicebpm": 90,
+      "Totalpoints": 36,
+      "Totalscore": 5320,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 118,
+      "Gamemusic": "632612328,2008487646",
+      "Gametimejson": "Data/Json/RhythmShow/FlashOfInsight_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/3pm_Eureka",
+      "Previewmusic": "632612328,2008487646"
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478685760
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837870384
+      },
+      "Practicetime": 20625,
+      "Gametime": 94000,
+      "Practicebpm": 90,
+      "Totalpoints": 54,
+      "Totalscore": 7480,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 118,
+      "Gamemusic": "632612328,2008487646",
+      "Gametimejson": "Data/Json/RhythmShow/FlashOfInsight_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/3pm_Eureka",
+      "Previewmusic": "632612328,2008487646"
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478685759
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837870383
+      },
+      "Practicetime": 20625,
+      "Gametime": 94000,
+      "Practicebpm": 90,
+      "Totalpoints": 74,
+      "Totalscore": 9880,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 118,
+      "Gamemusic": "632612328,2008487646",
+      "Gametimejson": "Data/Json/RhythmShow/FlashOfInsight_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/3pm_Eureka",
+      "Previewmusic": "632612328,2008487646"
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478684800
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837869424
+      },
+      "Practicetime": 20625,
+      "Gametime": 100000,
+      "Practicebpm": 90,
+      "Totalpoints": 35,
+      "Totalscore": 5200,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1946799514",
+      "Gametimejson": "Data/Json/RhythmShow/RoadTrip_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Wheels,_Wings_And_Wanderlust",
+      "Previewmusic": "632612328,1946799514"
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478684799
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837869423
+      },
+      "Practicetime": 20625,
+      "Gametime": 100000,
+      "Practicebpm": 90,
+      "Totalpoints": 54,
+      "Totalscore": 7480,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1946799514",
+      "Gametimejson": "Data/Json/RhythmShow/RoadTrip_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Wheels,_Wings_And_Wanderlust",
+      "Previewmusic": "632612328,1946799514"
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478684798
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837869422
+      },
+      "Practicetime": 20625,
+      "Gametime": 100000,
+      "Practicebpm": 90,
+      "Totalpoints": 60,
+      "Totalscore": 8200,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 170,
+      "Gamemusic": "632612328,1946799514",
+      "Gametimejson": "Data/Json/RhythmShow/RoadTrip_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Wheels,_Wings_And_Wanderlust",
+      "Previewmusic": "632612328,1946799514"
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478683839
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837868463
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 36,
+      "Totalscore": 5320,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,2583538684",
+      "Gametimejson": "Data/Json/RhythmShow/GoParty_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Let’s_Go_Party_Patrol",
+      "Previewmusic": "632612328,2583538684"
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478683838
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837868462
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 58,
+      "Totalscore": 7960,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,2583538684",
+      "Gametimejson": "Data/Json/RhythmShow/GoParty_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Let’s_Go_Party_Patrol",
+      "Previewmusic": "632612328,2583538684"
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478683837
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837868461
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 79,
+      "Totalscore": 10480,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,2583538684",
+      "Gametimejson": "Data/Json/RhythmShow/GoParty_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Let’s_Go_Party_Patrol",
+      "Previewmusic": "632612328,2583538684"
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478682878
+      },
+      "Level": 0,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837867502
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 40,
+      "Totalscore": 5800,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,751218067",
+      "Gametimejson": "Data/Json/RhythmShow/SunshineOutWindow_Easy.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Another_Beautiful_Day",
+      "Previewmusic": "632612328,751218067"
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478682877
+      },
+      "Level": 1,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837867501
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 50,
+      "Totalscore": 7000,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,751218067",
+      "Gametimejson": "Data/Json/RhythmShow/SunshineOutWindow_Normal.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Another_Beautiful_Day",
+      "Previewmusic": "632612328,751218067"
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -1478682876
+      },
+      "Level": 2,
+      "TextidLeveldesc": {
+        "A558629AC86B2EC8": -1837867500
+      },
+      "Practicetime": 20625,
+      "Gametime": 98000,
+      "Practicebpm": 90,
+      "Totalpoints": 66,
+      "Totalscore": 8920,
+      "Practicemusic": "632612328,1370154676",
+      "Practicetimejson": "Data/Json/RhythmShow/EasyRhythmPracticeTime.json",
+      "Gamebpm": 124,
+      "Gamemusic": "632612328,751218067",
+      "Gametimejson": "Data/Json/RhythmShow/SunshineOutWindow_Hard.json",
+      "Endmusic": "632612328,1229979071",
+      "Theme": "UISprite/Load/GalacticBazaarDancing/Another_Beautiful_Day",
+      "Previewmusic": "632612328,751218067"
+    }
+  ]
+}

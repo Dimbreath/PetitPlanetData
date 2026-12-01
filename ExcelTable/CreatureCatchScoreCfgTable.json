@@ -1,0 +1,333 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_bite_easy_river",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 2,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_bite_easy_sea",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 3,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_bite_hard_river",
+      "Typetag": null,
+      "Score": 3
+    },
+    {
+      "Id": 4,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_bite_normal_river",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 5,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_run_hard25_sea",
+      "Typetag": null,
+      "Score": 3
+    },
+    {
+      "Id": 6,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "big_run_normal15_sea",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 7,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_bite_easy_river",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 8,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_bite_easy_sea",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 9,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_bite_normal_river",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 10,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_bite_normal2_river",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 11,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_run_easy_sea",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 12,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_run_hard22_sea",
+      "Typetag": null,
+      "Score": 3
+    },
+    {
+      "Id": 13,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "mid_run_normal12_sea",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 14,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_bite_easy_river_groupfish",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 15,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_bite_easy_sea_groupfish",
+      "Typetag": null,
+      "Score": 1
+    },
+    {
+      "Id": 16,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_bite_normal_river_groupfish",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 17,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_bite_normal2_river_groupfish",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 18,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_run_hard22_sea_groupfish",
+      "Typetag": null,
+      "Score": 3
+    },
+    {
+      "Id": 19,
+      "Creaturetag": "鱼",
+      "Radartrackingtypeid": "small_run_normal12_sea_groupfish",
+      "Typetag": null,
+      "Score": 2
+    },
+    {
+      "Id": 20,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蝴蝶",
+      "Score": 2
+    },
+    {
+      "Id": 21,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "飞行甲虫",
+      "Score": 3
+    },
+    {
+      "Id": 22,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "地面甲虫",
+      "Score": 1
+    },
+    {
+      "Id": 23,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "树干甲虫",
+      "Score": 2
+    },
+    {
+      "Id": 24,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "灌木甲虫",
+      "Score": 1
+    },
+    {
+      "Id": 25,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蜻蜓",
+      "Score": 3
+    },
+    {
+      "Id": 26,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蜜蜂",
+      "Score": 2
+    },
+    {
+      "Id": 27,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "飞蛾",
+      "Score": 2
+    },
+    {
+      "Id": 28,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "萤火虫",
+      "Score": 1
+    },
+    {
+      "Id": 29,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "螳螂",
+      "Score": 3
+    },
+    {
+      "Id": 30,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蜗牛",
+      "Score": 1
+    },
+    {
+      "Id": 31,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "壁虎",
+      "Score": 3
+    },
+    {
+      "Id": 32,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蚂蚁",
+      "Score": 1
+    },
+    {
+      "Id": 33,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "鼠妇",
+      "Score": 1
+    },
+    {
+      "Id": 34,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蝉",
+      "Score": 2
+    },
+    {
+      "Id": 35,
+      "Creaturetag": "昆虫",
+      "Radartrackingtypeid": null,
+      "Typetag": "蝗虫",
+      "Score": 2
+    },
+    {
+      "Id": 36,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "螃蟹",
+      "Score": 2
+    },
+    {
+      "Id": 37,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "寄居蟹",
+      "Score": 1
+    },
+    {
+      "Id": 38,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "虾",
+      "Score": 2
+    },
+    {
+      "Id": 39,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "龙虾",
+      "Score": 3
+    },
+    {
+      "Id": 40,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "海蝴蝶",
+      "Score": 1
+    },
+    {
+      "Id": 41,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "贝壳",
+      "Score": 1
+    },
+    {
+      "Id": 42,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "海胆",
+      "Score": 1
+    },
+    {
+      "Id": 43,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "鳌虾",
+      "Score": 3
+    },
+    {
+      "Id": 44,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "海星",
+      "Score": 1
+    },
+    {
+      "Id": 45,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "螺",
+      "Score": 1
+    },
+    {
+      "Id": 46,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "深水虱",
+      "Score": 1
+    },
+    {
+      "Id": 47,
+      "Creaturetag": "赶海生物",
+      "Radartrackingtypeid": null,
+      "Typetag": "软体动物",
+      "Score": 1
+    }
+  ]
+}

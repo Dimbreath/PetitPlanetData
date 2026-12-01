@@ -1,0 +1,12 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Globalcd": 3,
+      "Gamecd": 0,
+      "Npccd": 1,
+      "Dailylimit": 1,
+      "Npcdailylimit": 1
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975784
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921991
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455257
+      },
+      "Mailvaliddays": 30,
+      "Tag": "h5_test",
+      "Importance": 1,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 2,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975783
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921990
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455258
+      },
+      "Mailvaliddays": 30,
+      "Tag": "h5_test",
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 3,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975782
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921989
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455259
+      },
+      "Mailvaliddays": 3650,
+      "Tag": "ThankYou_Letter",
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 4,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975781
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921988
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455260
+      },
+      "Mailvaliddays": 30,
+      "Tag": "WinterBreak_CheckIn",
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 5,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975780
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921987
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455261
+      },
+      "Mailvaliddays": 365,
+      "Tag": null,
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 6,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975779
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921986
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455262
+      },
+      "Mailvaliddays": 365,
+      "Tag": "HoYoverse_Topup",
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    },
+    {
+      "Id": 7,
+      "TextidTitle": {
+        "A558629AC86B2EC8": -1173975778
+      },
+      "TextidContent": {
+        "A558629AC86B2EC8": -1180921985
+      },
+      "TextidSender": {
+        "A558629AC86B2EC8": 1084455263
+      },
+      "Mailvaliddays": 365,
+      "Tag": "HoYoverse_Topup",
+      "Importance": 0,
+      "Argnum": 0,
+      "Disabled": false
+    }
+  ]
+}

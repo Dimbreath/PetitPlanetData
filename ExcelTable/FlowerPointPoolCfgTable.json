@@ -1,0 +1,58 @@
+{
+  "Rows": [
+    {
+      "Id": 1001,
+      "Galaxyid": 1,
+      "Floweridlist": [
+        50198,
+        50194,
+        50200
+      ]
+    },
+    {
+      "Id": 1002,
+      "Galaxyid": 1,
+      "Floweridlist": [
+        50202,
+        50196,
+        50204
+      ]
+    },
+    {
+      "Id": 1003,
+      "Galaxyid": 1,
+      "Floweridlist": [
+        50305,
+        50303,
+        50307
+      ]
+    },
+    {
+      "Id": 1004,
+      "Galaxyid": 2,
+      "Floweridlist": [
+        52003,
+        52009,
+        52024
+      ]
+    },
+    {
+      "Id": 1005,
+      "Galaxyid": 2,
+      "Floweridlist": [
+        52000,
+        52012,
+        52021
+      ]
+    },
+    {
+      "Id": 1006,
+      "Galaxyid": 2,
+      "Floweridlist": [
+        52006,
+        52015,
+        52018
+      ]
+    }
+  ]
+}

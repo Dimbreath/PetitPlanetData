@@ -1,0 +1,109 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Originid": 80004,
+      "Littleplanetid": 110014,
+      "Regiontype": 1,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 2,
+      "Originid": 80003,
+      "Littleplanetid": 110015,
+      "Regiontype": 1,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 3,
+      "Originid": 80020,
+      "Littleplanetid": 110016,
+      "Regiontype": 1,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 4,
+      "Originid": 80004,
+      "Littleplanetid": 110017,
+      "Regiontype": 2,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 5,
+      "Originid": 80003,
+      "Littleplanetid": 110018,
+      "Regiontype": 2,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 6,
+      "Originid": 80020,
+      "Littleplanetid": 110019,
+      "Regiontype": 2,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 7,
+      "Originid": 80040,
+      "Littleplanetid": 110020,
+      "Regiontype": 1,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 8,
+      "Originid": 80073,
+      "Littleplanetid": 110021,
+      "Regiontype": 1,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 9,
+      "Originid": 80040,
+      "Littleplanetid": 110020,
+      "Regiontype": 2,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 10,
+      "Originid": 80073,
+      "Littleplanetid": 110021,
+      "Regiontype": 2,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 11,
+      "Originid": 110001,
+      "Littleplanetid": 0,
+      "Regiontype": 0,
+      "Isfixedobject": 1
+    },
+    {
+      "Id": 12,
+      "Originid": 50232,
+      "Littleplanetid": 0,
+      "Regiontype": 1,
+      "Isfixedobject": 0
+    },
+    {
+      "Id": 13,
+      "Originid": 50295,
+      "Littleplanetid": 0,
+      "Regiontype": 1,
+      "Isfixedobject": 0
+    },
+    {
+      "Id": 14,
+      "Originid": 51002,
+      "Littleplanetid": 0,
+      "Regiontype": 2,
+      "Isfixedobject": 0
+    },
+    {
+      "Id": 15,
+      "Originid": 50349,
+      "Littleplanetid": 0,
+      "Regiontype": 2,
+      "Isfixedobject": 0
+    }
+  ]
+}

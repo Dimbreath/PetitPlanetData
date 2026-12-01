@@ -1,0 +1,37 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "万象伊始",
+      "Type": 3,
+      "Description": "首次解锁万象馆",
+      "Showtype": 1,
+      "Unlockcondition": null,
+      "Finishcondition": null,
+      "Iconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_001",
+      "Unlockiconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_001_Locked"
+    },
+    {
+      "Id": 2,
+      "Name": "水花跃溅",
+      "Type": 1,
+      "Description": "水族馆生物捐赠达到25只",
+      "Showtype": 2,
+      "Unlockcondition": null,
+      "Finishcondition": null,
+      "Iconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_003",
+      "Unlockiconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_003_Locked"
+    },
+    {
+      "Id": 3,
+      "Name": "微微风鸣",
+      "Type": 1,
+      "Description": "自然馆生物捐赠达到10只",
+      "Showtype": 2,
+      "Unlockcondition": null,
+      "Finishcondition": null,
+      "Iconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_002",
+      "Unlockiconpath": "UISprite/Load/Icon/BadgeIcon/BadgeIcon_002_Locked"
+    }
+  ]
+}

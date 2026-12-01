@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Entityid": "20110,20112,20113",
+      "Refreshpospoolid": 1
+    },
+    {
+      "Id": 2,
+      "Entityid": "20111,20114",
+      "Refreshpospoolid": 2
+    }
+  ]
+}

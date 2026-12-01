@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Productid": "hyg_chn_gem1ststall_tier1",
+      "Configid": 1
+    },
+    {
+      "Id": 2,
+      "Productid": "hyg_chn_gem1ststall_tier2",
+      "Configid": 2
+    },
+    {
+      "Id": 3,
+      "Productid": "hyg_chn_gem1ststall_tier3",
+      "Configid": 3
+    },
+    {
+      "Id": 4,
+      "Productid": "hyg_chn_gem1ststall_tier4",
+      "Configid": 4
+    },
+    {
+      "Id": 5,
+      "Productid": "hyg_chn_gem1ststall_tier5",
+      "Configid": 5
+    },
+    {
+      "Id": 6,
+      "Productid": "hyg_chn_gem1ststall_tier6",
+      "Configid": 6
+    }
+  ]
+}

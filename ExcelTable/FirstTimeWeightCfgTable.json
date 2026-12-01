@@ -1,0 +1,88 @@
+{
+  "Rows": [
+    {
+      "Randompoolid": 64,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1001,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1002,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1003,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1004,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1005,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1006,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1007,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1008,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1009,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1010,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1011,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1012,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1013,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1020,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 1070,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 1071,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 22022,
+      "Magnification": 1000000
+    },
+    {
+      "Randompoolid": 30024,
+      "Magnification": 100
+    },
+    {
+      "Randompoolid": 90004,
+      "Magnification": 1000
+    },
+    {
+      "Randompoolid": 90005,
+      "Magnification": 1000
+    }
+  ]
+}

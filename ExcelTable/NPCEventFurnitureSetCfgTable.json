@@ -1,0 +1,72 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Replacemode": 1,
+      "Activityid": 80001,
+      "Placemode": 0,
+      "Minplacecount": 2,
+      "Maxplacecount": 5,
+      "Priorityid": [],
+      "Limittag": "红色",
+      "Cd": 9999,
+      "Successrate": 1,
+      "Condition": null,
+      "Isrestore": true,
+      "Ischeckmaxcount": true,
+      "Ischeckfavor": false,
+      "Decorcd": 0
+    },
+    {
+      "Id": 2,
+      "Replacemode": 1,
+      "Activityid": 80020,
+      "Placemode": 0,
+      "Minplacecount": 2,
+      "Maxplacecount": 5,
+      "Priorityid": [],
+      "Limittag": "红色",
+      "Cd": 9999,
+      "Successrate": 1,
+      "Condition": null,
+      "Isrestore": true,
+      "Ischeckmaxcount": true,
+      "Ischeckfavor": false,
+      "Decorcd": 0
+    },
+    {
+      "Id": 3,
+      "Replacemode": 0,
+      "Activityid": 80001,
+      "Placemode": 0,
+      "Minplacecount": 1,
+      "Maxplacecount": 1,
+      "Priorityid": [],
+      "Limittag": "红色",
+      "Cd": 2,
+      "Successrate": 0.4,
+      "Condition": null,
+      "Isrestore": true,
+      "Ischeckmaxcount": true,
+      "Ischeckfavor": false,
+      "Decorcd": 3
+    },
+    {
+      "Id": 4,
+      "Replacemode": 0,
+      "Activityid": 80020,
+      "Placemode": 0,
+      "Minplacecount": 1,
+      "Maxplacecount": 1,
+      "Priorityid": [],
+      "Limittag": "红色",
+      "Cd": 2,
+      "Successrate": 0.4,
+      "Condition": null,
+      "Isrestore": true,
+      "Ischeckmaxcount": true,
+      "Ischeckfavor": false,
+      "Decorcd": 3
+    }
+  ]
+}

@@ -1,0 +1,358 @@
+{
+  "version": 2,
+  "fps": 60.0,
+  "propNames": [
+    "mouth_a",
+    "mouth_bizuinu",
+    "mouth_bizuixiao",
+    "mouth_duzui",
+    "mouth_e",
+    "mouth_f",
+    "mouth_i",
+    "mouth_jianxiao",
+    "mouth_m",
+    "mouth_o",
+    "mouth_tixingzui",
+    "mouth_u",
+    "mouth_yaoya",
+    "mouth_zhangzuixiao"
+  ],
+  "curves": [
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        17,
+        50,
+        67,
+        117,
+        200,
+        317,
+        500,
+        1400
+      ],
+      "values": [
+        7500,
+        5185,
+        2369,
+        1573,
+        720,
+        142,
+        0,
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        -10262,
+        -6371,
+        -2474,
+        -1073,
+        -284,
+        0,
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        -10262,
+        -6371,
+        -2474,
+        -1073,
+        -284,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        17,
+        50,
+        67,
+        83,
+        133,
+        233,
+        267,
+        283,
+        300,
+        317,
+        367,
+        467,
+        583,
+        783,
+        1400
+      ],
+      "values": [
+        0,
+        2346,
+        5263,
+        6083,
+        6513,
+        7064,
+        7500,
+        7297,
+        6851,
+        6020,
+        4929,
+        1726,
+        94,
+        0,
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        10527,
+        6555,
+        3749,
+        1472,
+        658,
+        0,
+        -1298,
+        -3829,
+        -5767,
+        -6441,
+        -3223,
+        -174,
+        0,
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        10527,
+        6555,
+        3749,
+        1472,
+        658,
+        0,
+        -1298,
+        -3829,
+        -5767,
+        -6441,
+        -3223,
+        -174,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    },
+    {
+      "times": [
+        0,
+        1400
+      ],
+      "values": [
+        0,
+        0
+      ],
+      "inTangents": [
+        0,
+        0
+      ],
+      "outTangents": [
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Group": 1,
+      "Taskid": 1,
+      "Taskdescription": "StreetMarketTask_1",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10522,
+      "Rewardid": 10057
+    },
+    {
+      "Id": 101,
+      "Group": 2,
+      "Taskid": 11,
+      "Taskdescription": "StreetMarketTask_3",
+      "Textid1": "StreetMarketVariable_22",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10504,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 102,
+      "Group": 2,
+      "Taskid": 11,
+      "Taskdescription": "StreetMarketTask_3",
+      "Textid1": "StreetMarketVariable_21",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10505,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 103,
+      "Group": 2,
+      "Taskid": 11,
+      "Taskdescription": "StreetMarketTask_3",
+      "Textid1": "StreetMarketVariable_23",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10506,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 105,
+      "Group": 2,
+      "Taskid": 12,
+      "Taskdescription": "StreetMarketTask_4",
+      "Textid1": "StreetMarketVariable_35",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10508,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 109,
+      "Group": 2,
+      "Taskid": 13,
+      "Taskdescription": "StreetMarketTask_5",
+      "Textid1": "StreetMarketVariable_35",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10512,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 114,
+      "Group": 2,
+      "Taskid": 14,
+      "Taskdescription": "StreetMarketTask_6",
+      "Textid1": "StreetMarketVariable_35",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10517,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 119,
+      "Group": 2,
+      "Taskid": 15,
+      "Taskdescription": "StreetMarketTask_2",
+      "Textid1": "StreetMarketVariable_2",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10525,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 120,
+      "Group": 2,
+      "Taskid": 15,
+      "Taskdescription": "StreetMarketTask_2",
+      "Textid1": "StreetMarketVariable_3",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10526,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 122,
+      "Group": 2,
+      "Taskid": 15,
+      "Taskdescription": "StreetMarketTask_2",
+      "Textid1": "StreetMarketVariable_1",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10528,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 123,
+      "Group": 2,
+      "Taskid": 12,
+      "Taskdescription": "StreetMarketTask_3",
+      "Textid1": "StreetMarketVariable_24",
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10531,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 301,
+      "Group": 2,
+      "Taskid": 101,
+      "Taskdescription": "StreetMarketTask_7",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10500,
+      "Rewardid": 10057
+    },
+    {
+      "Id": 302,
+      "Group": 2,
+      "Taskid": 102,
+      "Taskdescription": "StreetMarketTask_8",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10501,
+      "Rewardid": 10056
+    },
+    {
+      "Id": 303,
+      "Group": 2,
+      "Taskid": 103,
+      "Taskdescription": "StreetMarketTask_9",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10502,
+      "Rewardid": 10056
+    },
+    {
+      "Id": 304,
+      "Group": 2,
+      "Taskid": 104,
+      "Taskdescription": "StreetMarketTask_11",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10523,
+      "Rewardid": 10055
+    },
+    {
+      "Id": 305,
+      "Group": 2,
+      "Taskid": 105,
+      "Taskdescription": "StreetMarketTask_10",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10524,
+      "Rewardid": 10056
+    },
+    {
+      "Id": 501,
+      "Group": 2,
+      "Taskid": 106,
+      "Taskdescription": "StreetMarketTask_13",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10503,
+      "Rewardid": 10056
+    },
+    {
+      "Id": 502,
+      "Group": 2,
+      "Taskid": 107,
+      "Taskdescription": "StreetMarketTask_14",
+      "Textid1": null,
+      "Textid2": null,
+      "Weight": 10,
+      "Trackerid": 10530,
+      "Rewardid": 10056
+    }
+  ]
+}

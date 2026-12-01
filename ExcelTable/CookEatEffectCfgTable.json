@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Effectdef": "COOK_EAT_EFFECT_TYPE_SWEET",
+      "Buffid": 1020101,
+      "Tagrange": "甜味",
+      "TextidTiptext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Boardtype": 0,
+      "Atl": null,
+      "Duration": 0
+    },
+    {
+      "Id": 2,
+      "Effectdef": "COOK_EAT_EFFECT_TYPE_SALTY",
+      "Buffid": 1020101,
+      "Tagrange": "咸味",
+      "TextidTiptext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Boardtype": 0,
+      "Atl": null,
+      "Duration": 0
+    },
+    {
+      "Id": 3,
+      "Effectdef": "COOK_EAT_EFFECT_TYPE_SPICY",
+      "Buffid": 1020103,
+      "Tagrange": "辣味",
+      "TextidTiptext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Boardtype": 0,
+      "Atl": null,
+      "Duration": 0
+    },
+    {
+      "Id": 4,
+      "Effectdef": "COOK_EAT_EFFECT_TYPE_PERFECT",
+      "Buffid": 1020104,
+      "Tagrange": "炖菜,烧烤,主食,炒菜,甜点,汤羹,炸物,饮品",
+      "TextidTiptext": {
+        "A558629AC86B2EC8": 0
+      },
+      "Boardtype": 0,
+      "Atl": null,
+      "Duration": 0
+    }
+  ]
+}

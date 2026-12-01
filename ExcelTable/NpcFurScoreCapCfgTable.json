@@ -1,0 +1,196 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "1029513909:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 2,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30016:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 3,
+      "QuestId": 2,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30005:400",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 4,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "213685967:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 5,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30026:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 6,
+      "QuestId": 6,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30005:400",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 7,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30016:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 8,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "213685967:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 9,
+      "QuestId": 8,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30005:400",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 10,
+      "QuestId": 10,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:400",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 11,
+      "QuestId": 10,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 12,
+      "QuestId": 12,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 13,
+      "QuestId": 12,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 14,
+      "QuestId": 14,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 15,
+      "QuestId": 14,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 16,
+      "QuestId": 15,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 17,
+      "QuestId": 15,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 18,
+      "QuestId": 16,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 19,
+      "QuestId": 16,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 20,
+      "QuestId": 17,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 21,
+      "QuestId": 17,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30034:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 22,
+      "QuestId": 21,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:740",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 23,
+      "QuestId": 23,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30075:500",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    },
+    {
+      "Id": 24,
+      "QuestId": 23,
+      "ScoreCategory": "NPC_HOME_SCORE_CATEGORY_COZINESS",
+      "ScoreMethod": "NPC_HOME_SCORE_CRITERIA_TAG",
+      "CapParamStr": "30022:240",
+      "ScoreType": "NPC_HOME_SCORE_TYPE_MULTIPLIER"
+    }
+  ]
+}

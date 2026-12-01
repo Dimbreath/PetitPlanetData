@@ -1,0 +1,37 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Npcid": 1010,
+      "Ability": "NPC_SPECIAL_ACTIVITY_TYPE_PLANTING",
+      "Seed": 1218,
+      "Plantingperiod": 7,
+      "Seedboxslot": 5,
+      "Boxseedtag": 296602419,
+      "Boxcap": 10,
+      "Spparams": "{\"blueprint_id\": 3001, \"entity_id\": 1978}"
+    },
+    {
+      "Id": 2,
+      "Npcid": 1010,
+      "Ability": "NPC_SPECIAL_ACTIVITY_TYPE_WATERING",
+      "Seed": 0,
+      "Plantingperiod": 0,
+      "Seedboxslot": 0,
+      "Boxseedtag": 0,
+      "Boxcap": 0,
+      "Spparams": null
+    },
+    {
+      "Id": 3,
+      "Npcid": 1018,
+      "Ability": "NPC_SPECIAL_ACTIVITY_TYPE_WEEDING",
+      "Seed": 0,
+      "Plantingperiod": 0,
+      "Seedboxslot": 0,
+      "Boxseedtag": 0,
+      "Boxcap": 0,
+      "Spparams": null
+    }
+  ]
+}

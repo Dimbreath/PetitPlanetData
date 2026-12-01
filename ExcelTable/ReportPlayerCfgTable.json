@@ -1,0 +1,276 @@
+{
+  "Rows": [
+    {
+      "Groupid": 1,
+      "Id": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847647
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847646
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847645
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847644
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847643
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847642
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 7,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847641
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 8,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847640
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 9,
+      "TextidText": {
+        "A558629AC86B2EC8": -777847639
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 10,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526767
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 11,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526768
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 12,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526769
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 13,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526770
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 14,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526771
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 15,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526772
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 16,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526773
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 17,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526774
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 20,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526798
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 21,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526799
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 1,
+      "Id": 22,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526800
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 23,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526801
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 24,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526802
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 25,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526803
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 26,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526804
+      },
+      "Show": 0
+    },
+    {
+      "Groupid": 1,
+      "Id": 27,
+      "TextidText": {
+        "A558629AC86B2EC8": 1656526805
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846686
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 2,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846685
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 3,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846684
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 4,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846683
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 5,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846682
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 6,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846681
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 7,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846680
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 2,
+      "Id": 8,
+      "TextidText": {
+        "A558629AC86B2EC8": -777846679
+      },
+      "Show": 1
+    },
+    {
+      "Groupid": 3,
+      "Id": 1,
+      "TextidText": {
+        "A558629AC86B2EC8": -777845725
+      },
+      "Show": 1
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidTypeicon": {
+        "A558629AC86B2EC8": -1412325297
+      },
+      "Iconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_002_s.png",
+      "Viewiconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_002.png",
+      "Eventid": 0
+    },
+    {
+      "Id": 2,
+      "TextidTypeicon": {
+        "A558629AC86B2EC8": -1412325296
+      },
+      "Iconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_003_s.png",
+      "Viewiconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_003.png",
+      "Eventid": 0
+    },
+    {
+      "Id": 3,
+      "TextidTypeicon": {
+        "A558629AC86B2EC8": -1412325295
+      },
+      "Iconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_001_s.png",
+      "Viewiconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_001.png",
+      "Eventid": 0
+    },
+    {
+      "Id": 4,
+      "TextidTypeicon": {
+        "A558629AC86B2EC8": 0
+      },
+      "Iconpath": "UISprite/Load/MagicChatTable/Img_MagicChatTable_004_s.png",
+      "Viewiconpath": null,
+      "Eventid": 80030
+    }
+  ]
+}

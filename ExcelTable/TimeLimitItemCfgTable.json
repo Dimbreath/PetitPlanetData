@@ -1,0 +1,182 @@
+{
+  "Rows": [
+    {
+      "Timelimitid": 1,
+      "Timelimititemlist": [
+        61478
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "1",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 2,
+      "Timelimititemlist": [
+        10186
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "2",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 3,
+      "Timelimititemlist": [
+        160000,
+        160001,
+        160002,
+        160003,
+        160004,
+        200088,
+        22052,
+        90067,
+        90089
+      ],
+      "Timelimittype": 4,
+      "Timelimitparam": "80001",
+      "Remindtime": 86400,
+      "Remindmailid": 7002,
+      "Exchangeditem": "160000,1;160001,1;160002,1;160003,1;160004,1;200088,1;22052,1;90067,1;90089,1",
+      "Exchangetoitem": "200002,20;200002,20;200002,20;200002,20;200002,20;200002,4;200002,20;30032,1;200002,50",
+      "Exchangemailid": 7001,
+      "Isitemcountdown": 1
+    },
+    {
+      "Timelimitid": 4,
+      "Timelimititemlist": [
+        200201,
+        200202
+      ],
+      "Timelimittype": 4,
+      "Timelimitparam": "40001",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": "200201,1;200202,1",
+      "Exchangetoitem": "200019,400;200019,700",
+      "Exchangemailid": 7102,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 7,
+      "Timelimititemlist": [
+        200008
+      ],
+      "Timelimittype": 4,
+      "Timelimitparam": "40001",
+      "Remindtime": 604800,
+      "Remindmailid": 7103,
+      "Exchangeditem": "200008,1",
+      "Exchangetoitem": "200003,60",
+      "Exchangemailid": 7104,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 8,
+      "Timelimititemlist": [
+        61577
+      ],
+      "Timelimittype": 5,
+      "Timelimitparam": "1800",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 9,
+      "Timelimititemlist": [
+        200298,
+        200299
+      ],
+      "Timelimittype": 1,
+      "Timelimitparam": "2027-12-12 06:00:00",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": "200298,1;200299,1",
+      "Exchangetoitem": "200019,400;200019,700",
+      "Exchangemailid": 7102,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 10,
+      "Timelimititemlist": [
+        1161478
+      ],
+      "Timelimittype": 5,
+      "Timelimitparam": "86400",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 11,
+      "Timelimititemlist": [
+        90062
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "1",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 12,
+      "Timelimititemlist": [
+        90063
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "1",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 13,
+      "Timelimititemlist": [
+        90064
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "1",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    },
+    {
+      "Timelimitid": 19,
+      "Timelimititemlist": [
+        61752
+      ],
+      "Timelimittype": 2,
+      "Timelimitparam": "2",
+      "Remindtime": 0,
+      "Remindmailid": 0,
+      "Exchangeditem": null,
+      "Exchangetoitem": null,
+      "Exchangemailid": 0,
+      "Isitemcountdown": 0
+    }
+  ]
+}

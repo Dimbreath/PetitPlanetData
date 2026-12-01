@@ -1,0 +1,564 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Index": 1,
+      "Point": "0,78",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 2,
+      "Point": "78,390",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 3,
+      "Point": "390,507",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 4,
+      "Point": "507,702",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 5,
+      "Point": "702,1209",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 6,
+      "Point": "1209,1911",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 7,
+      "Point": "1911,2499",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 8,
+      "Point": "2499,3417",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 9,
+      "Point": "3417,4117",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 1,
+      "Index": 10,
+      "Point": "4117,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 1,
+      "Point": "0,96",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 2,
+      "Point": "96,480",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 3,
+      "Point": "480,624",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 4,
+      "Point": "624,864",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 5,
+      "Point": "864,1488",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 6,
+      "Point": "1488,2352",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 7,
+      "Point": "2352,3455",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 8,
+      "Point": "3455,4724",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 9,
+      "Point": "4724,5424",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 2,
+      "Index": 10,
+      "Point": "5424,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 1,
+      "Point": "0,90",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 2,
+      "Point": "90,450",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 3,
+      "Point": "450,585",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 4,
+      "Point": "585,810",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 5,
+      "Point": "810,1395",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 6,
+      "Point": "1395,2205",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 7,
+      "Point": "2205,3087",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 8,
+      "Point": "3087,4221",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 9,
+      "Point": "4221,4921",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 3,
+      "Index": 10,
+      "Point": "4921,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 1,
+      "Point": "0,108",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 2,
+      "Point": "108,540",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 3,
+      "Point": "540,702",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 4,
+      "Point": "702,972",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 5,
+      "Point": "972,1674",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 6,
+      "Point": "1674,2646",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 7,
+      "Point": "2646,3528",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 8,
+      "Point": "3528,4824",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 9,
+      "Point": "4824,5524",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 4,
+      "Index": 10,
+      "Point": "5524,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 1,
+      "Point": "0,108",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 2,
+      "Point": "108,540",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 3,
+      "Point": "540,702",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 4,
+      "Point": "702,972",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 5,
+      "Point": "972,1674",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 6,
+      "Point": "1674,2646",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 7,
+      "Point": "2646,3969",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 8,
+      "Point": "3969,5427",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 9,
+      "Point": "5427,6127",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 5,
+      "Index": 10,
+      "Point": "6127,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 1,
+      "Point": "0,105",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 2,
+      "Point": "105,525",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 3,
+      "Point": "525,683",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 4,
+      "Point": "683,945",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 5,
+      "Point": "945,1628",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 6,
+      "Point": "1628,2573",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 7,
+      "Point": "2573,3969",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 8,
+      "Point": "3969,5427",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 9,
+      "Point": "5427,6127",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 6,
+      "Index": 10,
+      "Point": "6127,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 1,
+      "Point": "0,108",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 2,
+      "Point": "108,540",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 3,
+      "Point": "540,702",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 4,
+      "Point": "702,972",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 5,
+      "Point": "972,1674",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 6,
+      "Point": "1674,2646",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 7,
+      "Point": "2646,4263",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 8,
+      "Point": "4263,5829",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 9,
+      "Point": "5829,6529",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 7,
+      "Index": 10,
+      "Point": "6529,15000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 1,
+      "Point": "0,120",
+      "Rewardid": 1155,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 2,
+      "Point": "120,600",
+      "Rewardid": 1157,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 3,
+      "Point": "600,780",
+      "Rewardid": 1163,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 4,
+      "Point": "780,1080",
+      "Rewardid": 1165,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 5,
+      "Point": "1080,1860",
+      "Rewardid": 1166,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 6,
+      "Point": "1860,2940",
+      "Rewardid": 1167,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 7,
+      "Point": "2940,3675",
+      "Rewardid": 1168,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 8,
+      "Point": "3675,5025",
+      "Rewardid": 1171,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 9,
+      "Point": "5025,5725",
+      "Rewardid": 1169,
+      "Rewardid2": 1170
+    },
+    {
+      "Id": 8,
+      "Index": 10,
+      "Point": "5725,10000",
+      "Rewardid": 1172,
+      "Rewardid2": 1170
+    }
+  ]
+}

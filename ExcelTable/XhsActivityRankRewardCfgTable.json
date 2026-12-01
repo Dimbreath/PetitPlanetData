@@ -1,0 +1,84 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Rewardgroupid": 1,
+      "Rankbegin": 1,
+      "Rankend": 1,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 2,
+      "Rewardgroupid": 1,
+      "Rankbegin": 2,
+      "Rankend": 2,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 3,
+      "Rewardgroupid": 1,
+      "Rankbegin": 3,
+      "Rankend": 3,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 4,
+      "Rewardgroupid": 1,
+      "Rankbegin": 4,
+      "Rankend": 4,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 5,
+      "Rewardgroupid": 1,
+      "Rankbegin": 5,
+      "Rankend": 5,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 6,
+      "Rewardgroupid": 1,
+      "Rankbegin": 6,
+      "Rankend": 6,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 7,
+      "Rewardgroupid": 1,
+      "Rankbegin": 7,
+      "Rankend": 7,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 8,
+      "Rewardgroupid": 1,
+      "Rankbegin": 8,
+      "Rankend": 8,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 9,
+      "Rewardgroupid": 1,
+      "Rankbegin": 9,
+      "Rankend": 9,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    },
+    {
+      "Id": 10,
+      "Rewardgroupid": 1,
+      "Rankbegin": 10,
+      "Rankend": 10,
+      "Letterconfigid": 3428,
+      "Rewardconfigid": 0
+    }
+  ]
+}

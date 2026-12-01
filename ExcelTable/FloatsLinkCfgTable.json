@@ -1,0 +1,532 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Textidlist": "79007",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100248,
+      "Weight": 100
+    },
+    {
+      "Id": 2,
+      "Textidlist": "79008",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100249,
+      "Weight": 100
+    },
+    {
+      "Id": 3,
+      "Textidlist": "79009",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100250,
+      "Weight": 100
+    },
+    {
+      "Id": 4,
+      "Textidlist": "79010",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100251,
+      "Weight": 100
+    },
+    {
+      "Id": 5,
+      "Textidlist": "79011",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100252,
+      "Weight": 100
+    },
+    {
+      "Id": 6,
+      "Textidlist": "79012",
+      "Rank": 300,
+      "Type": 1,
+      "Configvar": 100253,
+      "Weight": 100
+    },
+    {
+      "Id": 7,
+      "Textidlist": "79001",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100256,
+      "Weight": 100
+    },
+    {
+      "Id": 8,
+      "Textidlist": "79002",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100257,
+      "Weight": 100
+    },
+    {
+      "Id": 9,
+      "Textidlist": "79003",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100258,
+      "Weight": 100
+    },
+    {
+      "Id": 10,
+      "Textidlist": "79004",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100259,
+      "Weight": 100
+    },
+    {
+      "Id": 11,
+      "Textidlist": "79005",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100260,
+      "Weight": 100
+    },
+    {
+      "Id": 12,
+      "Textidlist": "79006",
+      "Rank": 100,
+      "Type": 1,
+      "Configvar": 100261,
+      "Weight": 100
+    },
+    {
+      "Id": 13,
+      "Textidlist": "79013",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100344,
+      "Weight": 100
+    },
+    {
+      "Id": 14,
+      "Textidlist": "79014",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100345,
+      "Weight": 100
+    },
+    {
+      "Id": 15,
+      "Textidlist": "79015",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100346,
+      "Weight": 100
+    },
+    {
+      "Id": 16,
+      "Textidlist": "79016",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100347,
+      "Weight": 100
+    },
+    {
+      "Id": 17,
+      "Textidlist": "79017",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100348,
+      "Weight": 100
+    },
+    {
+      "Id": 18,
+      "Textidlist": "79018",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100350,
+      "Weight": 100
+    },
+    {
+      "Id": 19,
+      "Textidlist": "79019",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100351,
+      "Weight": 100
+    },
+    {
+      "Id": 20,
+      "Textidlist": "79020",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100352,
+      "Weight": 100
+    },
+    {
+      "Id": 21,
+      "Textidlist": "79021",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100353,
+      "Weight": 100
+    },
+    {
+      "Id": 22,
+      "Textidlist": "79022",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100354,
+      "Weight": 100
+    },
+    {
+      "Id": 23,
+      "Textidlist": "79023",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100355,
+      "Weight": 100
+    },
+    {
+      "Id": 24,
+      "Textidlist": "79024",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100356,
+      "Weight": 100
+    },
+    {
+      "Id": 25,
+      "Textidlist": "79025",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100357,
+      "Weight": 100
+    },
+    {
+      "Id": 26,
+      "Textidlist": "79026",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100381,
+      "Weight": 100
+    },
+    {
+      "Id": 27,
+      "Textidlist": "79027",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100382,
+      "Weight": 100
+    },
+    {
+      "Id": 28,
+      "Textidlist": "79028",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100383,
+      "Weight": 100
+    },
+    {
+      "Id": 29,
+      "Textidlist": "79029",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100384,
+      "Weight": 100
+    },
+    {
+      "Id": 30,
+      "Textidlist": "79030",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100385,
+      "Weight": 100
+    },
+    {
+      "Id": 31,
+      "Textidlist": "79031",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100377,
+      "Weight": 100
+    },
+    {
+      "Id": 32,
+      "Textidlist": "79032",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100378,
+      "Weight": 100
+    },
+    {
+      "Id": 33,
+      "Textidlist": "79033",
+      "Rank": 999,
+      "Type": 1,
+      "Configvar": 100390,
+      "Weight": 100
+    },
+    {
+      "Id": 34,
+      "Textidlist": "60703|60704|60705",
+      "Rank": 100,
+      "Type": 2,
+      "Configvar": 100271,
+      "Weight": 100
+    },
+    {
+      "Id": 35,
+      "Textidlist": "60706",
+      "Rank": 100,
+      "Type": 2,
+      "Configvar": 100272,
+      "Weight": 100
+    },
+    {
+      "Id": 36,
+      "Textidlist": "60707|60708",
+      "Rank": 100,
+      "Type": 2,
+      "Configvar": 100273,
+      "Weight": 100
+    },
+    {
+      "Id": 37,
+      "Textidlist": "60709",
+      "Rank": 100,
+      "Type": 2,
+      "Configvar": 100274,
+      "Weight": 100
+    },
+    {
+      "Id": 38,
+      "Textidlist": "60710|60711",
+      "Rank": 100,
+      "Type": 2,
+      "Configvar": 100275,
+      "Weight": 100
+    },
+    {
+      "Id": 39,
+      "Textidlist": "60604",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2000,
+      "Weight": 100
+    },
+    {
+      "Id": 40,
+      "Textidlist": "60605",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2001,
+      "Weight": 100
+    },
+    {
+      "Id": 41,
+      "Textidlist": "60606",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2002,
+      "Weight": 100
+    },
+    {
+      "Id": 42,
+      "Textidlist": "60607",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2003,
+      "Weight": 100
+    },
+    {
+      "Id": 43,
+      "Textidlist": "60608",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2004,
+      "Weight": 100
+    },
+    {
+      "Id": 44,
+      "Textidlist": "60609",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2005,
+      "Weight": 100
+    },
+    {
+      "Id": 45,
+      "Textidlist": "60610",
+      "Rank": 2,
+      "Type": 3,
+      "Configvar": 2006,
+      "Weight": 100
+    },
+    {
+      "Id": 46,
+      "Textidlist": "60612",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100344,
+      "Weight": 100
+    },
+    {
+      "Id": 47,
+      "Textidlist": "60613",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100345,
+      "Weight": 100
+    },
+    {
+      "Id": 48,
+      "Textidlist": "60614",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100346,
+      "Weight": 100
+    },
+    {
+      "Id": 49,
+      "Textidlist": "60615",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100347,
+      "Weight": 100
+    },
+    {
+      "Id": 50,
+      "Textidlist": "60616",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100348,
+      "Weight": 100
+    },
+    {
+      "Id": 51,
+      "Textidlist": "60617",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100350,
+      "Weight": 100
+    },
+    {
+      "Id": 52,
+      "Textidlist": "60618",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100351,
+      "Weight": 100
+    },
+    {
+      "Id": 53,
+      "Textidlist": "60619",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100352,
+      "Weight": 100
+    },
+    {
+      "Id": 54,
+      "Textidlist": "60620",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100353,
+      "Weight": 100
+    },
+    {
+      "Id": 55,
+      "Textidlist": "60621",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100354,
+      "Weight": 100
+    },
+    {
+      "Id": 56,
+      "Textidlist": "60622",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100355,
+      "Weight": 100
+    },
+    {
+      "Id": 57,
+      "Textidlist": "60623",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100356,
+      "Weight": 100
+    },
+    {
+      "Id": 58,
+      "Textidlist": "60624",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100357,
+      "Weight": 100
+    },
+    {
+      "Id": 59,
+      "Textidlist": "60625",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100381,
+      "Weight": 100
+    },
+    {
+      "Id": 60,
+      "Textidlist": "60626",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100382,
+      "Weight": 100
+    },
+    {
+      "Id": 61,
+      "Textidlist": "60627",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100383,
+      "Weight": 100
+    },
+    {
+      "Id": 62,
+      "Textidlist": "60628",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100384,
+      "Weight": 100
+    },
+    {
+      "Id": 63,
+      "Textidlist": "60629",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100385,
+      "Weight": 100
+    },
+    {
+      "Id": 64,
+      "Textidlist": "60630",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100377,
+      "Weight": 100
+    },
+    {
+      "Id": 65,
+      "Textidlist": "60631",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100378,
+      "Weight": 100
+    },
+    {
+      "Id": 66,
+      "Textidlist": "60632",
+      "Rank": 999,
+      "Type": 3,
+      "Configvar": 100390,
+      "Weight": 100
+    }
+  ]
+}

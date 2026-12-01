@@ -1,0 +1,30 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Name": "街市舞蹈大赛",
+      "Type": "SCENE_ACTIVITY_TYPE_DANCE_COMPETITION",
+      "Starttime": "19:00:00",
+      "Endtime": "11:59:59",
+      "Starttimeshow": "19:00",
+      "Endtimeshow": "12:00",
+      "Participants": "1;4",
+      "Clearpasserby": 1,
+      "Appendentityfilename": "append_entity_13_append_entity_10322_jieshi_jiezou",
+      "Backgroundpic": null
+    },
+    {
+      "Id": 2,
+      "Name": "街市收购大会",
+      "Type": "SCENE_ACTIVITY_TYPE_APPRAISAL_COMPETITION",
+      "Starttime": "12:00:00",
+      "Endtime": "18:59:59",
+      "Starttimeshow": "12:00",
+      "Endtimeshow": "19:00",
+      "Participants": "1;2",
+      "Clearpasserby": 1,
+      "Appendentityfilename": "append_entity_13_append_entity_10350_jieshi_shougou",
+      "Backgroundpic": null
+    }
+  ]
+}

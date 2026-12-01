@@ -1,0 +1,308 @@
+{
+  "Rows": [
+    {
+      "Id": 3,
+      "Galaxyid": 1,
+      "Weatherextendstate": "AURORA",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [
+        "FINE"
+      ],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [
+        "CLEAR",
+        "SUNNY"
+      ],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 30,
+      "Addwx": [
+        "CLEAR"
+      ],
+      "Addstarttime": 12,
+      "Addendtime": 22,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 4,
+      "Galaxyid": 1,
+      "Weatherextendstate": "AURORA",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [
+        "FINE"
+      ],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [
+        "CLEAR",
+        "SUNNY"
+      ],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 30,
+      "Addwx": [
+        "CLEAR"
+      ],
+      "Addstarttime": 12,
+      "Addendtime": 22,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 5,
+      "Galaxyid": 2,
+      "Weatherextendstate": "AURORA",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [
+        "FINE"
+      ],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [
+        "CLEAR",
+        "SUNNY"
+      ],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 30,
+      "Addwx": [
+        "CLEAR"
+      ],
+      "Addstarttime": 12,
+      "Addendtime": 22,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 6,
+      "Galaxyid": 2,
+      "Weatherextendstate": "AURORA",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [
+        "FINE"
+      ],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [
+        "CLEAR",
+        "SUNNY"
+      ],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 30,
+      "Addwx": [
+        "CLEAR"
+      ],
+      "Addstarttime": 12,
+      "Addendtime": 22,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 7,
+      "Galaxyid": 1,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 8,
+      "Galaxyid": 2,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 9,
+      "Galaxyid": 1,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [],
+      "Prev2daywxmodecheck": [
+        "SNOW"
+      ],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 10,
+      "Galaxyid": 2,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 12,
+      "Startday": 4,
+      "Endmon": 12,
+      "Endday": 31,
+      "Prevdaywxmodecheck": [],
+      "Prev2daywxmodecheck": [
+        "SNOW"
+      ],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 11,
+      "Galaxyid": 1,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 12,
+      "Galaxyid": 2,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [
+        "SNOW"
+      ],
+      "Prev2daywxmodecheck": [],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 13,
+      "Galaxyid": 1,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [],
+      "Prev2daywxmodecheck": [
+        "SNOW"
+      ],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    },
+    {
+      "Id": 14,
+      "Galaxyid": 2,
+      "Weatherextendstate": "SURFACESNOW",
+      "Startmon": 1,
+      "Startday": 1,
+      "Endmon": 2,
+      "Endday": 23,
+      "Prevdaywxmodecheck": [],
+      "Prev2daywxmodecheck": [
+        "SNOW"
+      ],
+      "Curdaywxmodecheck": [],
+      "Nextdaywxmodecheck": [],
+      "Prevhrwxcheck": [],
+      "Windtimecheck": [],
+      "Windforcecheck": [],
+      "Dailyprob": 100,
+      "Addwx": [],
+      "Addstarttime": 0,
+      "Addendtime": 23,
+      "Unlockcondition": null
+    }
+  ]
+}

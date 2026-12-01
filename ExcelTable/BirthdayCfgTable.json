@@ -1,0 +1,28 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Periodstarttime": "2025-12-31 00:00:00",
+      "Periodendtime": "2027-12-03 23:59:59",
+      "Mailid": 101,
+      "Npcbirthdaygiftpool": 1,
+      "Photoitemid": 2314,
+      "Photoname": "BirthdayPTPhoto_1",
+      "Additemlist": null,
+      "Birthdaymissingitemletterid": 3518,
+      "Birthdayphotoletterid": 3517
+    },
+    {
+      "Id": 2,
+      "Periodstarttime": "2027-12-04 00:00:00",
+      "Periodendtime": "2028-12-03 23:59:59",
+      "Mailid": 101,
+      "Npcbirthdaygiftpool": 2,
+      "Photoitemid": 2314,
+      "Photoname": "BirthdayPTPhoto_1",
+      "Additemlist": null,
+      "Birthdaymissingitemletterid": 3518,
+      "Birthdayphotoletterid": 3517
+    }
+  ]
+}

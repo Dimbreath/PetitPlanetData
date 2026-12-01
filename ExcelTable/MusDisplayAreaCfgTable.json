@@ -1,0 +1,116 @@
+{
+  "Rows": [
+    {
+      "Displayareaid": 101,
+      "Name": "星象馆"
+    },
+    {
+      "Displayareaid": 201,
+      "Name": "水族馆-珍宝挂画区"
+    },
+    {
+      "Displayareaid": 202,
+      "Name": "水族馆-珍宝雕塑区"
+    },
+    {
+      "Displayareaid": 203,
+      "Name": "水族馆-珍宝珍宝区"
+    },
+    {
+      "Displayareaid": 301,
+      "Name": "水族馆-温水缸"
+    },
+    {
+      "Displayareaid": 302,
+      "Name": "水族馆-冷水缸"
+    },
+    {
+      "Displayareaid": 303,
+      "Name": "水族馆-热水缸"
+    },
+    {
+      "Displayareaid": 304,
+      "Name": "水族馆-大淡水缸"
+    },
+    {
+      "Displayareaid": 305,
+      "Name": "水族馆-幻想淡水缸"
+    },
+    {
+      "Displayareaid": 306,
+      "Name": "水族馆-珊瑚缸"
+    },
+    {
+      "Displayareaid": 307,
+      "Name": "水族馆-海岸缸"
+    },
+    {
+      "Displayareaid": 308,
+      "Name": "水族馆-潮间带缸"
+    },
+    {
+      "Displayareaid": 309,
+      "Name": "水族馆-幻想潮间带缸"
+    },
+    {
+      "Displayareaid": 310,
+      "Name": "水族馆-远洋缸"
+    },
+    {
+      "Displayareaid": 311,
+      "Name": "水族馆-深海缸"
+    },
+    {
+      "Displayareaid": 312,
+      "Name": "水族馆-大海洋缸"
+    },
+    {
+      "Displayareaid": 313,
+      "Name": "水族馆-幻想海缸"
+    },
+    {
+      "Displayareaid": 401,
+      "Name": "自然馆-草地区"
+    },
+    {
+      "Displayareaid": 402,
+      "Name": "自然馆-树林区"
+    },
+    {
+      "Displayareaid": 403,
+      "Name": "自然馆-花园区"
+    },
+    {
+      "Displayareaid": 404,
+      "Name": "自然馆-水道区"
+    },
+    {
+      "Displayareaid": 405,
+      "Name": "自然馆-洞穴区"
+    },
+    {
+      "Displayareaid": 406,
+      "Name": "自然馆-动物雕塑区"
+    },
+    {
+      "Displayareaid": 501,
+      "Name": "自然馆-书籍区"
+    },
+    {
+      "Displayareaid": 502,
+      "Name": "自然馆-海报墙"
+    },
+    {
+      "Displayareaid": 503,
+      "Name": "自然馆-海报墙"
+    },
+    {
+      "Displayareaid": 504,
+      "Name": "自然馆-唱片区"
+    },
+    {
+      "Displayareaid": 505,
+      "Name": "自然馆-杂志区"
+    }
+  ]
+}

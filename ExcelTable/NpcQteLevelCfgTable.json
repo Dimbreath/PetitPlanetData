@@ -1,0 +1,153 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Interactionid": 14,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600828
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        1,
+        3
+      ],
+      "Winreward": 991105,
+      "Losereward": 1137,
+      "Totalround": 3,
+      "Winround": 2
+    },
+    {
+      "Id": 2,
+      "Interactionid": 14,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600829
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        2,
+        4
+      ],
+      "Winreward": 991105,
+      "Losereward": 1137,
+      "Totalround": 3,
+      "Winround": 2
+    },
+    {
+      "Id": 3,
+      "Interactionid": 14,
+      "Difficulty": 2,
+      "Difficultydispaly": 2,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600830
+      },
+      "Condition": null,
+      "Nodenum": 8,
+      "Countdown": 30,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "Winreward": 991106,
+      "Losereward": 991105,
+      "Totalround": 3,
+      "Winround": 2
+    },
+    {
+      "Id": 4,
+      "Interactionid": 15,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600831
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        1,
+        3
+      ],
+      "Winreward": 0,
+      "Losereward": 0,
+      "Totalround": 3,
+      "Winround": 2
+    },
+    {
+      "Id": 5,
+      "Interactionid": 15,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600832
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        2,
+        4
+      ],
+      "Winreward": 0,
+      "Losereward": 0,
+      "Totalround": 3,
+      "Winround": 2
+    },
+    {
+      "Id": 6,
+      "Interactionid": 17,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600833
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        1,
+        3
+      ],
+      "Winreward": 0,
+      "Losereward": 0,
+      "Totalround": 1,
+      "Winround": 1
+    },
+    {
+      "Id": 7,
+      "Interactionid": 17,
+      "Difficulty": 1,
+      "Difficultydispaly": 1,
+      "TextidDifficultydesc": {
+        "A558629AC86B2EC8": 1142600834
+      },
+      "Condition": null,
+      "Nodenum": 4,
+      "Countdown": 20,
+      "Allowrepeat": 3,
+      "Possiblenodes": [
+        2,
+        4
+      ],
+      "Winreward": 0,
+      "Losereward": 0,
+      "Totalround": 1,
+      "Winround": 1
+    }
+  ]
+}

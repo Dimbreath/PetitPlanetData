@@ -1,0 +1,88 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Sourceid": 50295,
+      "Galaxyid": 1,
+      "Type": 0,
+      "Targetid": 50295
+    },
+    {
+      "Id": 2,
+      "Sourceid": 50295,
+      "Galaxyid": 2,
+      "Type": 0,
+      "Targetid": 50349
+    },
+    {
+      "Id": 3,
+      "Sourceid": 50232,
+      "Galaxyid": 1,
+      "Type": 0,
+      "Targetid": 50232
+    },
+    {
+      "Id": 4,
+      "Sourceid": 50232,
+      "Galaxyid": 2,
+      "Type": 0,
+      "Targetid": 51002
+    },
+    {
+      "Id": 5,
+      "Sourceid": 50135,
+      "Galaxyid": 1,
+      "Type": 0,
+      "Targetid": 50135
+    },
+    {
+      "Id": 6,
+      "Sourceid": 50135,
+      "Galaxyid": 2,
+      "Type": 0,
+      "Targetid": 50341
+    },
+    {
+      "Id": 7,
+      "Sourceid": 50198,
+      "Galaxyid": 1,
+      "Type": 1,
+      "Targetid": 1001
+    },
+    {
+      "Id": 8,
+      "Sourceid": 50198,
+      "Galaxyid": 2,
+      "Type": 1,
+      "Targetid": 1004
+    },
+    {
+      "Id": 9,
+      "Sourceid": 50202,
+      "Galaxyid": 1,
+      "Type": 1,
+      "Targetid": 1002
+    },
+    {
+      "Id": 10,
+      "Sourceid": 50202,
+      "Galaxyid": 2,
+      "Type": 1,
+      "Targetid": 1005
+    },
+    {
+      "Id": 11,
+      "Sourceid": 50305,
+      "Galaxyid": 1,
+      "Type": 1,
+      "Targetid": 1003
+    },
+    {
+      "Id": 12,
+      "Sourceid": 50305,
+      "Galaxyid": 2,
+      "Type": 1,
+      "Targetid": 1006
+    }
+  ]
+}

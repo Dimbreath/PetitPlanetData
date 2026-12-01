@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Increaselevel": 1,
+      "Minvalue": 1,
+      "Maxvalue": 2
+    },
+    {
+      "Increaselevel": 2,
+      "Minvalue": 2,
+      "Maxvalue": 3
+    },
+    {
+      "Increaselevel": 3,
+      "Minvalue": 3,
+      "Maxvalue": 100
+    }
+  ]
+}

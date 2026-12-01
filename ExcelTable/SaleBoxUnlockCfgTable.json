@@ -1,0 +1,22 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Remark": "小箱子",
+      "Itemid": 2078,
+      "Salenum": 0
+    },
+    {
+      "Id": 2,
+      "Remark": "中箱子",
+      "Itemid": 2077,
+      "Salenum": 10
+    },
+    {
+      "Id": 3,
+      "Remark": "大箱子",
+      "Itemid": 2076,
+      "Salenum": 30
+    }
+  ]
+}

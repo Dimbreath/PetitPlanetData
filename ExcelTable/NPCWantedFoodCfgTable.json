@@ -1,0 +1,104 @@
+{
+  "Rows": [
+    {
+      "Configid": 2010024,
+      "Foodlist": "30169:1;50199:1"
+    },
+    {
+      "Configid": 2010025,
+      "Foodlist": "120008:1;50199:1"
+    },
+    {
+      "Configid": 2010026,
+      "Foodlist": "30169:2"
+    },
+    {
+      "Configid": 2010027,
+      "Foodlist": "41002:2"
+    },
+    {
+      "Configid": 2010029,
+      "Foodlist": "30220:2"
+    },
+    {
+      "Configid": 2010030,
+      "Foodlist": "30215:2"
+    },
+    {
+      "Configid": 2010031,
+      "Foodlist": "41001:1;41270:1"
+    },
+    {
+      "Configid": 2010033,
+      "Foodlist": "30169:1;30220:1"
+    },
+    {
+      "Configid": 2010034,
+      "Foodlist": "30220:1;30215:1"
+    },
+    {
+      "Configid": 2010035,
+      "Foodlist": "41270:2"
+    },
+    {
+      "Configid": 2010039,
+      "Foodlist": "43029:1;30215:1"
+    },
+    {
+      "Configid": 2010040,
+      "Foodlist": "43014:1;43001:1"
+    },
+    {
+      "Configid": 2010041,
+      "Foodlist": "30207:1;41002:1"
+    },
+    {
+      "Configid": 2010045,
+      "Foodlist": "30217:1;41002:1"
+    },
+    {
+      "Configid": 2010065,
+      "Foodlist": "30207:2"
+    },
+    {
+      "Configid": 2010100,
+      "Foodlist": "30169:2"
+    },
+    {
+      "Configid": 2010101,
+      "Foodlist": "30169:1;30215:1"
+    },
+    {
+      "Configid": 2010102,
+      "Foodlist": "30169:1;120027:1"
+    },
+    {
+      "Configid": 2010103,
+      "Foodlist": "30169:1;30220:1"
+    },
+    {
+      "Configid": 2010104,
+      "Foodlist": "30215:2"
+    },
+    {
+      "Configid": 2010105,
+      "Foodlist": "30215:1;120027:1"
+    },
+    {
+      "Configid": 2010106,
+      "Foodlist": "30215:1;30220:1"
+    },
+    {
+      "Configid": 2010107,
+      "Foodlist": "120027:2"
+    },
+    {
+      "Configid": 2010108,
+      "Foodlist": "120027:1;30220:1"
+    },
+    {
+      "Configid": 2010109,
+      "Foodlist": "30220:2"
+    }
+  ]
+}

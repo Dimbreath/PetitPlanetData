@@ -1,0 +1,74 @@
+{
+  "Rows": [
+    {
+      "Configid": 1,
+      "Pricetier": "Tier_1",
+      "Desc": "1万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_1",
+      "Basenum": 60,
+      "Bonus": 0,
+      "Firsttimebonus": 60,
+      "Order": 1
+    },
+    {
+      "Configid": 2,
+      "Pricetier": "Tier_5",
+      "Desc": "300万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_2",
+      "Basenum": 300,
+      "Bonus": 50,
+      "Firsttimebonus": 300,
+      "Order": 2
+    },
+    {
+      "Configid": 3,
+      "Pricetier": "Tier_15",
+      "Desc": "980万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_3",
+      "Basenum": 980,
+      "Bonus": 150,
+      "Firsttimebonus": 980,
+      "Order": 3
+    },
+    {
+      "Configid": 4,
+      "Pricetier": "Tier_30",
+      "Desc": "1980万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_4",
+      "Basenum": 1980,
+      "Bonus": 300,
+      "Firsttimebonus": 1980,
+      "Order": 4
+    },
+    {
+      "Configid": 5,
+      "Pricetier": "Tier_50",
+      "Desc": "3280万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_5",
+      "Basenum": 3280,
+      "Bonus": 500,
+      "Firsttimebonus": 3280,
+      "Order": 5
+    },
+    {
+      "Configid": 6,
+      "Pricetier": "Tier_60",
+      "Desc": "6480万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_6",
+      "Basenum": 6480,
+      "Bonus": 1500,
+      "Firsttimebonus": 6480,
+      "Order": 6
+    },
+    {
+      "Configid": 7,
+      "Pricetier": "Test_Tier_1",
+      "Desc": "1万千星星",
+      "Tiericon": "UISprite/Load/Mall/Icon_Mall_XinLu_Big_1",
+      "Basenum": 60,
+      "Bonus": 0,
+      "Firsttimebonus": 60,
+      "Order": 7
+    }
+  ]
+}

@@ -1,0 +1,452 @@
+{
+  "Rows": [
+    {
+      "Thingtype": 1,
+      "Thingid": 1,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559993
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 100001101,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -1646605272
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 16,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607567
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 15,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607566
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 13,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607564
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 12,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607563
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 11,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607562
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 10,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607561
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 14,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611607565
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 8,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559986
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 7,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559987
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 6,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559988
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 5,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559989
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 4,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559990
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 3,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559991
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 2,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559992
+      }
+    },
+    {
+      "Thingtype": 1,
+      "Thingid": 9,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559985
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 14,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637356
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 15,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637357
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 16,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637358
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 17,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637359
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 21,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637384
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 19,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637361
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 20,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637383
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 100001101,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 851410665
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 13,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637355
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 18,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637360
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 12,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637354
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 11,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637353
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 10,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611637352
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 1,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559032
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 3,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559030
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 4,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559029
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 5,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559028
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 2,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559031
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 7,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559026
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 8,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559025
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 9,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559024
+      }
+    },
+    {
+      "Thingtype": 2,
+      "Thingid": 6,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86559027
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 10,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667143
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 15,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667148
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 14,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667147
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 13,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667146
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 12,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667145
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 11,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667144
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 9,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558063
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 4,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558068
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 7,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558065
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 6,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558066
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 5,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558067
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 16,
+      "Thinglevel": 3,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": 1611667149
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 3,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558069
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 2,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558070
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 1,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558071
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 8,
+      "Thinglevel": 2,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -86558064
+      }
+    },
+    {
+      "Thingtype": 3,
+      "Thingid": 100001101,
+      "Thinglevel": 1,
+      "TextidThingtext": {
+        "A558629AC86B2EC8": -945540694
+      }
+    }
+  ]
+}

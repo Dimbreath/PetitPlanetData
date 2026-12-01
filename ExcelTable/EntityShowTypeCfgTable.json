@@ -1,0 +1,316 @@
+{
+  "Rows": [
+    {
+      "Type": 1,
+      "Showtype": 1
+    },
+    {
+      "Type": 2,
+      "Showtype": 2
+    },
+    {
+      "Type": 3,
+      "Showtype": 3
+    },
+    {
+      "Type": 4,
+      "Showtype": 4
+    },
+    {
+      "Type": 5,
+      "Showtype": 5
+    },
+    {
+      "Type": 6,
+      "Showtype": 6
+    },
+    {
+      "Type": 7,
+      "Showtype": 113
+    },
+    {
+      "Type": 8,
+      "Showtype": 8
+    },
+    {
+      "Type": 9,
+      "Showtype": 9
+    },
+    {
+      "Type": 10,
+      "Showtype": 10
+    },
+    {
+      "Type": 11,
+      "Showtype": 11
+    },
+    {
+      "Type": 12,
+      "Showtype": 12
+    },
+    {
+      "Type": 13,
+      "Showtype": 13
+    },
+    {
+      "Type": 14,
+      "Showtype": 14
+    },
+    {
+      "Type": 15,
+      "Showtype": 15
+    },
+    {
+      "Type": 16,
+      "Showtype": 16
+    },
+    {
+      "Type": 17,
+      "Showtype": 17
+    },
+    {
+      "Type": 18,
+      "Showtype": 18
+    },
+    {
+      "Type": 19,
+      "Showtype": 111
+    },
+    {
+      "Type": 20,
+      "Showtype": 20
+    },
+    {
+      "Type": 21,
+      "Showtype": 21
+    },
+    {
+      "Type": 22,
+      "Showtype": 22
+    },
+    {
+      "Type": 23,
+      "Showtype": 23
+    },
+    {
+      "Type": 24,
+      "Showtype": 24
+    },
+    {
+      "Type": 25,
+      "Showtype": 25
+    },
+    {
+      "Type": 26,
+      "Showtype": 26
+    },
+    {
+      "Type": 27,
+      "Showtype": 27
+    },
+    {
+      "Type": 28,
+      "Showtype": 28
+    },
+    {
+      "Type": 29,
+      "Showtype": 29
+    },
+    {
+      "Type": 30,
+      "Showtype": 30
+    },
+    {
+      "Type": 31,
+      "Showtype": 31
+    },
+    {
+      "Type": 32,
+      "Showtype": 32
+    },
+    {
+      "Type": 33,
+      "Showtype": 33
+    },
+    {
+      "Type": 34,
+      "Showtype": 34
+    },
+    {
+      "Type": 35,
+      "Showtype": 35
+    },
+    {
+      "Type": 36,
+      "Showtype": 36
+    },
+    {
+      "Type": 37,
+      "Showtype": 37
+    },
+    {
+      "Type": 38,
+      "Showtype": 38
+    },
+    {
+      "Type": 39,
+      "Showtype": 39
+    },
+    {
+      "Type": 40,
+      "Showtype": 40
+    },
+    {
+      "Type": 41,
+      "Showtype": 41
+    },
+    {
+      "Type": 42,
+      "Showtype": 42
+    },
+    {
+      "Type": 43,
+      "Showtype": 43
+    },
+    {
+      "Type": 44,
+      "Showtype": 44
+    },
+    {
+      "Type": 45,
+      "Showtype": 45
+    },
+    {
+      "Type": 46,
+      "Showtype": 46
+    },
+    {
+      "Type": 47,
+      "Showtype": 47
+    },
+    {
+      "Type": 48,
+      "Showtype": 48
+    },
+    {
+      "Type": 49,
+      "Showtype": 49
+    },
+    {
+      "Type": 50,
+      "Showtype": 113
+    },
+    {
+      "Type": 52,
+      "Showtype": 52
+    },
+    {
+      "Type": 53,
+      "Showtype": 53
+    },
+    {
+      "Type": 54,
+      "Showtype": 54
+    },
+    {
+      "Type": 55,
+      "Showtype": 55
+    },
+    {
+      "Type": 56,
+      "Showtype": 56
+    },
+    {
+      "Type": 57,
+      "Showtype": 101
+    },
+    {
+      "Type": 58,
+      "Showtype": 58
+    },
+    {
+      "Type": 59,
+      "Showtype": 59
+    },
+    {
+      "Type": 60,
+      "Showtype": 60
+    },
+    {
+      "Type": 61,
+      "Showtype": 61
+    },
+    {
+      "Type": 62,
+      "Showtype": 62
+    },
+    {
+      "Type": 64,
+      "Showtype": 64
+    },
+    {
+      "Type": 65,
+      "Showtype": 65
+    },
+    {
+      "Type": 66,
+      "Showtype": 66
+    },
+    {
+      "Type": 67,
+      "Showtype": 67
+    },
+    {
+      "Type": 68,
+      "Showtype": 68
+    },
+    {
+      "Type": 69,
+      "Showtype": 101
+    },
+    {
+      "Type": 73,
+      "Showtype": 101
+    },
+    {
+      "Type": 74,
+      "Showtype": 101
+    },
+    {
+      "Type": 76,
+      "Showtype": 101
+    },
+    {
+      "Type": 99,
+      "Showtype": 99
+    },
+    {
+      "Type": 101,
+      "Showtype": 101
+    },
+    {
+      "Type": 102,
+      "Showtype": 102
+    },
+    {
+      "Type": 103,
+      "Showtype": 103
+    },
+    {
+      "Type": 104,
+      "Showtype": 104
+    },
+    {
+      "Type": 105,
+      "Showtype": 105
+    },
+    {
+      "Type": 109,
+      "Showtype": 109
+    },
+    {
+      "Type": 800,
+      "Showtype": 9
+    }
+  ]
+}

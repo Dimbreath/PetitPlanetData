@@ -1,0 +1,34 @@
+{
+  "Rows": [
+    {
+      "Zoneid": 1,
+      "Itemid": 200002,
+      "Number": 1,
+      "Moneytype": 200009,
+      "Price": 1,
+      "Purchaselimit": 1,
+      "Trackerid": 0,
+      "Timeunlock": "2026-02-06 04:00:00"
+    },
+    {
+      "Zoneid": 2,
+      "Itemid": 200002,
+      "Number": 1,
+      "Moneytype": 200009,
+      "Price": 2,
+      "Purchaselimit": 1,
+      "Trackerid": 0,
+      "Timeunlock": "2026-02-07 04:00:00"
+    },
+    {
+      "Zoneid": 3,
+      "Itemid": 200002,
+      "Number": 1,
+      "Moneytype": 200009,
+      "Price": 1,
+      "Purchaselimit": 1,
+      "Trackerid": 0,
+      "Timeunlock": "2025-02-09 04:00:00"
+    }
+  ]
+}

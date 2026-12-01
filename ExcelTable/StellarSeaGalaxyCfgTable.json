@@ -1,0 +1,24 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidGalaxyname": {
+        "A558629AC86B2EC8": -698195854
+      },
+      "Galaxyicon": "UISprite/Load/Social/Img_Galaxy_Hexia_L",
+      "Firsttimeguideseasceneid": 1001,
+      "Secondtimeguideseasceneid": 903,
+      "Notegalaxyicon": "UISprite/Load/Social/Img_Galaxy_Hexia_S"
+    },
+    {
+      "Id": 2,
+      "TextidGalaxyname": {
+        "A558629AC86B2EC8": -698195853
+      },
+      "Galaxyicon": "UISprite/Load/Social/Img_Galaxy_Taffeh_L",
+      "Firsttimeguideseasceneid": 2001,
+      "Secondtimeguideseasceneid": 903,
+      "Notegalaxyicon": "UISprite/Load/Social/Img_Galaxy_Taffeh_S"
+    }
+  ]
+}

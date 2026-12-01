@@ -1,0 +1,389 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743464
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/RoadPatternIcon/IslandPlaner_Road_001.png"
+    },
+    {
+      "Id": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743463
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/RoadPatternIcon/IslandPlaner_Road_002.png"
+    },
+    {
+      "Id": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743462
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/RoadPatternIcon/IslandPlaner_Road_003.png"
+    },
+    {
+      "Id": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743461
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/RoadPatternIcon/IslandPlaner_Road_000.png"
+    },
+    {
+      "Id": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743460
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 1,
+      "Unlockbyitemid": 140000,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_yuanshishatulu.png"
+    },
+    {
+      "Id": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743459
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": null
+    },
+    {
+      "Id": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743458
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/RoadPatternIcon/IslandPlaner_Road_000.png"
+    },
+    {
+      "Id": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743457
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140001,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_shanxingpinzhuanlu.png"
+    },
+    {
+      "Id": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": -852743456
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140002,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_chengshibaiyoulu.png"
+    },
+    {
+      "Id": 10,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243560
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140003,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_guangchangshizhuanlu.png"
+    },
+    {
+      "Id": 11,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243559
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140004,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_canlanxingshilu.png"
+    },
+    {
+      "Id": 12,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243558
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140005,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_nuanhuangshizhuanlu.png"
+    },
+    {
+      "Id": 13,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243557
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 1,
+      "Unlockbyitemid": 0,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_nitudi.png"
+    },
+    {
+      "Id": 15,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243555
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140018,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lingxingpinhuazhuanlu.png"
+    },
+    {
+      "Id": 16,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243554
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140019,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_jingdianpinhuazhuanlu.png"
+    },
+    {
+      "Id": 19,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243551
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140022,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_tingyuansuishilu.png"
+    },
+    {
+      "Id": 20,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243529
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140023,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_jingdianmuwenzhaunlu.png"
+    },
+    {
+      "Id": 21,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243528
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140024,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_gongyuanshibanlu.png"
+    },
+    {
+      "Id": 22,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243527
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140025,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_bowentaotulu.png"
+    },
+    {
+      "Id": 23,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243526
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140020,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fugujiequlu.png"
+    },
+    {
+      "Id": 24,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243525
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140017,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_yequshatulu.png"
+    },
+    {
+      "Id": 25,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243524
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140021,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_dujiahailanglu.png"
+    },
+    {
+      "Id": 26,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243523
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140027,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fenseqigelu.png"
+    },
+    {
+      "Id": 27,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243522
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140028,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvseqigelu.png"
+    },
+    {
+      "Id": 28,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243521
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140029,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lanseqigelu.png"
+    },
+    {
+      "Id": 29,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243520
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140030,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_huangseqigelu.png"
+    },
+    {
+      "Id": 31,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243497
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140031,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_linghuazhuanlu.png"
+    },
+    {
+      "Id": 32,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243496
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140032,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_jinggehongzhuanlu.png"
+    },
+    {
+      "Id": 33,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243495
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140033,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_sifangzhuanlu.png"
+    },
+    {
+      "Id": 34,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243494
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140034,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_jinhuazhuanlu.png"
+    },
+    {
+      "Id": 35,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243493
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140035,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_huajingzhuanlu.png"
+    },
+    {
+      "Id": 36,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243492
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140036,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_jianyihuatanlu.png"
+    },
+    {
+      "Id": 37,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243491
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140037,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_pusuzhuanlu.png"
+    },
+    {
+      "Id": 38,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243490
+      },
+      "Mapcelltype": 3,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140038,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_bowenhongzhuanlu.png"
+    },
+    {
+      "Id": 39,
+      "TextidName": {
+        "A558629AC86B2EC8": -665243489
+      },
+      "Mapcelltype": 1,
+      "Roadindex": 0,
+      "Unlocked": 0,
+      "Unlockbyitemid": 140039,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_huayeqijuhuajinglu.png"
+    }
+  ]
+}

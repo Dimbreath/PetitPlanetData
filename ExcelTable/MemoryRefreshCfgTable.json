@@ -1,0 +1,460 @@
+{
+  "Rows": [
+    {
+      "Memorykey": 216,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 217,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 220,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 328,
+      "Refreshpolicyid": 4,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 332,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 334,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 368,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 371,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 10415,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15446,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 15451,
+      "Refreshpolicyid": 2,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15452,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15453,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15454,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15455,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15464,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15465,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15466,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15551,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15563,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15566,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15568,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15571,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15572,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15573,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15633,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15636,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15644,
+      "Refreshpolicyid": 999999,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15654,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15655,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15663,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15665,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15667,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 15668,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 15675,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 15698,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 15768,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421422,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421455,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421456,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421458,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 562949953421461,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421463,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421465,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421467,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421469,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421471,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 562949953421472,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 562949953421473,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 562949953421484,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421509,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421519,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421627,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 1,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421630,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421836,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421837,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_BOOL"
+    },
+    {
+      "Memorykey": 562949953421855,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421856,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421857,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421858,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421859,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421860,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 562949953421879,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131969,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 844424930131970,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 844424930131971,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 844424930131972,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_FLOAT"
+    },
+    {
+      "Memorykey": 844424930131977,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131978,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131979,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131980,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131981,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131982,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131983,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131984,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    },
+    {
+      "Memorykey": 844424930131985,
+      "Refreshpolicyid": 1,
+      "Delayrefresh": 0,
+      "Datatype": "VAR_I32"
+    }
+  ]
+}

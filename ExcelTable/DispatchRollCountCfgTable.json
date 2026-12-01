@@ -1,0 +1,67 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Spinteractionid": 9,
+      "Cfgtype": 1,
+      "Cfgkey": 70,
+      "Value": 4
+    },
+    {
+      "Id": 2,
+      "Spinteractionid": 9,
+      "Cfgtype": 1,
+      "Cfgkey": 110,
+      "Value": 8
+    },
+    {
+      "Id": 3,
+      "Spinteractionid": 9,
+      "Cfgtype": 1,
+      "Cfgkey": 10000,
+      "Value": 10
+    },
+    {
+      "Id": 4,
+      "Spinteractionid": 9,
+      "Cfgtype": 2,
+      "Cfgkey": 10,
+      "Value": 0
+    },
+    {
+      "Id": 6,
+      "Spinteractionid": 9,
+      "Cfgtype": 2,
+      "Cfgkey": 20,
+      "Value": 1
+    },
+    {
+      "Id": 7,
+      "Spinteractionid": 9,
+      "Cfgtype": 2,
+      "Cfgkey": 10000,
+      "Value": 2
+    },
+    {
+      "Id": 8,
+      "Spinteractionid": 9,
+      "Cfgtype": 3,
+      "Cfgkey": 2010300,
+      "Value": 1
+    },
+    {
+      "Id": 9,
+      "Spinteractionid": 9,
+      "Cfgtype": 3,
+      "Cfgkey": 2010321,
+      "Value": 1
+    },
+    {
+      "Id": 10,
+      "Spinteractionid": 9,
+      "Cfgtype": 4,
+      "Cfgkey": 1471186601,
+      "Value": 1
+    }
+  ]
+}

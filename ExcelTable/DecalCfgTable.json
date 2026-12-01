@@ -1,0 +1,236 @@
+{
+  "Rows": [
+    {
+      "Decalid": 1,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963291
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_shenlantingjiping.png"
+    },
+    {
+      "Decalid": 2,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963290
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_qianlantingjiping.png"
+    },
+    {
+      "Decalid": 3,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963289
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fensetingjiping.png"
+    },
+    {
+      "Decalid": 4,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963288
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_chengsetingjiping.png"
+    },
+    {
+      "Decalid": 5,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963287
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_shenlanhangxian.png"
+    },
+    {
+      "Decalid": 6,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963286
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_qianlanhangxian.png"
+    },
+    {
+      "Decalid": 7,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963285
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fensehangxian.png"
+    },
+    {
+      "Decalid": 8,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963284
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_chengsehangxian.png"
+    },
+    {
+      "Decalid": 9,
+      "TextidName": {
+        "A558629AC86B2EC8": -408963283
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_shenlanzhongdiange.png"
+    },
+    {
+      "Decalid": 10,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039915
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_qianlanzhongdiange.png"
+    },
+    {
+      "Decalid": 11,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039916
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fensezhongdiange.png"
+    },
+    {
+      "Decalid": 12,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039917
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_chengsezhongdiange.png"
+    },
+    {
+      "Decalid": 13,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039918
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege01.png"
+    },
+    {
+      "Decalid": 14,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039919
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege02.png"
+    },
+    {
+      "Decalid": 15,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039920
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege03.png"
+    },
+    {
+      "Decalid": 16,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039921
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege04.png"
+    },
+    {
+      "Decalid": 17,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039922
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege05.png"
+    },
+    {
+      "Decalid": 18,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039923
+      },
+      "Decalsetid": 2,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_feiyuege06.png"
+    },
+    {
+      "Decalid": 19,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039924
+      },
+      "Decalsetid": 3,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvyinzhixianyinha.png"
+    },
+    {
+      "Decalid": 20,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039946
+      },
+      "Decalsetid": 3,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvyinlianjieyinhua.png"
+    },
+    {
+      "Decalid": 21,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039947
+      },
+      "Decalsetid": 3,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvyinjiaochayinhua.png"
+    },
+    {
+      "Decalid": 22,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039948
+      },
+      "Decalsetid": 3,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting__lvyindaojiaoyinhua.png"
+    },
+    {
+      "Decalid": 23,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039949
+      },
+      "Decalsetid": 3,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_lvyinhuxianyinhua.png"
+    },
+    {
+      "Decalid": 24,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039950
+      },
+      "Decalsetid": 1,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_liuchunzhiyeyinhua.png"
+    },
+    {
+      "Decalid": 25,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039951
+      },
+      "Decalsetid": 1,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_guanxiazhiyeyinhua.png"
+    },
+    {
+      "Decalid": 26,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039952
+      },
+      "Decalsetid": 1,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_suiqiuzhiyeyinhua.png"
+    },
+    {
+      "Decalid": 27,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039953
+      },
+      "Decalsetid": 1,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_andongzhiyeyinhua.png"
+    },
+    {
+      "Decalid": 28,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039954
+      },
+      "Decalsetid": 4,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_fenfeixueyinhua.png"
+    },
+    {
+      "Decalid": 29,
+      "TextidName": {
+        "A558629AC86B2EC8": 207039955
+      },
+      "Decalsetid": 4,
+      "Icon": "UISprite/Load/Ground/Icon_GroundSetting_piaoyaoxueyinhua.png"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Actionid": 1,
+      "Actionname": "默认坐着",
+      "Friendactiontag": "ATLState_Avatar_Default_Sit_SitOnPlanet"
+    },
+    {
+      "Actionid": 2,
+      "Actionname": "默认坐拖脸",
+      "Friendactiontag": "ATLState_Avatar_Default_Sit_SitOnPlanetShow"
+    }
+  ]
+}

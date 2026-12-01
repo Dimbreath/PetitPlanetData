@@ -1,0 +1,37 @@
+{
+  "Rows": [
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 1668994710
+      },
+      "Permissiontype": 0,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": 442761805
+      },
+      "Initialchoice": 1
+    },
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 1668994711
+      },
+      "Permissiontype": 1,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": 442761806
+      },
+      "Initialchoice": 0
+    },
+    {
+      "Permissionid": 1,
+      "TextidPermissionname": {
+        "A558629AC86B2EC8": 1668994712
+      },
+      "Permissiontype": 2,
+      "TextidPermissiondes": {
+        "A558629AC86B2EC8": 442761807
+      },
+      "Initialchoice": 0
+    }
+  ]
+}

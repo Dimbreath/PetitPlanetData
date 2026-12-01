@@ -1,0 +1,1579 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 1,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913947463
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888335827
+      }
+    },
+    {
+      "Id": 1,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913947464
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888335826
+      }
+    },
+    {
+      "Id": 1,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913947465
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888335825
+      }
+    },
+    {
+      "Id": 2,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 2,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913948424
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888334866
+      }
+    },
+    {
+      "Id": 2,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913948425
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888334865
+      }
+    },
+    {
+      "Id": 2,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913948426
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888334864
+      }
+    },
+    {
+      "Id": 5,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913951309
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331981
+      }
+    },
+    {
+      "Id": 5,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913951307
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331983
+      }
+    },
+    {
+      "Id": 5,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913951308
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331982
+      }
+    },
+    {
+      "Id": 5,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 5,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 6,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 6,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 6,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913952268
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331022
+      }
+    },
+    {
+      "Id": 6,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913952269
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331021
+      }
+    },
+    {
+      "Id": 6,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913952270
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888331020
+      }
+    },
+    {
+      "Id": 7,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 7,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 7,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913953229
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888330061
+      }
+    },
+    {
+      "Id": 7,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913953230
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888330060
+      }
+    },
+    {
+      "Id": 7,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913953231
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888330059
+      }
+    },
+    {
+      "Id": 8,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913954192
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888329098
+      }
+    },
+    {
+      "Id": 8,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913954191
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888329099
+      }
+    },
+    {
+      "Id": 8,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 8,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 8,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913954190
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888329100
+      }
+    },
+    {
+      "Id": 9,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 9,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 9,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913955151
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888328139
+      }
+    },
+    {
+      "Id": 9,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913955152
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888328138
+      }
+    },
+    {
+      "Id": 9,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 913955153
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -888328137
+      }
+    },
+    {
+      "Id": 10,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732443470
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768650612
+      }
+    },
+    {
+      "Id": 10,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732443471
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768650613
+      }
+    },
+    {
+      "Id": 10,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732443469
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768650611
+      }
+    },
+    {
+      "Id": 10,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 10,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 11,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 11,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 11,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732442510
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768649652
+      }
+    },
+    {
+      "Id": 11,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732442509
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768649651
+      }
+    },
+    {
+      "Id": 11,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732442508
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768649650
+      }
+    },
+    {
+      "Id": 12,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 12,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 12,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732441549
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768648691
+      }
+    },
+    {
+      "Id": 12,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732441548
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768648690
+      }
+    },
+    {
+      "Id": 12,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732441547
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768648689
+      }
+    },
+    {
+      "Id": 13,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732440586
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768647728
+      }
+    },
+    {
+      "Id": 13,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732440587
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768647729
+      }
+    },
+    {
+      "Id": 13,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732440588
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768647730
+      }
+    },
+    {
+      "Id": 13,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 13,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 14,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 14,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 14,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732439627
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768646769
+      }
+    },
+    {
+      "Id": 14,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732439626
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768646768
+      }
+    },
+    {
+      "Id": 14,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732439625
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768646767
+      }
+    },
+    {
+      "Id": 15,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732438665
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768645807
+      }
+    },
+    {
+      "Id": 15,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732438666
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768645808
+      }
+    },
+    {
+      "Id": 15,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732438664
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768645806
+      }
+    },
+    {
+      "Id": 15,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 15,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 16,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 16,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 16,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732437705
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768644847
+      }
+    },
+    {
+      "Id": 16,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732437704
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768644846
+      }
+    },
+    {
+      "Id": 16,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732437703
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768644845
+      }
+    },
+    {
+      "Id": 17,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 17,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 17,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732436744
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768643886
+      }
+    },
+    {
+      "Id": 17,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732436743
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768643885
+      }
+    },
+    {
+      "Id": 17,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732436742
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768643884
+      }
+    },
+    {
+      "Id": 18,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732435781
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768642923
+      }
+    },
+    {
+      "Id": 18,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732435783
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768642925
+      }
+    },
+    {
+      "Id": 18,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732435782
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768642924
+      }
+    },
+    {
+      "Id": 18,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 18,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 19,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 19,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 19,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732434822
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768641964
+      }
+    },
+    {
+      "Id": 19,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732434821
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768641963
+      }
+    },
+    {
+      "Id": 19,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732434820
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768641962
+      }
+    },
+    {
+      "Id": 20,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732413678
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768620820
+      }
+    },
+    {
+      "Id": 20,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 20,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 20,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732413680
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768620822
+      }
+    },
+    {
+      "Id": 20,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732413679
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768620821
+      }
+    },
+    {
+      "Id": 21,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732412717
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768619859
+      }
+    },
+    {
+      "Id": 21,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732412718
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768619860
+      }
+    },
+    {
+      "Id": 21,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 21,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 21,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732412719
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768619861
+      }
+    },
+    {
+      "Id": 22,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 800,
+      "Ifpass": 1,
+      "Reward": 1205,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732411756
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768618898
+      }
+    },
+    {
+      "Id": 22,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 150,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 22,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 300,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 22,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 500,
+      "Ifpass": 1,
+      "Reward": 1203,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732411758
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768618900
+      }
+    },
+    {
+      "Id": 22,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 600,
+      "Ifpass": 1,
+      "Reward": 1204,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732411757
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768618899
+      }
+    },
+    {
+      "Id": 23,
+      "Passtype": 2,
+      "Star": 3,
+      "Point": 700,
+      "Ifpass": 1,
+      "Reward": 1200,
+      "Npcfavor": 5,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732410797
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768617939
+      }
+    },
+    {
+      "Id": 23,
+      "Passtype": 2,
+      "Star": 4,
+      "Point": 1000,
+      "Ifpass": 1,
+      "Reward": 1201,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732410796
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768617938
+      }
+    },
+    {
+      "Id": 23,
+      "Passtype": 2,
+      "Star": 1,
+      "Point": 200,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 23,
+      "Passtype": 2,
+      "Star": 2,
+      "Point": 450,
+      "Ifpass": 0,
+      "Reward": 0,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": 0
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": 0
+      }
+    },
+    {
+      "Id": 23,
+      "Passtype": 2,
+      "Star": 5,
+      "Point": 1400,
+      "Ifpass": 1,
+      "Reward": 1202,
+      "Npcfavor": 0,
+      "TextidContent": {
+        "A558629AC86B2EC8": -1732410795
+      },
+      "TextidComment": {
+        "A558629AC86B2EC8": -1768617937
+      }
+    }
+  ]
+}

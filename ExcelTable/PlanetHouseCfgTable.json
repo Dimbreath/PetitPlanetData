@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Assetid": 1,
+      "Attachmentid": 1,
+      "Name": "禾夏房屋1级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_a",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_a",
+      "Regiontype": 1
+    },
+    {
+      "Assetid": 2,
+      "Attachmentid": 1,
+      "Name": "禾夏房屋2级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_b",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_b",
+      "Regiontype": 1
+    },
+    {
+      "Assetid": 3,
+      "Attachmentid": 1,
+      "Name": "禾夏房屋3级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_c",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_c",
+      "Regiontype": 1
+    },
+    {
+      "Assetid": 4,
+      "Attachmentid": 1,
+      "Name": "塔法房屋1级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_a_TaFa",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_a_TaFa",
+      "Regiontype": 2
+    },
+    {
+      "Assetid": 5,
+      "Attachmentid": 1,
+      "Name": "塔法房屋2级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_b",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_b",
+      "Regiontype": 2
+    },
+    {
+      "Assetid": 6,
+      "Attachmentid": 1,
+      "Name": "塔法房屋3级",
+      "Assetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka/Prefabs/Friends_Home/10093_StarFriends_WanJiaxiaowu_c",
+      "Highpercisionassetpath": "Scene/Map/8_Star/802_Friends_Star/Star Friends_luka_JinJing/Prefabs/Friends_Home/10094_StarFriends_WanJiaxiaowu_c",
+      "Regiontype": 2
+    }
+  ]
+}

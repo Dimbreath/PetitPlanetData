@@ -1,0 +1,32 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Signalstartvalue": 0,
+      "Signalendvalue": 24,
+      "Addfrienditemid": 200003,
+      "Addfrienditemcount": 300
+    },
+    {
+      "Id": 2,
+      "Signalstartvalue": 25,
+      "Signalendvalue": 49,
+      "Addfrienditemid": 200003,
+      "Addfrienditemcount": 250
+    },
+    {
+      "Id": 3,
+      "Signalstartvalue": 50,
+      "Signalendvalue": 74,
+      "Addfrienditemid": 200003,
+      "Addfrienditemcount": 200
+    },
+    {
+      "Id": 4,
+      "Signalstartvalue": 75,
+      "Signalendvalue": 99,
+      "Addfrienditemid": 200003,
+      "Addfrienditemcount": 150
+    }
+  ]
+}

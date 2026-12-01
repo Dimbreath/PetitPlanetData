@@ -1,0 +1,52 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Type": "NPC_HANGOUT_GAME_TYPE_RANDOM_GIFT",
+      "Entityblueprint": "EBP_Hangout_FurnitureGift",
+      "Cd": 1,
+      "Paramstr": "1301",
+      "Favorreward": 0
+    },
+    {
+      "Id": 2,
+      "Type": "NPC_HANGOUT_GAME_TYPE_PHOTO",
+      "Entityblueprint": "EBP_Hangout_Photo",
+      "Cd": 3,
+      "Paramstr": null,
+      "Favorreward": 2
+    },
+    {
+      "Id": 3,
+      "Type": "NPC_HANGOUT_GAME_TYPE_CREATURE_CATCH",
+      "Entityblueprint": "EBP_Hangout_CreatureCatch",
+      "Cd": 1,
+      "Paramstr": "{\"max_creature_count\":4,\"rank_limit_fish\":3,\"duration_seconds\":90,\"refresh_cd_seconds\":4,\"win_pool_id\":1301,\"lose_pool_id\":1137,\"draw_pool_id\":900}",
+      "Favorreward": 0
+    },
+    {
+      "Id": 4,
+      "Type": "NPC_HANGOUT_GAME_TYPE_TREASURE",
+      "Entityblueprint": "EBP_Hangout_Treasure",
+      "Cd": 1,
+      "Paramstr": " {\"gift_box_item_id\": 22035, \"gift_box_count\": 1, \"pit_config_id\": 10367}",
+      "Favorreward": 0
+    },
+    {
+      "Id": 5,
+      "Type": "NPC_HANGOUT_GAME_TYPE_CREATURE_CATCH",
+      "Entityblueprint": "EBP_Hangout_CreatureCatch",
+      "Cd": 1,
+      "Paramstr": "{\"max_creature_count\":4,\"rank_limit_insect\":3,\"duration_seconds\":90,\"refresh_cd_seconds\":4,\"win_pool_id\":1301,\"lose_pool_id\":1137,\"draw_pool_id\":900}",
+      "Favorreward": 0
+    },
+    {
+      "Id": 6,
+      "Type": "NPC_HANGOUT_GAME_TYPE_CREATURE_CATCH",
+      "Entityblueprint": "EBP_Hangout_CreatureCatch",
+      "Cd": 1,
+      "Paramstr": "{\"max_creature_count\":4,\"rank_limit_beach\":3,\"duration_seconds\":90,\"refresh_cd_seconds\":4,\"win_pool_id\":1301,\"lose_pool_id\":1137,\"draw_pool_id\":900}",
+      "Favorreward": 0
+    }
+  ]
+}

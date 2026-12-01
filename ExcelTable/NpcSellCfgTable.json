@@ -1,0 +1,19 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Discount": 0.9,
+      "Favorlevel": 2
+    },
+    {
+      "Id": 2,
+      "Discount": 0.8,
+      "Favorlevel": 4
+    },
+    {
+      "Id": 3,
+      "Discount": 0.7,
+      "Favorlevel": 6
+    }
+  ]
+}

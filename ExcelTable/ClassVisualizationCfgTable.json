@@ -1,0 +1,14 @@
+{
+  "Rows": [
+    {
+      "Classid": 1,
+      "Name": "一级星球",
+      "Displayattachmentid": "1;2;3;4;5;6"
+    },
+    {
+      "Classid": 2,
+      "Name": "二级星球",
+      "Displayattachmentid": "1;2;3;4;5;6"
+    }
+  ]
+}

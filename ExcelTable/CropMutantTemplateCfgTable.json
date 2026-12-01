@@ -1,0 +1,39 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Baseweight": 3000,
+      "Tagboostweight": 4000,
+      "Tagthreshold": 2,
+      "Searchrange": 1
+    },
+    {
+      "Id": 2,
+      "Baseweight": 1000,
+      "Tagboostweight": 2000,
+      "Tagthreshold": 4,
+      "Searchrange": 1
+    },
+    {
+      "Id": 3,
+      "Baseweight": 3000,
+      "Tagboostweight": 4000,
+      "Tagthreshold": 4,
+      "Searchrange": 1
+    },
+    {
+      "Id": 4,
+      "Baseweight": 1000,
+      "Tagboostweight": 2000,
+      "Tagthreshold": 6,
+      "Searchrange": 1
+    },
+    {
+      "Id": 5,
+      "Baseweight": 1000,
+      "Tagboostweight": 3000,
+      "Tagthreshold": 4,
+      "Searchrange": 1
+    }
+  ]
+}

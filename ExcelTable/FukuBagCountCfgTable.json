@@ -1,0 +1,31 @@
+{
+  "Rows": [
+    {
+      "Mainnum": 1,
+      "Groupid": 1,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_01",
+      "Fukubagdesc": "（test）今日福袋可获得数量充足",
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Mainnum": 18,
+      "Groupid": 2,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_02",
+      "Fukubagdesc": "（test）福袋产量不太够了…",
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    },
+    {
+      "Mainnum": 25,
+      "Groupid": 3,
+      "Dropratelevel": "UISprite/Load/StarMap/Icon_StarMap_Archiboo_03",
+      "Fukubagdesc": "（test）今日无法再获得福袋",
+      "Gameversionbegin": "0.93",
+      "Gameversionend": null,
+      "Effectregionlist": "all"
+    }
+  ]
+}

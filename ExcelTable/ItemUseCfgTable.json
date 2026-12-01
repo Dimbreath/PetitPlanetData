@@ -1,0 +1,589 @@
+{
+  "Rows": [
+    {
+      "Id": 22009,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22009"
+    },
+    {
+      "Id": 22015,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "30008"
+    },
+    {
+      "Id": 22016,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "30020"
+    },
+    {
+      "Id": 22017,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22010"
+    },
+    {
+      "Id": 22018,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22011"
+    },
+    {
+      "Id": 22019,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22012"
+    },
+    {
+      "Id": 22020,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "1154"
+    },
+    {
+      "Id": 22022,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22022"
+    },
+    {
+      "Id": 22023,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22022"
+    },
+    {
+      "Id": 22024,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22022"
+    },
+    {
+      "Id": 22025,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22025"
+    },
+    {
+      "Id": 22035,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "1020"
+    },
+    {
+      "Id": 22036,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22036"
+    },
+    {
+      "Id": 22050,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22050"
+    },
+    {
+      "Id": 22051,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22051"
+    },
+    {
+      "Id": 22052,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22052"
+    },
+    {
+      "Id": 22053,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22053"
+    },
+    {
+      "Id": 22054,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22054"
+    },
+    {
+      "Id": 22055,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22055"
+    },
+    {
+      "Id": 22056,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22056"
+    },
+    {
+      "Id": 22057,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22057"
+    },
+    {
+      "Id": 22058,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22058"
+    },
+    {
+      "Id": 22059,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22059"
+    },
+    {
+      "Id": 22060,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22060"
+    },
+    {
+      "Id": 22061,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22061"
+    },
+    {
+      "Id": 22062,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22062"
+    },
+    {
+      "Id": 22063,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22063"
+    },
+    {
+      "Id": 25036,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "64"
+    },
+    {
+      "Id": 25049,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25049"
+    },
+    {
+      "Id": 25050,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25050"
+    },
+    {
+      "Id": 25051,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25051"
+    },
+    {
+      "Id": 25052,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25052"
+    },
+    {
+      "Id": 25053,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25053"
+    },
+    {
+      "Id": 25054,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25054"
+    },
+    {
+      "Id": 25055,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25055"
+    },
+    {
+      "Id": 25056,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25056"
+    },
+    {
+      "Id": 25057,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25057"
+    },
+    {
+      "Id": 25058,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25058"
+    },
+    {
+      "Id": 25059,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25059"
+    },
+    {
+      "Id": 25060,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25060"
+    },
+    {
+      "Id": 25061,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25061"
+    },
+    {
+      "Id": 25062,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "25062"
+    },
+    {
+      "Id": 29013,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_N_CHOOSE_K_BOX",
+      "Effectparams": "40027,1"
+    },
+    {
+      "Id": 30061,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "1132"
+    },
+    {
+      "Id": 30062,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "1132"
+    },
+    {
+      "Id": 30225,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50260"
+    },
+    {
+      "Id": 30226,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50176"
+    },
+    {
+      "Id": 30227,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50179"
+    },
+    {
+      "Id": 30228,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "54000"
+    },
+    {
+      "Id": 30229,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50230"
+    },
+    {
+      "Id": 30230,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50233"
+    },
+    {
+      "Id": 30231,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50267"
+    },
+    {
+      "Id": 30232,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50272"
+    },
+    {
+      "Id": 30238,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50276"
+    },
+    {
+      "Id": 30240,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53024"
+    },
+    {
+      "Id": 30241,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53026"
+    },
+    {
+      "Id": 30242,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53027"
+    },
+    {
+      "Id": 30243,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53025"
+    },
+    {
+      "Id": 30244,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53022"
+    },
+    {
+      "Id": 30245,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53023"
+    },
+    {
+      "Id": 30246,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53028"
+    },
+    {
+      "Id": 30247,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53029"
+    },
+    {
+      "Id": 30248,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53030"
+    },
+    {
+      "Id": 30249,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53031"
+    },
+    {
+      "Id": 30250,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53032"
+    },
+    {
+      "Id": 30251,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53033"
+    },
+    {
+      "Id": 30252,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50292"
+    },
+    {
+      "Id": 30253,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53034"
+    },
+    {
+      "Id": 30254,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53035"
+    },
+    {
+      "Id": 30255,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53036"
+    },
+    {
+      "Id": 50354,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50346"
+    },
+    {
+      "Id": 50355,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50350"
+    },
+    {
+      "Id": 50356,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50338"
+    },
+    {
+      "Id": 50357,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50342"
+    },
+    {
+      "Id": 50358,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50334"
+    },
+    {
+      "Id": 50359,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_TREE_SEEDLING",
+      "Effectparams": "50330"
+    },
+    {
+      "Id": 50363,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50360"
+    },
+    {
+      "Id": 50367,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "50364"
+    },
+    {
+      "Id": 51003,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "51000"
+    },
+    {
+      "Id": 51008,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "51004"
+    },
+    {
+      "Id": 51013,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "51009"
+    },
+    {
+      "Id": 51018,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "51014"
+    },
+    {
+      "Id": 52002,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53037"
+    },
+    {
+      "Id": 52005,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53038"
+    },
+    {
+      "Id": 52008,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53039"
+    },
+    {
+      "Id": 52011,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53040"
+    },
+    {
+      "Id": 52014,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53041"
+    },
+    {
+      "Id": 52017,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53042"
+    },
+    {
+      "Id": 52020,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53043"
+    },
+    {
+      "Id": 52023,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53044"
+    },
+    {
+      "Id": 52026,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53045"
+    },
+    {
+      "Id": 52029,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53046"
+    },
+    {
+      "Id": 52032,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53047"
+    },
+    {
+      "Id": 52035,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53048"
+    },
+    {
+      "Id": 52038,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53049"
+    },
+    {
+      "Id": 52041,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53050"
+    },
+    {
+      "Id": 52044,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53051"
+    },
+    {
+      "Id": 52047,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53052"
+    },
+    {
+      "Id": 52050,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53053"
+    },
+    {
+      "Id": 52053,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53054"
+    },
+    {
+      "Id": 52056,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53055"
+    },
+    {
+      "Id": 52059,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53056"
+    },
+    {
+      "Id": 52062,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53057"
+    },
+    {
+      "Id": 52065,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53061"
+    },
+    {
+      "Id": 52068,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53062"
+    },
+    {
+      "Id": 52071,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53063"
+    },
+    {
+      "Id": 52074,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53067"
+    },
+    {
+      "Id": 52077,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53068"
+    },
+    {
+      "Id": 52080,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_FIXED_SEEDLING",
+      "Effectparams": "53069"
+    },
+    {
+      "Id": 56999,
+      "Effecttype": "ITEM_USE_EFFECT_PLANT_RANDOM_SEEDLING",
+      "Effectparams": "56400,56401,56402,56403,56404,56405,56406,56407,56408,56409,56410,56411,56412,56413,56414,56415,56416,56417,56418,56419,56420,56421,56422,56423,56424,56425,56426,56427,56428,56429,56430,56431,56432,56433,56434,56435,56436,56437,56438,56439,56440,56441,56442,56443,56444,56445,56446,56447,56448,56449,56450"
+    },
+    {
+      "Id": 90043,
+      "Effecttype": "ITEM_USE_EFFECT_USE_HANDHELD_ITEM_JELLY",
+      "Effectparams": null
+    },
+    {
+      "Id": 90089,
+      "Effecttype": "ITEM_USE_EFFECT_USE_HANDHELD_ITEM_JELLY",
+      "Effectparams": null
+    },
+    {
+      "Id": 160006,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22050"
+    },
+    {
+      "Id": 160007,
+      "Effecttype": "ITEM_USE_EFFECT_OPEN_RANDOM_BOX",
+      "Effectparams": "22050"
+    },
+    {
+      "Id": 160014,
+      "Effecttype": "ITEM_USE_EFFECT_GRANT_VIP_CARD",
+      "Effectparams": null
+    },
+    {
+      "Id": 200298,
+      "Effecttype": "ITEM_USE_EFFECT_UNLOCK_COMMON_BP",
+      "Effectparams": "200298"
+    },
+    {
+      "Id": 200299,
+      "Effecttype": "ITEM_USE_EFFECT_UNLOCK_LUXURY_BP",
+      "Effectparams": "200299"
+    }
+  ]
+}

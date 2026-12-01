@@ -1,0 +1,94 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "Dispatcharea": 1,
+      "Cfgtype": 1,
+      "Cfgkey": 0,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310306
+      }
+    },
+    {
+      "Id": 2,
+      "Dispatcharea": 1,
+      "Cfgtype": 1,
+      "Cfgkey": 0,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310305
+      }
+    },
+    {
+      "Id": 3,
+      "Dispatcharea": 2,
+      "Cfgtype": 1,
+      "Cfgkey": 0,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310304
+      }
+    },
+    {
+      "Id": 4,
+      "Dispatcharea": 2,
+      "Cfgtype": 1,
+      "Cfgkey": 0,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310303
+      }
+    },
+    {
+      "Id": 5,
+      "Dispatcharea": 1,
+      "Cfgtype": 2,
+      "Cfgkey": 70,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310302
+      }
+    },
+    {
+      "Id": 6,
+      "Dispatcharea": 1,
+      "Cfgtype": 2,
+      "Cfgkey": 110,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310301
+      }
+    },
+    {
+      "Id": 7,
+      "Dispatcharea": 1,
+      "Cfgtype": 2,
+      "Cfgkey": 10000,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310300
+      }
+    },
+    {
+      "Id": 8,
+      "Dispatcharea": 2,
+      "Cfgtype": 2,
+      "Cfgkey": 70,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310299
+      }
+    },
+    {
+      "Id": 9,
+      "Dispatcharea": 2,
+      "Cfgtype": 2,
+      "Cfgkey": 110,
+      "TextidDesc": {
+        "A558629AC86B2EC8": -1746310298
+      }
+    },
+    {
+      "Id": 10,
+      "Dispatcharea": 2,
+      "Cfgtype": 2,
+      "Cfgkey": 10000,
+      "TextidDesc": {
+        "A558629AC86B2EC8": 1698955410
+      }
+    }
+  ]
+}

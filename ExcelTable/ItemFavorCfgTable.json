@@ -1,0 +1,112 @@
+{
+  "Rows": [
+    {
+      "Id": 1,
+      "TagType": "服装",
+      "Rank": 3,
+      "Favor": 3
+    },
+    {
+      "Id": 2,
+      "TagType": "服装",
+      "Rank": 2,
+      "Favor": 2
+    },
+    {
+      "Id": 3,
+      "TagType": "服装",
+      "Rank": 1,
+      "Favor": 1
+    },
+    {
+      "Id": 4,
+      "TagType": "家具",
+      "Rank": 3,
+      "Favor": 3
+    },
+    {
+      "Id": 5,
+      "TagType": "家具",
+      "Rank": 2,
+      "Favor": 2
+    },
+    {
+      "Id": 6,
+      "TagType": "家具",
+      "Rank": 1,
+      "Favor": 1
+    },
+    {
+      "Id": 7,
+      "TagType": "烹饪制造",
+      "Rank": 3,
+      "Favor": 2
+    },
+    {
+      "Id": 8,
+      "TagType": "烹饪制造",
+      "Rank": 2,
+      "Favor": 1
+    },
+    {
+      "Id": 9,
+      "TagType": "烹饪制造",
+      "Rank": 1,
+      "Favor": 1
+    },
+    {
+      "Id": 10,
+      "TagType": "作物果实",
+      "Rank": 3,
+      "Favor": 2
+    },
+    {
+      "Id": 11,
+      "TagType": "作物果实",
+      "Rank": 2,
+      "Favor": 1
+    },
+    {
+      "Id": 12,
+      "TagType": "作物果实",
+      "Rank": 1,
+      "Favor": 1
+    },
+    {
+      "Id": 13,
+      "TagType": "生物",
+      "Rank": 3,
+      "Favor": 2
+    },
+    {
+      "Id": 14,
+      "TagType": "生物",
+      "Rank": 2,
+      "Favor": 1
+    },
+    {
+      "Id": 15,
+      "TagType": "生物",
+      "Rank": 1,
+      "Favor": 1
+    },
+    {
+      "Id": 16,
+      "TagType": "Diy素材",
+      "Rank": 3,
+      "Favor": 2
+    },
+    {
+      "Id": 17,
+      "TagType": "Diy素材",
+      "Rank": 2,
+      "Favor": 1
+    },
+    {
+      "Id": 18,
+      "TagType": "Diy素材",
+      "Rank": 1,
+      "Favor": 1
+    }
+  ]
+}

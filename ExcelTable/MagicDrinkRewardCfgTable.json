@@ -1,0 +1,16 @@
+{
+  "Rows": [
+    {
+      "Itemid": 90043,
+      "Daytimes": 5,
+      "Sameplayertimes": 2,
+      "Randompoolid": 10031
+    },
+    {
+      "Itemid": 90089,
+      "Daytimes": 5,
+      "Sameplayertimes": 2,
+      "Randompoolid": 10085
+    }
+  ]
+}

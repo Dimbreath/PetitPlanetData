@@ -1,0 +1,67 @@
+{
+  "Rows": [
+    {
+      "Tabid": 1,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 103300154
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 30200,
+      "Goodstag": null
+    },
+    {
+      "Tabid": 2,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 103300155
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 1752,
+      "Goodstag": null
+    },
+    {
+      "Tabid": 3,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 103300156
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 0,
+      "Goodstag": "活动限定"
+    },
+    {
+      "Tabid": 4,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 103300157
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 0,
+      "Goodstag": "活动限定"
+    },
+    {
+      "Tabid": 5,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 103300158
+      },
+      "Shoppage": "TV_SHOP_PAGE_FIXED",
+      "Goodsid": 0,
+      "Goodstag": "活动限定"
+    },
+    {
+      "Tabid": 99,
+      "TextidTabname": {
+        "A558629AC86B2EC8": -1092662217
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 0,
+      "Goodstag": "服装,发型解锁卡"
+    },
+    {
+      "Tabid": 100,
+      "TextidTabname": {
+        "A558629AC86B2EC8": 487201722
+      },
+      "Shoppage": "TV_SHOP_PAGE_DAILY",
+      "Goodsid": 0,
+      "Goodstag": null
+    }
+  ]
+}
