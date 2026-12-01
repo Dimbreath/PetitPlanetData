@@ -157,8 +157,8 @@
   "viewOverride": {
     "overrideAngle": false,
     "angle": 0.0,
-    "overrideScale": false,
-    "scale": 1.0,
+    "overrideScale": true,
+    "scale": 1.3,
     "overrideRSpeed": false,
     "rSpeed": 0.0,
     "realSizeCfgs": [
@@ -168,7 +168,7 @@
         },
         "metric": 1,
         "reference": 3.74555039,
-        "exponent": 0.35,
+        "exponent": 0.307,
         "minFactor": 0.4,
         "maxFactor": 1.0
       }

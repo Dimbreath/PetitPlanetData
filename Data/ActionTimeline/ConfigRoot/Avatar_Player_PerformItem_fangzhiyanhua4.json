@@ -12,7 +12,8 @@
     "type": 1,
     "avatarType": 1,
     "configID": [
-      161006
+      161006,
+      161007
     ],
     "isRabbitAnim": false,
     "skeletonTag": {
@@ -124,6 +125,7 @@
       "useLeftHandIK": false,
       "leftHandIKBoneName": "root_daojv",
       "leftHandIKLerpTime": 0.3,
+      "leftHandIKFadeOutTime": 0.0,
       "leftHandIKPositionOnly": true,
       "leftHandIKHasBakedOffset": false,
       "leftHandIKLocalPosition": {
@@ -140,6 +142,7 @@
       "useRightHandIK": false,
       "rightHandIKBoneName": "root_daojv_L",
       "rightHandIKLerpTime": 0.3,
+      "rightHandIKFadeOutTime": 0.0,
       "rightHandIKPositionOnly": true,
       "rightHandIKHasBakedOffset": false,
       "rightHandIKLocalPosition": {

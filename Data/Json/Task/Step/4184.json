@@ -12,7 +12,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_4_task_4184_step_0_desc",
-    "value": "已在莫白的「房屋服务」，储蓄足够的碎钱！\n可以随时购买“立体小房屋”的扩建服务，拥有一座更大的房屋。",
+    "value": "已在莫白的「房屋服务」，储蓄足够的碎钱！\n可以随时购买“标致小房屋”的扩建服务，拥有一座更大的房屋。",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -72,7 +72,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": 1347316963,
+  "finishconditionteackinfohash": -1437112638,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -82,7 +82,7 @@
         "conditionDes_l10n": {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "quest_chapter_4_task_4184_step_0_finish_condition_tracking_des_0_conditionDes",
-          "value": "在莫白的「房屋服务」，购买“立体小房屋”",
+          "value": "在莫白的「房屋服务」，购买“标致小房屋”",
           "duration": null,
           "durationMap": null,
           "chatType": 0

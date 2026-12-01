@@ -299,26 +299,6 @@
           }
         ],
         "isEssential": false
-      },
-      {
-        "$type": "LockEntityData, Assembly-CSharp",
-        "editorGuid": {
-          "value": 11534416
-        },
-        "lockInfos": [
-          {
-            "$type": "LockTriggerInfo, Assembly-CSharp",
-            "triggerInfo": {
-              "PerformanceId": 100004801,
-              "mutexGroupId": 0,
-              "triggerConfig": {
-                "$type": "miHoYo.HYG.Performance.PerformanceTriggerManager+TriggerByNpcInteract, Assembly-CSharp"
-              }
-            },
-            "showBubble": false
-          }
-        ],
-        "isEssential": false
       }
     ]
   },

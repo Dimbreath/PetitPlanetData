@@ -12,7 +12,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_4_task_4144_step_0_desc",
-    "value": "“标致小房屋”正在加紧建造中，一切准备就绪，\n等待明天新房屋建成。",
+    "value": "“迷你小瓦屋”正在加紧建造中，一切准备就绪，\n等待明天新房屋建成。",
     "duration": null,
     "durationMap": null,
     "chatType": 0
@@ -68,7 +68,7 @@
   "lockDatas": [],
   "entitySpawnInfos": null,
   "clientEffects": [],
-  "finishconditionteackinfohash": -1838785348,
+  "finishconditionteackinfohash": -684793396,
   "finishConditionTrackingTree": {
     "operation": true,
     "numType": 1,
@@ -78,7 +78,7 @@
         "conditionDes_l10n": {
           "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
           "textId": "quest_chapter_4_task_4144_step_0_finish_condition_tracking_des_0_conditionDes",
-          "value": "等待明天，“标致小房屋”建成",
+          "value": "等待明天，“迷你小瓦屋”建成",
           "duration": null,
           "durationMap": null,
           "chatType": 0

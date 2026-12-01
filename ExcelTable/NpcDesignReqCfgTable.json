@@ -5063,7 +5063,7 @@
       "Paramstr": "2594",
       "Bestfurnitureid": 0,
       "BonusPerFurniture": 0,
-      "IsWallpaper": 0,
+      "IsWallpaper": 1,
       "TextidDes": {
         "A558629AC86B2EC8": 0
       },

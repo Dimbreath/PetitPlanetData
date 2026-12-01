@@ -92,6 +92,16 @@
       "unloadPrefabInstanceOnDisable": false,
       "shouldProcessNavMesh": false,
       "loadAsync": true
+    },
+    {
+      "$type": "miHoYo.HYG.ScenePrefab.FixedScenePrefabConfig, Assembly-CSharp",
+      "prefab": {
+        "assetPath": "Scene/Map/2_ResourceStar/SceneMap_101.prefab"
+      },
+      "scenePrefabTag": 4,
+      "unloadPrefabInstanceOnDisable": false,
+      "shouldProcessNavMesh": false,
+      "loadAsync": true
     }
   ],
   "map3DPrefabs": [

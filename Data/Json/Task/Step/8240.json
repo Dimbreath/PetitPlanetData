@@ -219,11 +219,31 @@
   "galaxyRewardInfo": {
     "isEnableMultiGalaxy": false,
     "isShowTipsBubble": false,
-    "def": null,
-    "hexia": null,
-    "taffeh": null,
-    "pashah": null,
-    "norvanya": null
+    "def": {
+      "$type": "CommonRewardInfo, Assembly-CSharp",
+      "rewardId": 0,
+      "awardTipsType": 1
+    },
+    "hexia": {
+      "$type": "CommonRewardInfo, Assembly-CSharp",
+      "rewardId": 0,
+      "awardTipsType": 1
+    },
+    "taffeh": {
+      "$type": "CommonRewardInfo, Assembly-CSharp",
+      "rewardId": 0,
+      "awardTipsType": 1
+    },
+    "pashah": {
+      "$type": "CommonRewardInfo, Assembly-CSharp",
+      "rewardId": 0,
+      "awardTipsType": 1
+    },
+    "norvanya": {
+      "$type": "CommonRewardInfo, Assembly-CSharp",
+      "rewardId": 0,
+      "awardTipsType": 1
+    }
   },
   "isShowStartConditionInWindow": false,
   "id": 8240,
@@ -238,5 +258,5 @@
   "sceneOccupyDiffId": 0,
   "sceneOccupyChangeIds": [],
   "sceneOccupyAllowShare": false,
-  "lucaBottleNum": 0
+  "lucaBottleNum": 5
 }

@@ -73484,7 +73484,7 @@
       "Id": 60417,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391246
       },
@@ -73500,7 +73500,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73528,7 +73528,7 @@
       "Id": 60418,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391247
       },
@@ -73544,7 +73544,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73660,7 +73660,7 @@
       "Id": 60421,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391271
       },
@@ -73676,7 +73676,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73704,7 +73704,7 @@
       "Id": 60422,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391272
       },
@@ -73720,7 +73720,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73748,7 +73748,7 @@
       "Id": 60423,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391273
       },
@@ -73764,7 +73764,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73792,7 +73792,7 @@
       "Id": 60424,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391274
       },
@@ -73808,7 +73808,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -73836,7 +73836,7 @@
       "Id": 60425,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 1,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391275
       },
@@ -73852,7 +73852,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 10,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -74100,7 +74100,7 @@
       "Id": 60432,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 1,
+      "Displaypriority": 2,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386391303
       },
@@ -74116,7 +74116,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 10,
+      "Totalscorepoints": 20,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -85408,7 +85408,7 @@
       "Id": 60738,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 2,
+      "Displaypriority": 4,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386394192
       },
@@ -85424,7 +85424,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 20,
+      "Totalscorepoints": 40,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -99356,7 +99356,7 @@
       "Id": 61393,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 1,
+      "Displaypriority": 2,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386420320
       },
@@ -99372,7 +99372,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 10,
+      "Totalscorepoints": 20,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0
@@ -101688,7 +101688,7 @@
       "Id": 61453,
       "Disabled": false,
       "Scorewhendisabledpolicy": null,
-      "Displaypriority": 4,
+      "Displaypriority": 2,
       "TextidCodexdes": {
         "A558629AC86B2EC8": 1386421157
       },
@@ -101704,7 +101704,7 @@
         "A558629AC86B2EC8": 0
       },
       "Medalleveltorandompoolid": null,
-      "Totalscorepoints": 40,
+      "Totalscorepoints": 20,
       "Suiterewardpoolid": 0,
       "TextidLevel1medalgetdesc": {
         "A558629AC86B2EC8": 0

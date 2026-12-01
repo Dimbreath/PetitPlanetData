@@ -20,7 +20,7 @@
   },
   "SkipActorStandby": false,
   "overrideGraphCfg": true,
-  "graphCfgId": 0,
+  "graphCfgId": 32,
   "UseCustomGraphCfg": false,
   "graphCfg": {
     "$type": "miHoYo.HYG.Performance.GraphCfg, Assembly-CSharp",

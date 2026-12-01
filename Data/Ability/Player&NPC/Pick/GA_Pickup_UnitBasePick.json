@@ -278,6 +278,7 @@
         "$type": "miHoYo.HYG.GameplayAbilities.PlayATLTaskNode, Assembly-CSharp",
         "Entity": {
           "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "_label": "",
           "Guid": 1130111493
         },
         "ATLTag": {
@@ -286,31 +287,37 @@
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 1218485446
           },
+          "_label": "",
           "Guid": 2690000503
         },
         "startTime": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
           "_value": 0.0,
+          "_label": "",
           "Guid": 4145739896
         },
         "StartBlockIndex": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Int32, mscorlib]], Assembly-CSharp",
           "_value": 0,
+          "_label": "",
           "Guid": 205869285
         },
         "PauseAtEnd": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
           "_value": false,
+          "_label": "",
           "Guid": 3272037015
         },
         "OverridePlaySpeed": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
           "_value": 0.0,
+          "_label": "",
           "Guid": 1225902220
         },
         "ContinuePlayingWhenTaskEnds": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": false,
+          "_value": true,
+          "_label": "",
           "Guid": 1697864195
         },
         "OnATLPlayEvent": {
@@ -474,6 +481,7 @@
         "$type": "miHoYo.HYG.GameplayAbilities.PlayATLTaskNode, Assembly-CSharp",
         "Entity": {
           "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
+          "_label": "",
           "Guid": 3701665549
         },
         "ATLTag": {
@@ -482,31 +490,37 @@
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 676329973
           },
+          "_label": "",
           "Guid": 182487115
         },
         "startTime": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
           "_value": 0.0,
+          "_label": "",
           "Guid": 756158779
         },
         "StartBlockIndex": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Int32, mscorlib]], Assembly-CSharp",
           "_value": 0,
+          "_label": "",
           "Guid": 3178942416
         },
         "PauseAtEnd": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
           "_value": false,
+          "_label": "",
           "Guid": 346799024
         },
         "OverridePlaySpeed": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
           "_value": 0.0,
+          "_label": "",
           "Guid": 3155585345
         },
         "ContinuePlayingWhenTaskEnds": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": false,
+          "_value": true,
+          "_label": "",
           "Guid": 968895101
         },
         "OnATLPlayEvent": {
@@ -1058,13 +1072,13 @@
         },
         "moveTime": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
-          "_value": 0.5,
+          "_value": 0.3,
           "_label": "",
           "Guid": 1708421052
         },
         "scaleTime": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Single, mscorlib]], Assembly-CSharp",
-          "_value": 0.5,
+          "_value": 0.3,
           "_label": "",
           "Guid": 2929986341
         },

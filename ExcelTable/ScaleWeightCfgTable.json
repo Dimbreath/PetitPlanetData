@@ -12,8 +12,13 @@
     },
     {
       "Id": 3,
-      "Sizescale": 99.99,
+      "Sizescale": 99,
       "Weight": 3
+    },
+    {
+      "Id": 4,
+      "Sizescale": 100,
+      "Weight": 0
     }
   ]
 }

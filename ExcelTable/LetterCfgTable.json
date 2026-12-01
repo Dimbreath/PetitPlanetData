@@ -6518,8 +6518,8 @@
       "TextidFromformatstr": {
         "A558629AC86B2EC8": -1434269079
       },
-      "Fromtype": "LETTER_FROM_NPC",
-      "Fromparamstr": "1007",
+      "Fromtype": "LETTER_FROM_CUSTOMIZED",
+      "Fromparamstr": "1",
       "Totype": "LETTER_TO_PLAYER_NAME",
       "TextidToformatstr": {
         "A558629AC86B2EC8": -1995283526
@@ -6528,7 +6528,7 @@
         "A558629AC86B2EC8": -173480256
       },
       "Prefabid": 3,
-      "Formatpath": null,
+      "Formatpath": "UISprite/Load/BigPic/MailPaper/Img_Mail_MailPage_01.png",
       "Colorfrom": null,
       "Colorto": null,
       "Colorcontent": null,
@@ -6539,7 +6539,7 @@
       "Pictype": 0,
       "Picparam": null,
       "Expiretimeseconds": 0,
-      "Profilepictureid": 1007
+      "Profilepictureid": 1
     },
     {
       "Id": 7001,

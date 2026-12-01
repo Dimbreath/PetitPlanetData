@@ -277,7 +277,7 @@
     "pashah": null,
     "norvanya": null
   },
-  "isShowStartConditionInWindow": true,
+  "isShowStartConditionInWindow": false,
   "id": 5000033,
   "ismultitask": 0,
   "failrollbacktaskid": 0,

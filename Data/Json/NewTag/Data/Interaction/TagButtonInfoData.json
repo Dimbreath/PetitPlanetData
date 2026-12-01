@@ -1980,7 +1980,7 @@
       "ButtonInfo": {
         "InteractShowType": 9,
         "showButtonConfigVar": null,
-        "playerOpType": 3,
+        "playerOpType": 28,
         "introductionPicker": {
           "effects": null,
           "textId": "SSBtn_Pick"
@@ -2878,7 +2878,7 @@
       "ButtonInfo": {
         "InteractShowType": 9,
         "showButtonConfigVar": null,
-        "playerOpType": 3,
+        "playerOpType": 28,
         "introductionPicker": {
           "effects": null,
           "textId": "SSBtn_Pick"
@@ -6016,7 +6016,7 @@
             }
           }
         },
-        "playerOpType": 3,
+        "playerOpType": 28,
         "introductionPicker": {
           "effects": null,
           "textId": "ItemOption_PickUp"

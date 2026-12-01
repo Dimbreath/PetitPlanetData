@@ -21,7 +21,7 @@
   "desc_l10n": {
     "$type": "miHoYo.HYG.Localization.LocalizationString, Assembly-Common",
     "textId": "quest_chapter_4_task_4160_0_desc",
-    "value": "更大的房屋，更大的空间，只要1200碎钱！\n在莫白的「房屋服务」，购买“标致小房屋”，建造一座新房屋。",
+    "value": "更大的房屋，更大的空间，只要1200碎钱！\n在莫白的「房屋服务」，购买“迷你小瓦屋”，建造一座新房屋。",
     "duration": null,
     "durationMap": null,
     "chatType": 0

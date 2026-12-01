@@ -1146,19 +1146,6 @@
     },
     {
       "Npcid": 1013,
-      "Affairid": 47,
-      "Favorlevel": 99,
-      "Affairreward": 0,
-      "Extrareward": 0,
-      "Exchangereward": 0,
-      "Affairrewardtype": 0,
-      "Tierreward": null,
-      "Conditionpool": 1091013,
-      "Customaffairstring": null,
-      "Allocatenpcitempool": 0
-    },
-    {
-      "Npcid": 1013,
       "Affairid": 206,
       "Favorlevel": 99,
       "Affairreward": 0,
@@ -1349,19 +1336,6 @@
       "Affairrewardtype": 0,
       "Tierreward": null,
       "Conditionpool": 1011018,
-      "Customaffairstring": null,
-      "Allocatenpcitempool": 0
-    },
-    {
-      "Npcid": 1018,
-      "Affairid": 47,
-      "Favorlevel": 99,
-      "Affairreward": 0,
-      "Extrareward": 0,
-      "Exchangereward": 0,
-      "Affairrewardtype": 0,
-      "Tierreward": null,
-      "Conditionpool": 1090000,
       "Customaffairstring": null,
       "Allocatenpcitempool": 0
     },

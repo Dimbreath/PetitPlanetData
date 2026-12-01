@@ -102,7 +102,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_Nod",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -114,7 +113,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_Smile",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -126,7 +124,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_Embarrassed",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -138,7 +135,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_HappyLevel2",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -150,7 +146,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_TiltHead",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -162,7 +157,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Perform_PressCalculator",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -174,7 +168,6 @@
       "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
       "useSpeaker": false,
       "actorName": "PerformTrigger",
-      "atlName": "Reaction_HappyLevel2",
       "atlTag": {
         "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
         "TagId": 0
@@ -282,7 +275,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_Nod",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -298,7 +290,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_Smile",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -314,7 +305,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_Embarrassed",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -330,7 +320,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_HappyLevel2",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -346,7 +335,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_TiltHead",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -362,7 +350,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Perform_PressCalculator",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -378,7 +365,6 @@
           "$type": "miHoYo.HYG.Performance.DialogEffect_ATL, Assembly-CSharp",
           "useSpeaker": false,
           "actorName": "PerformTrigger",
-          "atlName": "Reaction_HappyLevel2",
           "atlTag": {
             "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
             "TagId": 0
@@ -530,7 +516,11 @@
           "$values": [
             {
               "$type": "miHoYo.HYG.Performance.CfgChoiceInfo, Assembly-CSharp",
-              "condition": null,
+              "condition": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
+                "_taskID": 4228,
+                "_targetState": 2
+              },
               "isSubordinateOption": false,
               "style": 0,
               "newIconId": 0,
@@ -558,7 +548,11 @@
             },
             {
               "$type": "miHoYo.HYG.Performance.CfgChoiceInfo, Assembly-CSharp",
-              "condition": null,
+              "condition": {
+                "$type": "miHoYo.HYG.DataSharing.ConfigVarCheckTaskState_IgnoreConfigVar, Assembly-CSharp",
+                "_taskID": 4228,
+                "_targetState": 2
+              },
               "isSubordinateOption": false,
               "style": 0,
               "newIconId": 0,

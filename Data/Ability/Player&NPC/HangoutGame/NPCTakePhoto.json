@@ -32,7 +32,7 @@
     "configs": null,
     "noSharingKeys": null
   },
-  "nodesHash": 1982921543,
+  "nodesHash": 55505268,
   "_nodes": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Scripting.Node, Assembly-CSharp]], mscorlib",
     "$values": [
@@ -1126,12 +1126,6 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 2928963289,
         "outputPort": 68564233,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 2520098689,
-        "outputPort": 1764598125,
         "castHint": null
       },
       {

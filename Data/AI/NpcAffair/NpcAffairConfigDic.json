@@ -22376,7 +22376,7 @@
     "Id": 47,
     "desc": "个人事件-请求邀约",
     "eventId": 47,
-    "enable": true,
+    "enable": false,
     "conditions": [],
     "npcSelection": {
       "whiteList": [],

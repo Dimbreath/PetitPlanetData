@@ -1119,7 +1119,7 @@
           "$type": "System.Int32[], mscorlib",
           "$values": [
             8,
-            -1,
+            13,
             1
           ]
         },
@@ -1212,7 +1212,7 @@
         "_output": 14,
         "nodeId": 18,
         "index": 13,
-        "parentIndex": 3,
+        "parentIndex": 11,
         "Guid": "4303de2d-de00-48aa-95d1-411f7db050aa"
       },
       {
@@ -1297,7 +1297,7 @@
   },
   "containers": null,
   "rootIndex": 11,
-  "nodesHash": 889558602,
+  "nodesHash": -1226029341,
   "editorData": {
     "$type": "miHoYo.HYG.JsonGraph.GraphEditorData, Assembly-CSharp",
     "danglingIndexes": {

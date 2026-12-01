@@ -18329,7 +18329,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"thresh\": 2, \"bagItemChange\": { \"reasonList\": [ 199 ], \"sceneFilterList\": { \"onlyInSelfWorld\": true }, \"ignoreBagManagerType\": true } }",
+    "conditionjson": "{ \"thresh\": 2, \"bagItemChange\": { \"reasonList\": [ 199 ], \"sceneFilterList\": { }, \"ignoreBagManagerType\": true } }",
     "_condition": null,
     "trackingNode": null
   },
@@ -18771,7 +18771,7 @@
     "isdailyrefresh": false,
     "isrecordfinishtime": false,
     "trackertype": 5,
-    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30200 ] } } ] }, \"sceneFilterList\": { \"onlyInSelfWorld\": true } } }",
+    "conditionjson": "{ \"bagItemChange\": { \"filterList\": { \"filterList\": [ { \"byId\": { \"itemIdList\": [ 30200 ] } } ] }, \"sceneFilterList\": { } } }",
     "_condition": null,
     "trackingNode": null
   },

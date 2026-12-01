@@ -218,7 +218,7 @@
           {
             "$type": "LockTriggerInfo, Assembly-CSharp",
             "triggerInfo": {
-              "PerformanceId": 100002902,
+              "PerformanceId": 100003902,
               "mutexGroupId": 0,
               "triggerConfig": {
                 "$type": "miHoYo.HYG.Performance.PerformanceTriggerManager+TriggerByNpcInteract, Assembly-CSharp"

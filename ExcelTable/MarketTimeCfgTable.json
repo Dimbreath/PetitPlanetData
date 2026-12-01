@@ -564,7 +564,7 @@
     {
       "Id": 52,
       "Marketopentime": "2026-12-01 06:00:00",
-      "Marketendtime": "2026-12-06 05:59:59",
+      "Marketendtime": "2026-12-05 05:59:59",
       "Cropgroup1": "土豆,黄瓜,草莓",
       "Weight1": 100,
       "Cropgroup2": null,
@@ -574,7 +574,7 @@
     },
     {
       "Id": 53,
-      "Marketopentime": "2026-12-06 06:00:00",
+      "Marketopentime": "2026-12-05 06:00:00",
       "Marketendtime": "2026-12-13 05:59:59",
       "Cropgroup1": "水稻,辣椒,小麦",
       "Weight1": 100,

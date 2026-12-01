@@ -982,8 +982,8 @@
   "Hearty Mixed Stew": {
     "basic": "Hearty Mixed Stew",
     "plural": "Hearty Mixed Stew",
-    "single_quantified": "serving of",
-    "plural_quantified": "servings of",
+    "single_quantified": "pot of",
+    "plural_quantified": "pots of",
     "vowel": "False",
     "countable": "False",
     "adj_noun": "",
@@ -993,11 +993,11 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Crystal-Glazed Fish with Rice": {
-    "basic": "Crystal-Glazed Fish with Rice",
-    "plural": "Crystal-Glazed Fish with Rice",
-    "single_quantified": "bowl of",
-    "plural_quantified": "bowls of",
+  "Crystal Fish Rice": {
+    "basic": "Crystal Fish Rice",
+    "plural": "Crystal Fish Rice",
+    "single_quantified": "pot of",
+    "plural_quantified": "pots of",
     "vowel": "False",
     "countable": "False",
     "adj_noun": "",
@@ -6117,9 +6117,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Woodland Shutters": {
-    "basic": "Woodland Shutters",
-    "plural": "Woodland Shutters",
+  "Woodland Blinds": {
+    "basic": "Woodland Blinds",
+    "plural": "Woodland Blinds",
     "single_quantified": "pair of",
     "plural_quantified": "pairs of",
     "vowel": "False",
@@ -13845,9 +13845,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Mushroom, Fruit & Veggie Skewers": {
-    "basic": "Mushroom, Fruit & Veggie Skewers",
-    "plural": "Mushroom, Fruit & Veggie Skewers",
+  "Mushroom<COMMA> Fruit & Veggie Skewers": {
+    "basic": "Mushroom<COMMA> Fruit & Veggie Skewers",
+    "plural": "Mushroom<COMMA> Fruit & Veggie Skewers",
     "single_quantified": "plate of",
     "plural_quantified": "plates of",
     "vowel": "False",
@@ -19277,9 +19277,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Recipe: Crystal-Glazed Fish with Rice": {
-    "basic": "Recipe: Crystal-Glazed Fish with Rice",
-    "plural": "Recipes: Crystal-Glazed Fish with Rice",
+  "Recipe: Crystal Fish Rice": {
+    "basic": "Recipe: Crystal Fish Rice",
+    "plural": "Recipes: Crystal Fish Rice",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -21587,9 +21587,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Reaction: Onwards, Tender Train!": {
-    "basic": "Reaction: Onwards, Tender Train!",
-    "plural": "Reaction: Onwards, Tender Train!",
+  "Reaction: Onwards<COMMA> Tender Train!": {
+    "basic": "Reaction: Onwards<COMMA> Tender Train!",
+    "plural": "Reaction: Onwards<COMMA> Tender Train!",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -24107,9 +24107,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Tidewhisper House Blueprint": {
-    "basic": "Tidewhisper House Blueprint",
-    "plural": "Tidewhisper House Blueprints",
+  "Wavesong House Blueprint": {
+    "basic": "Wavesong House Blueprint",
+    "plural": "Wavesong House Blueprints",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -28237,9 +28237,9 @@
     "done_verb": "",
     "isplural": "True"
   },
-  "Black Tights": {
-    "basic": "Black Tights",
-    "plural": "Black Tights",
+  "Brown Tights": {
+    "basic": "Brown Tights",
+    "plural": "Brown Tights",
     "single_quantified": "pair of",
     "plural_quantified": "pairs of",
     "vowel": "False",
@@ -35503,9 +35503,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Recipe: Mushroom, Fruit & Veggie Skewers": {
-    "basic": "Recipe: Mushroom, Fruit & Veggie Skewers",
-    "plural": "Recipes: Mushroom, Fruit & Veggie Skewers",
+  "Recipe: Mushroom<COMMA> Fruit & Veggie Skewers": {
+    "basic": "Recipe: Mushroom<COMMA> Fruit & Veggie Skewers",
+    "plural": "Recipes: Mushroom<COMMA> Fruit & Veggie Skewers",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -53955,9 +53955,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Gravity-Bound Confetti Machine": {
-    "basic": "Gravity-Bound Confetti Machine",
-    "plural": "Gravity-Bound Confetti Machines",
+  "Gravitybound Confetti Machine": {
+    "basic": "Gravitybound Confetti Machine",
+    "plural": "Gravitybound Confetti Machines",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -57105,6 +57105,20 @@
     "done_verb": "",
     "isplural": "False"
   },
+  "Green Turtleneck Sweater": {
+    "basic": "Green Turtleneck Sweater",
+    "plural": "Green Turtleneck Sweaters",
+    "single_quantified": "",
+    "plural_quantified": "",
+    "vowel": "False",
+    "countable": "True",
+    "adj_noun": "",
+    "s_verb": "",
+    "past_verb": "",
+    "ing_verb": "",
+    "done_verb": "",
+    "isplural": "False"
+  },
   "Yellow Turtleneck Sweater": {
     "basic": "Yellow Turtleneck Sweater",
     "plural": "Yellow Turtleneck Sweaters",
@@ -57119,23 +57133,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Red Turtleneck Sweater": {
-    "basic": "Red Turtleneck Sweater",
-    "plural": "Red Turtleneck Sweaters",
-    "single_quantified": "",
-    "plural_quantified": "",
-    "vowel": "False",
-    "countable": "True",
-    "adj_noun": "",
-    "s_verb": "",
-    "past_verb": "",
-    "ing_verb": "",
-    "done_verb": "",
-    "isplural": "False"
-  },
-  "Blue Turtleneck Sweater": {
-    "basic": "Blue Turtleneck Sweater",
-    "plural": "Blue Turtleneck Sweaters",
+  "Gray Turtleneck Sweater": {
+    "basic": "Gray Turtleneck Sweater",
+    "plural": "Gray Turtleneck Sweaters",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -59863,9 +59863,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Electric Cookware": {
-    "basic": "Electric Cookware",
-    "plural": "Electric Cookwares",
+  "Electric Kitchen Appliance": {
+    "basic": "Electric Kitchen Appliance",
+    "plural": "Electric Kitchen Appliances",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "True",
@@ -68165,6 +68165,20 @@
     "done_verb": "",
     "isplural": "False"
   },
+  "Sea Snail": {
+    "basic": "Sea Snail",
+    "plural": "Sea Snails",
+    "single_quantified": "",
+    "plural_quantified": "",
+    "vowel": "False",
+    "countable": "True",
+    "adj_noun": "",
+    "s_verb": "",
+    "past_verb": "",
+    "ing_verb": "",
+    "done_verb": "",
+    "isplural": "False"
+  },
   "Pashahnian Cuisine": {
     "basic": "Pashahnian Cuisine",
     "plural": "Pashahnian Cuisines",
@@ -69358,8 +69372,8 @@
   "Floral Fruit Claypot Milk": {
     "basic": "Floral Fruit Claypot Milk",
     "plural": "Floral Fruit Claypot Milk",
-    "single_quantified": "carton of",
-    "plural_quantified": "cartons of",
+    "single_quantified": "pot of",
+    "plural_quantified": "pot of",
     "vowel": "False",
     "countable": "False",
     "adj_noun": "",
@@ -69372,8 +69386,8 @@
   "Dragon Fruit & Mango Yogurt": {
     "basic": "Dragon Fruit & Mango Yogurt",
     "plural": "Dragon Fruit & Mango Yogurt",
-    "single_quantified": "cup of",
-    "plural_quantified": "cups of",
+    "single_quantified": "glass of",
+    "plural_quantified": "glasses of",
     "vowel": "False",
     "countable": "False",
     "adj_noun": "",
@@ -69400,8 +69414,8 @@
   "Berry Bloom Milk": {
     "basic": "Berry Bloom Milk",
     "plural": "Berry Bloom Milk",
-    "single_quantified": "carton of",
-    "plural_quantified": "cartons of",
+    "single_quantified": "glass of",
+    "plural_quantified": "glasses of",
     "vowel": "False",
     "countable": "False",
     "adj_noun": "",
@@ -69411,8 +69425,8 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Dreamy Sugarberry Juice": {
-    "basic": "Dreamy Sugarberry Juice",
+  "Dreamy Melonberry Juice": {
+    "basic": "Dreamy Melonberry Juice",
     "plural": "Dreamy Sugarberry Juice",
     "single_quantified": "glass of",
     "plural_quantified": "glasses of",
@@ -69915,9 +69929,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Recipe: Dreamy Sugarberry Juice": {
-    "basic": "Recipe: Dreamy Sugarberry Juice",
-    "plural": "Recipes: Dreamy Sugarberry Juice",
+  "Recipe: Dreamy Melonberry Juice": {
+    "basic": "Recipe: Dreamy Melonberry Juice",
+    "plural": "Recipes: Dreamy Melonberry Juice",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -70209,9 +70223,9 @@
     "done_verb": "",
     "isplural": "True"
   },
-  "Black Turtleneck Sweater": {
-    "basic": "Black Turtleneck Sweater",
-    "plural": "Black Turtleneck Sweaters",
+  "Red Turtleneck Sweater": {
+    "basic": "Red Turtleneck Sweater",
+    "plural": "Red Turtleneck Sweaters",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -71399,9 +71413,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Cabbage": {
-    "basic": "Sunhaze Crown Cabbage",
-    "plural": "Sunhaze Crown Cabbages",
+  "Honeyhaze Crown Cabbage": {
+    "basic": "Honeyhaze Crown Cabbage",
+    "plural": "Honeyhaze Crown Cabbages",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -71623,9 +71637,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Flame Crown Cucumber": {
-    "basic": "Flame Crown Cucumber",
-    "plural": "Flame Crown Cucumbers",
+  "Sunflare Crown Cucumber": {
+    "basic": "Sunflare Crown Cucumber",
+    "plural": "Sunflare Crown Cucumbers",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -71679,9 +71693,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Carrot": {
-    "basic": "Sunhaze Crown Carrot",
-    "plural": "Sunhaze Crown Carrots",
+  "Honeyhaze Crown Carrot": {
+    "basic": "Honeyhaze Crown Carrot",
+    "plural": "Honeyhaze Crown Carrots",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -71735,9 +71749,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Flame Crown Eggplant": {
-    "basic": "Flame Crown Eggplant",
-    "plural": "Flame Crown Eggplants",
+  "Sunflare Crown Eggplant": {
+    "basic": "Sunflare Crown Eggplant",
+    "plural": "Sunflare Crown Eggplants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -71791,9 +71805,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Garlic": {
-    "basic": "Sunhaze Crown Garlic",
-    "plural": "Sunhaze Crown Garlic",
+  "Honeyhaze Crown Garlic": {
+    "basic": "Honeyhaze Crown Garlic",
+    "plural": "Honeyhaze Crown Garlic",
     "single_quantified": "head of",
     "plural_quantified": "heads of",
     "vowel": "False",
@@ -72351,9 +72365,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Cabbage Plant": {
-    "basic": "Sunhaze Crown Cabbage Plant",
-    "plural": "Sunhaze Crown Cabbage Plants",
+  "Honeyhaze Crown Cabbage Plant": {
+    "basic": "Honeyhaze Crown Cabbage Plant",
+    "plural": "Honeyhaze Crown Cabbage Plants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -72575,9 +72589,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Flame Crown Cucumber Plant": {
-    "basic": "Flame Crown Cucumber Plant",
-    "plural": "Flame Crown Cucumber Plants",
+  "Sunflare Crown Cucumber Plant": {
+    "basic": "Sunflare Crown Cucumber Plant",
+    "plural": "Sunflare Crown Cucumber Plants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -72631,9 +72645,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Carrot Plant": {
-    "basic": "Sunhaze Crown Carrot Plant",
-    "plural": "Sunhaze Crown Carrot Plants",
+  "Honeyhaze Crown Carrot Plant": {
+    "basic": "Honeyhaze Crown Carrot Plant",
+    "plural": "Honeyhaze Crown Carrot Plants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -72687,9 +72701,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Flame Crown Eggplant Plant": {
-    "basic": "Flame Crown Eggplant Plant",
-    "plural": "Flame Crown Eggplant Plants",
+  "Sunflare Crown Eggplant Plant": {
+    "basic": "Sunflare Crown Eggplant Plant",
+    "plural": "Sunflare Crown Eggplant Plants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -72743,9 +72757,9 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "Sunhaze Crown Garlic Plant": {
-    "basic": "Sunhaze Crown Garlic Plant",
-    "plural": "Sunhaze Crown Garlic Plants",
+  "Honeyhaze Crown Garlic Plant": {
+    "basic": "Honeyhaze Crown Garlic Plant",
+    "plural": "Honeyhaze Crown Garlic Plants",
     "single_quantified": "",
     "plural_quantified": "",
     "vowel": "False",
@@ -73368,7 +73382,7 @@
     "countable": "",
     "adj_noun": "",
     "s_verb": "",
-    "past_verb": "",
+    "past_verb": "made with dragon fruit",
     "ing_verb": "Containing Dragon Fruit",
     "done_verb": "",
     "isplural": "False"
@@ -73382,7 +73396,7 @@
     "countable": "",
     "adj_noun": "",
     "s_verb": "",
-    "past_verb": "",
+    "past_verb": "made with egg",
     "ing_verb": "Containing Egg",
     "done_verb": "",
     "isplural": "False"
@@ -73396,10 +73410,10 @@
     "countable": "",
     "adj_noun": "",
     "s_verb": "",
-    "past_verb": "",
+    "past_verb": "made with meat",
     "ing_verb": "Containing Meat",
     "done_verb": "",
-    "isplural": "False"
+    "isplural": ""
   },
   "Contains Milk": {
     "basic": "Contains Milk",
@@ -73410,7 +73424,7 @@
     "countable": "",
     "adj_noun": "",
     "s_verb": "",
-    "past_verb": "",
+    "past_verb": "made with milk",
     "ing_verb": "Containing Milk",
     "done_verb": "",
     "isplural": "False"
@@ -73499,8 +73513,8 @@
     "done_verb": "",
     "isplural": "False"
   },
-  "": {
-    "basic": "",
+  "Contains Blueberry": {
+    "basic": "Contains Blueberry",
     "plural": "",
     "single_quantified": "",
     "plural_quantified": "",
@@ -73508,8 +73522,8 @@
     "countable": "",
     "adj_noun": "",
     "s_verb": "",
-    "past_verb": "",
-    "ing_verb": "",
+    "past_verb": "made with blueberries",
+    "ing_verb": "Containing Blueberry",
     "done_verb": "",
     "isplural": ""
   },
@@ -73725,6 +73739,20 @@
   },
   "Become Close Friends (Boat)": {
     "basic": "Become Close Friends (Boat)",
+    "plural": "",
+    "single_quantified": "",
+    "plural_quantified": "",
+    "vowel": "",
+    "countable": "",
+    "adj_noun": "",
+    "s_verb": "",
+    "past_verb": "",
+    "ing_verb": "",
+    "done_verb": "",
+    "isplural": ""
+  },
+  "": {
+    "basic": "",
     "plural": "",
     "single_quantified": "",
     "plural_quantified": "",

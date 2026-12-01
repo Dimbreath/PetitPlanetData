@@ -95,5 +95,8 @@
       "External_Korean_11.pck",
       "External_Korean_12.pck"
     ]
+  },
+  "hotfixs": {
+    "SFX": "HotFix.pck"
   }
 }
