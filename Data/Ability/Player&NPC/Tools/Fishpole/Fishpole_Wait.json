@@ -1,6 +1,7 @@
 {
   "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbility, Assembly-CSharp",
   "_layer": 1,
+  "_allowToolIdleLayerToContinue": false,
   "_stopHandler": {
     "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbilityStopHandler, Assembly-CSharp",
     "_stopPolicy": 255,
@@ -966,6 +967,11 @@
       },
       {
         "$type": "miHoYo.HYG.Entities.ToolChangeUIControlModeActionNode, Assembly-CSharp",
+        "mode": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.PlayerCtrlUIMode, Assembly-CSharp]], Assembly-CSharp",
+          "_value": -1275797692,
+          "Guid": 613855345
+        },
         "layer": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.UIModeLayer, Assembly-CSharp]], Assembly-CSharp",
           "_value": 1,
@@ -974,11 +980,6 @@
         "owner": {
           "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
           "Guid": 91369487
-        },
-        "mode": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.PlayerCtrlUIMode, Assembly-CSharp]], Assembly-CSharp",
-          "_value": -1275797692,
-          "Guid": 613855345
         },
         "OutExec": {
           "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
@@ -1204,8 +1205,7 @@
       "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
       "$values": [
         18625031,
-        71165514,
-        1239910962
+        71165514
       ]
     }
   },
@@ -1214,7 +1214,11 @@
     "_tagIds": {
       "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
       "$values": [
-        1525628431
+        1525628431,
+        1574201862,
+        915038974,
+        1738239134,
+        987418931
       ]
     }
   },
@@ -1784,11 +1788,11 @@
           "guid": 4000000000,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 850,
-            "y": 70
+            "x": 850.4,
+            "y": 70.3999939
           },
           "comment": "仅本机玩家处理输入与相机",
-          "commentHeight": 0,
+          "commentHeight": 39.9999962,
           "foldout": false
         },
         {
@@ -1796,11 +1800,11 @@
           "guid": 4000000003,
           "pos": {
             "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1210,
-            "y": 400
+            "x": 1210.4,
+            "y": 400.0
           },
           "comment": "非 NPC 还需排除 fakePlayer 和远端玩家",
-          "commentHeight": 0,
+          "commentHeight": 40.0,
           "foldout": false
         },
         {
@@ -2061,13 +2065,7 @@
       "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.FGraph.FasterCommentNodeViewData, FGraphAsm]], mscorlib",
       "$values": []
     },
-    "comment": null,
-    "position": {
-      "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-      "x": -32.0,
-      "y": -168.0
-    },
-    "scale": 0.497176737
+    "comment": null
   },
   "FilePath": "Assets/MoleRes/Rel/SRes/Data/Ability/Player&NPC/Tools/Fishpole/Fishpole_Wait.json",
   "InputBindings": {

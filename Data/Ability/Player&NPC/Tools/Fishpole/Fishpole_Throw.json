@@ -423,6 +423,11 @@
       },
       {
         "$type": "miHoYo.HYG.Entities.ToolChangeUIControlModeActionNode, Assembly-CSharp",
+        "mode": {
+          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.PlayerCtrlUIMode, Assembly-CSharp]], Assembly-CSharp",
+          "_value": -1275797692,
+          "Guid": 2915997877
+        },
         "layer": {
           "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.UIModeLayer, Assembly-CSharp]], Assembly-CSharp",
           "_value": 1,
@@ -431,11 +436,6 @@
         "owner": {
           "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
           "Guid": 403260126
-        },
-        "mode": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.Input.PlayerCtrlUIMode, Assembly-CSharp]], Assembly-CSharp",
-          "_value": -1275797692,
-          "Guid": 2915997877
         },
         "OutExec": {
           "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
@@ -694,12 +694,22 @@
       "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
       "$values": [
         360233672,
-        71165514,
-        1239910962
+        71165514
       ]
     }
   },
-  "_tagsToBlockConfig": null,
+  "_tagsToBlockConfig": {
+    "$type": "miHoYo.HYG.GameplayTags.TagContainerConfig, Assembly-CSharp",
+    "_tagIds": {
+      "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
+      "$values": [
+        1574201862,
+        915038974,
+        1738239134,
+        987418931
+      ]
+    }
+  },
   "_tagsToCancelConfig": {
     "$type": "miHoYo.HYG.GameplayTags.TagContainerConfig, Assembly-CSharp",
     "_tagIds": {
@@ -1053,13 +1063,7 @@
       "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.FGraph.FasterCommentNodeViewData, FGraphAsm]], mscorlib",
       "$values": []
     },
-    "comment": null,
-    "position": {
-      "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-      "x": 24.0,
-      "y": -90.4
-    },
-    "scale": 0.497176737
+    "comment": null
   },
   "FilePath": "Assets/MoleRes/Rel/SRes/Data/Ability/Player&NPC/Tools/Fishpole/Fishpole_Throw.json",
   "InputBindings": null,

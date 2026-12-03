@@ -1,6 +1,7 @@
 {
   "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbility, Assembly-CSharp",
   "_layer": 1,
+  "_allowToolIdleLayerToContinue": false,
   "_stopHandler": {
     "$type": "miHoYo.HYG.GameplayAbilities.LifeStateAbilityStopHandler, Assembly-CSharp",
     "_stopPolicy": 0,
@@ -400,12 +401,22 @@
       "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
       "$values": [
         2130846130,
-        818302776,
-        1239910962
+        818302776
       ]
     }
   },
-  "_tagsToBlockConfig": null,
+  "_tagsToBlockConfig": {
+    "$type": "miHoYo.HYG.GameplayTags.TagContainerConfig, Assembly-CSharp",
+    "_tagIds": {
+      "$type": "System.Collections.Generic.List`1[[System.UInt32, mscorlib]], mscorlib",
+      "$values": [
+        1574201862,
+        915038974,
+        1738239134,
+        987418931
+      ]
+    }
+  },
   "_tagsToCancelConfig": {
     "$type": "miHoYo.HYG.GameplayTags.TagContainerConfig, Assembly-CSharp",
     "_tagIds": {
@@ -706,13 +717,7 @@
       "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.FGraph.FasterCommentNodeViewData, FGraphAsm]], mscorlib",
       "$values": []
     },
-    "comment": null,
-    "position": {
-      "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-      "x": 98.4,
-      "y": 346.4
-    },
-    "scale": 0.7561437
+    "comment": null
   },
   "FilePath": "Assets/MoleRes/Rel/SRes/Data/Ability/Player&NPC/Tools/Fishpole/Fishpole_LoseFish.json",
   "InputBindings": null,

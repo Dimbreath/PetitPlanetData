@@ -11371,5 +11371,119 @@
     "inheritMode": 1,
     "freeLookIneriteYMode": 0,
     "wEvent": 0
+  },
+  {
+    "from": "TpsPhotograph",
+    "to": "FishFreeLook",
+    "fromTag": {
+      "_id": 1697037841
+    },
+    "toTag": {
+      "_id": 1629912628
+    },
+    "blend": {
+      "m_Style": 7,
+      "m_Time": 1.2,
+      "m_CustomCurve": {
+        "$type": "UnityEngine.AnimationCurve, UnityEngine.CoreModule",
+        "keys": {
+          "$type": "UnityEngine.Keyframe[], UnityEngine.CoreModule",
+          "$values": [
+            {
+              "$type": "UnityEngine.Keyframe, UnityEngine.CoreModule",
+              "time": 0.0,
+              "value": 0.0,
+              "inTangent": 5.062815,
+              "outTangent": 5.062815,
+              "inWeight": 0.333333343,
+              "outWeight": 0.190697223,
+              "weightedMode": 2,
+              "tangentMode": 0
+            },
+            {
+              "$type": "UnityEngine.Keyframe, UnityEngine.CoreModule",
+              "time": 1.0,
+              "value": 1.0,
+              "inTangent": 0.0150602935,
+              "outTangent": 0.0150602935,
+              "inWeight": 0.6668664,
+              "outWeight": 0.333333343,
+              "weightedMode": 1,
+              "tangentMode": 0
+            }
+          ]
+        },
+        "length": 2,
+        "preWrapMode": 8,
+        "postWrapMode": 8
+      }
+    },
+    "overrideRotation": false,
+    "keepNewBlendDurationWhenInterrupt": false,
+    "useAngleCutBlend": false,
+    "cutAngle": 120.0,
+    "useDistanceCutBlend": false,
+    "cutDistance": 10.0,
+    "maintainCamera": false,
+    "inheritMode": 1,
+    "freeLookIneriteYMode": 0,
+    "wEvent": 0
+  },
+  {
+    "from": "FishFreeLook",
+    "to": "TpsPhotograph",
+    "fromTag": {
+      "_id": 1629912628
+    },
+    "toTag": {
+      "_id": 1697037841
+    },
+    "blend": {
+      "m_Style": 3,
+      "m_Time": 0.5,
+      "m_CustomCurve": {
+        "$type": "UnityEngine.AnimationCurve, UnityEngine.CoreModule",
+        "keys": {
+          "$type": "UnityEngine.Keyframe[], UnityEngine.CoreModule",
+          "$values": [
+            {
+              "$type": "UnityEngine.Keyframe, UnityEngine.CoreModule",
+              "time": 0.0,
+              "value": 0.0,
+              "inTangent": 5.062815,
+              "outTangent": 5.062815,
+              "inWeight": 0.333333343,
+              "outWeight": 0.190697223,
+              "weightedMode": 2,
+              "tangentMode": 0
+            },
+            {
+              "$type": "UnityEngine.Keyframe, UnityEngine.CoreModule",
+              "time": 1.0,
+              "value": 1.0,
+              "inTangent": 0.0150602935,
+              "outTangent": 0.0150602935,
+              "inWeight": 0.6668664,
+              "outWeight": 0.333333343,
+              "weightedMode": 1,
+              "tangentMode": 0
+            }
+          ]
+        },
+        "length": 2,
+        "preWrapMode": 8,
+        "postWrapMode": 8
+      }
+    },
+    "overrideRotation": false,
+    "keepNewBlendDurationWhenInterrupt": true,
+    "useAngleCutBlend": false,
+    "cutAngle": 120.0,
+    "useDistanceCutBlend": false,
+    "cutDistance": 10.0,
+    "maintainCamera": false,
+    "inheritMode": 1,
+    "freeLookIneriteYMode": 1,
+    "wEvent": 0
   }
 ]
