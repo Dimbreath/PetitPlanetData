@@ -19,7 +19,7 @@
     },
     "noSharingKeys": null
   },
-  "nodesHash": -957064402,
+  "nodesHash": 1526593694,
   "_nodes": {
     "$type": "System.Collections.Generic.List`1[[miHoYo.HYG.Scripting.Node, Assembly-CSharp]], mscorlib",
     "$values": [
@@ -415,52 +415,6 @@
           "Guid": 1051184001
         },
         "Guid": 3631218841
-      },
-      {
-        "$type": "miHoYo.HYG.Scripting.BranchNode, Assembly-CSharp",
-        "outExecTrue": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 4070303964
-        },
-        "outExecFalse": {
-          "$type": "miHoYo.HYG.Scripting.OutExecPort, Assembly-CSharp",
-          "Guid": 1424912356
-        },
-        "inDataCondition": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": false,
-          "Guid": 151363563
-        },
-        "inExec": {
-          "$type": "miHoYo.HYG.Scripting.InExecPort, Assembly-CSharp",
-          "Guid": 2754205063
-        },
-        "Guid": 2727733191
-      },
-      {
-        "$type": "miHoYo.HYG.GameplayTagUtilEntityHasTagPureNode, Assembly-CSharp",
-        "autoGenResult": {
-          "$type": "miHoYo.HYG.Scripting.OutDataPort`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "Guid": 3706788834
-        },
-        "entity": {
-          "$type": "miHoYo.HYG.Scripting.InDataEntityPort, Assembly-CSharp",
-          "Guid": 3115220619
-        },
-        "tag": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp]], Assembly-CSharp",
-          "_value": {
-            "$type": "miHoYo.HYG.GameplayTags.GameplayTag, Assembly-CSharp",
-            "TagId": 163496291
-          },
-          "Guid": 4234726176
-        },
-        "exactMatch": {
-          "$type": "miHoYo.HYG.Scripting.InDataPortWithField`1[[System.Boolean, mscorlib]], Assembly-CSharp",
-          "_value": false,
-          "Guid": 1567129990
-        },
-        "Guid": 2834027598
       },
       {
         "$type": "miHoYo.HYG.Scripting.BranchNode, Assembly-CSharp",
@@ -1034,18 +988,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 151363563,
-        "outputPort": 3706788834,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 1359695288,
-        "outputPort": 1424912356,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 1233574871,
         "outputPort": 3173739721,
         "castHint": null
@@ -1178,12 +1120,6 @@
       },
       {
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
-        "inputPort": 2754205063,
-        "outputPort": 3723351406,
-        "castHint": null
-      },
-      {
-        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 3740973453,
         "outputPort": 3354172635,
         "castHint": null
@@ -1258,6 +1194,12 @@
         "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
         "inputPort": 3059865858,
         "outputPort": 1379537818,
+        "castHint": null
+      },
+      {
+        "$type": "miHoYo.HYG.FGraph.FasterGraphEdge, FGraphAsm",
+        "inputPort": 1359695288,
+        "outputPort": 3723351406,
         "castHint": null
       }
     ]
@@ -1468,30 +1410,6 @@
             "y": 43.2
           },
           "comment": null,
-          "commentHeight": 0.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 2727733191,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 1226.4,
-            "y": 292.0
-          },
-          "comment": null,
-          "commentHeight": 0.0,
-          "foldout": false
-        },
-        {
-          "$type": "miHoYo.HYG.FGraph.FasterNodeEditorData, FGraphAsm",
-          "guid": 2834027598,
-          "pos": {
-            "$type": "UnityEngine.Vector2, UnityEngine.CoreModule",
-            "x": 837.6,
-            "y": 450.400024
-          },
-          "comment": "",
           "commentHeight": 0.0,
           "foldout": false
         },
