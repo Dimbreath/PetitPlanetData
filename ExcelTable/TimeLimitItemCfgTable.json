@@ -127,8 +127,8 @@
       "Timelimititemlist": [
         90062
       ],
-      "Timelimittype": 2,
-      "Timelimitparam": "1",
+      "Timelimittype": 5,
+      "Timelimitparam": "86400",
       "Remindtime": 0,
       "Remindmailid": 0,
       "Exchangeditem": null,
@@ -141,8 +141,8 @@
       "Timelimititemlist": [
         90063
       ],
-      "Timelimittype": 2,
-      "Timelimitparam": "1",
+      "Timelimittype": 5,
+      "Timelimitparam": "86400",
       "Remindtime": 0,
       "Remindmailid": 0,
       "Exchangeditem": null,
@@ -155,8 +155,8 @@
       "Timelimititemlist": [
         90064
       ],
-      "Timelimittype": 2,
-      "Timelimitparam": "1",
+      "Timelimittype": 5,
+      "Timelimitparam": "86400",
       "Remindtime": 0,
       "Remindmailid": 0,
       "Exchangeditem": null,

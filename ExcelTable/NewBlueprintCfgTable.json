@@ -239,20 +239,6 @@
       "Cameralookatpos": null
     },
     {
-      "Id": 1040,
-      "Sortid": 31,
-      "TextidName": {
-        "A558629AC86B2EC8": 311196129
-      },
-      "Unlocktrackerid": 0,
-      "Jsondata": "Data/Json/Blueprint/Export/blueprint_040.json",
-      "Icon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png",
-      "Tooltableicon": "UISprite/Load/BigPic/DIYHandbook_TopicFurn/TopicFurn_040.png",
-      "Showitemrotate": 0,
-      "Cameradummypos": null,
-      "Cameralookatpos": null
-    },
-    {
       "Id": 1041,
       "Sortid": 16,
       "TextidName": {
