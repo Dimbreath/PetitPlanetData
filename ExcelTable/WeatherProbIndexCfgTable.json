@@ -10,11 +10,37 @@
       "Startmonth": 2,
       "Startday": 24,
       "Endmonth": 12,
-      "Endday": 10,
+      "Endday": 6,
       "Probindex": 2
     },
     {
       "Id": 2,
+      "Galaxyid": 1,
+      "Month": 1,
+      "Basewinddir": 315,
+      "Basewindforce": 1,
+      "Probindexarr": [],
+      "Startmonth": 12,
+      "Startday": 7,
+      "Endmonth": 12,
+      "Endday": 7,
+      "Probindex": 26
+    },
+    {
+      "Id": 3,
+      "Galaxyid": 1,
+      "Month": 1,
+      "Basewinddir": 315,
+      "Basewindforce": 1,
+      "Probindexarr": [],
+      "Startmonth": 12,
+      "Startday": 8,
+      "Endmonth": 12,
+      "Endday": 10,
+      "Probindex": 2
+    },
+    {
+      "Id": 4,
       "Galaxyid": 1,
       "Month": 2,
       "Basewinddir": 315,
@@ -27,7 +53,7 @@
       "Probindex": 21
     },
     {
-      "Id": 3,
+      "Id": 5,
       "Galaxyid": 1,
       "Month": 3,
       "Basewinddir": 0,
@@ -40,7 +66,7 @@
       "Probindex": 23
     },
     {
-      "Id": 4,
+      "Id": 6,
       "Galaxyid": 1,
       "Month": 4,
       "Basewinddir": 0,
@@ -53,7 +79,7 @@
       "Probindex": 19
     },
     {
-      "Id": 5,
+      "Id": 7,
       "Galaxyid": 1,
       "Month": 5,
       "Basewinddir": 0,
@@ -66,7 +92,7 @@
       "Probindex": 24
     },
     {
-      "Id": 6,
+      "Id": 8,
       "Galaxyid": 1,
       "Month": 6,
       "Basewinddir": 0,
@@ -79,7 +105,7 @@
       "Probindex": 19
     },
     {
-      "Id": 7,
+      "Id": 9,
       "Galaxyid": 1,
       "Month": 6,
       "Basewinddir": 0,
@@ -92,7 +118,7 @@
       "Probindex": 19
     },
     {
-      "Id": 8,
+      "Id": 10,
       "Galaxyid": 1,
       "Month": 7,
       "Basewinddir": 0,
@@ -105,7 +131,7 @@
       "Probindex": 25
     },
     {
-      "Id": 9,
+      "Id": 11,
       "Galaxyid": 1,
       "Month": 8,
       "Basewinddir": 0,
@@ -118,7 +144,7 @@
       "Probindex": 19
     },
     {
-      "Id": 10,
+      "Id": 12,
       "Galaxyid": 1,
       "Month": 9,
       "Basewinddir": 315,
@@ -131,7 +157,7 @@
       "Probindex": 23
     },
     {
-      "Id": 11,
+      "Id": 13,
       "Galaxyid": 1,
       "Month": 10,
       "Basewinddir": 315,
@@ -144,7 +170,7 @@
       "Probindex": 22
     },
     {
-      "Id": 12,
+      "Id": 14,
       "Galaxyid": 1,
       "Month": 11,
       "Basewinddir": 225,
@@ -157,7 +183,7 @@
       "Probindex": 2
     },
     {
-      "Id": 13,
+      "Id": 15,
       "Galaxyid": 1,
       "Month": 12,
       "Basewinddir": 315,
@@ -170,7 +196,7 @@
       "Probindex": 21
     },
     {
-      "Id": 14,
+      "Id": 16,
       "Galaxyid": 2,
       "Month": 1,
       "Basewinddir": 315,
@@ -179,11 +205,37 @@
       "Startmonth": 2,
       "Startday": 24,
       "Endmonth": 12,
+      "Endday": 6,
+      "Probindex": 2
+    },
+    {
+      "Id": 17,
+      "Galaxyid": 2,
+      "Month": 1,
+      "Basewinddir": 315,
+      "Basewindforce": 1,
+      "Probindexarr": [],
+      "Startmonth": 12,
+      "Startday": 7,
+      "Endmonth": 12,
+      "Endday": 7,
+      "Probindex": 26
+    },
+    {
+      "Id": 18,
+      "Galaxyid": 2,
+      "Month": 1,
+      "Basewinddir": 315,
+      "Basewindforce": 1,
+      "Probindexarr": [],
+      "Startmonth": 12,
+      "Startday": 8,
+      "Endmonth": 12,
       "Endday": 10,
       "Probindex": 2
     },
     {
-      "Id": 15,
+      "Id": 19,
       "Galaxyid": 2,
       "Month": 2,
       "Basewinddir": 315,
@@ -196,7 +248,7 @@
       "Probindex": 21
     },
     {
-      "Id": 16,
+      "Id": 20,
       "Galaxyid": 2,
       "Month": 3,
       "Basewinddir": 0,
@@ -209,7 +261,7 @@
       "Probindex": 23
     },
     {
-      "Id": 17,
+      "Id": 21,
       "Galaxyid": 2,
       "Month": 4,
       "Basewinddir": 0,
@@ -222,7 +274,7 @@
       "Probindex": 19
     },
     {
-      "Id": 18,
+      "Id": 22,
       "Galaxyid": 2,
       "Month": 5,
       "Basewinddir": 0,
@@ -235,7 +287,7 @@
       "Probindex": 24
     },
     {
-      "Id": 19,
+      "Id": 23,
       "Galaxyid": 2,
       "Month": 6,
       "Basewinddir": 0,
@@ -248,7 +300,7 @@
       "Probindex": 19
     },
     {
-      "Id": 20,
+      "Id": 24,
       "Galaxyid": 2,
       "Month": 6,
       "Basewinddir": 0,
@@ -261,7 +313,7 @@
       "Probindex": 19
     },
     {
-      "Id": 21,
+      "Id": 25,
       "Galaxyid": 2,
       "Month": 7,
       "Basewinddir": 0,
@@ -274,7 +326,7 @@
       "Probindex": 25
     },
     {
-      "Id": 22,
+      "Id": 26,
       "Galaxyid": 2,
       "Month": 8,
       "Basewinddir": 0,
@@ -287,7 +339,7 @@
       "Probindex": 19
     },
     {
-      "Id": 23,
+      "Id": 27,
       "Galaxyid": 2,
       "Month": 9,
       "Basewinddir": 315,
@@ -300,7 +352,7 @@
       "Probindex": 23
     },
     {
-      "Id": 24,
+      "Id": 28,
       "Galaxyid": 2,
       "Month": 10,
       "Basewinddir": 315,
@@ -313,7 +365,7 @@
       "Probindex": 22
     },
     {
-      "Id": 25,
+      "Id": 29,
       "Galaxyid": 2,
       "Month": 11,
       "Basewinddir": 225,
@@ -326,7 +378,7 @@
       "Probindex": 2
     },
     {
-      "Id": 26,
+      "Id": 30,
       "Galaxyid": 2,
       "Month": 12,
       "Basewinddir": 315,
