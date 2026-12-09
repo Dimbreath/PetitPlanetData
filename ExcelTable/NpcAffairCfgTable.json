@@ -388,7 +388,7 @@
       "Affaircd": 0,
       "Npccount": 1,
       "Weight": 100,
-      "Favorreward": 1,
+      "Favorreward": 0,
       "Affairtype": "AFFAIR_NPC_PRESENT_GIFT_TO_PLAYER",
       "Isonce": 0,
       "Affairnpccd": 0,

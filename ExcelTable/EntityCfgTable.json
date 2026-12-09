@@ -17319,7 +17319,7 @@
       "Finesizex": 0,
       "Finesizez": 0,
       "Planecfgid": 41,
-      "Placecfgid": 0,
+      "Placecfgid": 400,
       "Editpermission": 0,
       "Eicid": 90028
     },
@@ -17353,7 +17353,7 @@
       "Finesizex": 0,
       "Finesizez": 0,
       "Planecfgid": 0,
-      "Placecfgid": 0,
+      "Placecfgid": 400,
       "Editpermission": 0,
       "Eicid": 4000011
     },
@@ -17387,7 +17387,7 @@
       "Finesizex": 0,
       "Finesizez": 0,
       "Planecfgid": 0,
-      "Placecfgid": 0,
+      "Placecfgid": 400,
       "Editpermission": 0,
       "Eicid": 4000012
     },
@@ -48594,8 +48594,8 @@
       "Assetpath": "Entity/Environment/9_Building/905_ConstrucBldg/27012_Env_905ConstructBldg_maopifangjianzhubao",
       "Objecttype": 0,
       "Issizebyclient": 0,
-      "Sizex": 10,
-      "Sizez": 8,
+      "Sizex": 8,
+      "Sizez": 10,
       "Finesizex": 0,
       "Finesizez": 0,
       "Planecfgid": 0,
