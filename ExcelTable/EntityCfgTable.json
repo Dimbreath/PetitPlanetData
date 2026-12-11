@@ -42191,7 +42191,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 1100002
     },
     {
@@ -42208,7 +42208,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 1100002
     },
     {
@@ -42446,7 +42446,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 1100011
     },
     {
@@ -42463,7 +42463,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 9999213
     },
     {
@@ -42480,7 +42480,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 90204
     },
     {
@@ -42497,7 +42497,7 @@
       "Finesizez": 0,
       "Planecfgid": 0,
       "Placecfgid": 0,
-      "Editpermission": -1,
+      "Editpermission": 0,
       "Eicid": 9999227
     },
     {
