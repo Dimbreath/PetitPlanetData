@@ -1250,7 +1250,7 @@
       "Appearancepath": null,
       "Ecologyvaluelimit": 35,
       "Scenetag": "赶海",
-      "Displaybiologyicon": "42016,43004,43018,43020,43032,43043,43054,43055,43057,43059,43060",
+      "Displaybiologyicon": "43004,43018,43020,43032,43043,43054,43055,43057,43059,43060",
       "Displayspecialtyicon": "52046,52049,52052",
       "Islandshotcut": "UISprite/Load/StarExplore/Img_StarExplore_Islet10000219.png"
     },

@@ -210,17 +210,6 @@
       "Showtype": 75
     },
     {
-      "Id": 20,
-      "Tag": "食材_竹子",
-      "Inventorytab": 2,
-      "Baseprice": 50,
-      "Wrongtagprice": 25,
-      "Pricefloor": 0,
-      "Priceceiling": 250,
-      "Weight": 1,
-      "Showtype": 75
-    },
-    {
       "Id": 21,
       "Tag": "食材_甜瓜",
       "Inventorytab": 2,

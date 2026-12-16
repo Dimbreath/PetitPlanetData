@@ -2522,25 +2522,25 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 922,
+      "Pageid": 921,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1400232695
+        "A558629AC86B2EC8": -1400233656
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
       "Moduledesc": null,
       "Tutorialgroupid": 919,
-      "Sortid": 922,
+      "Sortid": 921,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1135516412
+        "A558629AC86B2EC8": 1135515451
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 4,
+      "Tutorialid": 3,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 93509419
+        "A558629AC86B2EC8": 93508458
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCSPGame_1013_04",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCSPGame_1013_02",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3122,25 +3122,25 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 921,
+      "Pageid": 922,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1400233656
+        "A558629AC86B2EC8": -1400232695
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
       "Moduledesc": null,
       "Tutorialgroupid": 919,
-      "Sortid": 921,
+      "Sortid": 922,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1135515451
+        "A558629AC86B2EC8": 1135516412
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 3,
+      "Tutorialid": 4,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 93508458
+        "A558629AC86B2EC8": 93509419
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCSPGame_1013_03",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCSPGame_1013_04",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3165,30 +3165,6 @@
         "A558629AC86B2EC8": 88055744
       },
       "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPC_Cloth_4",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 4,
-      "Pageid": 173,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1407470947
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": "58",
-      "Tutorialgroupid": 10,
-      "Sortid": 60,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1128278160
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
-      "Tutorialgroupdesc": "如何帮居民家装？",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 86271167
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3410,6 +3386,30 @@
     },
     {
       "Moduleid": 4,
+      "Pageid": 173,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1407470947
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
+      "Moduledesc": "58",
+      "Tutorialgroupid": 10,
+      "Sortid": 60,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1128278160
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
+      "Tutorialgroupdesc": "如何帮居民家装？",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 86271167
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_3",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 4,
       "Pageid": 147,
       "TextidModulename": {
         "A558629AC86B2EC8": -1407556476
@@ -3429,30 +3429,6 @@
         "A558629AC86B2EC8": 86185638
       },
       "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPC_Locate_1",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 4,
-      "Pageid": 154,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1407529568
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": null,
-      "Tutorialgroupid": 18,
-      "Sortid": 10,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1128219539
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 3,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 86212546
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Sparkling_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3674,6 +3650,30 @@
     },
     {
       "Moduleid": 4,
+      "Pageid": 154,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1407529568
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
+      "Moduledesc": null,
+      "Tutorialgroupid": 18,
+      "Sortid": 10,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1128219539
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 3,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 86212546
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Sparkling_3",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 4,
       "Pageid": 175,
       "TextidModulename": {
         "A558629AC86B2EC8": -1407469025
@@ -3693,30 +3693,6 @@
         "A558629AC86B2EC8": 86273089
       },
       "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_4",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 4,
-      "Pageid": 179,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1407465181
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": "58",
-      "Tutorialgroupid": 11,
-      "Sortid": 70,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1128283926
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
-      "Tutorialgroupdesc": "如何帮居民家装？",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 86276933
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_5",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3746,25 +3722,25 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 181,
+      "Pageid": 70,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1407443078
+        "A558629AC86B2EC8": -1984891603
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": "58",
-      "Tutorialgroupid": 12,
-      "Sortid": 80,
+      "Moduledesc": null,
+      "Tutorialgroupid": 47,
+      "Sortid": 135,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1128306029
+        "A558629AC86B2EC8": 1006400730
       },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
-      "Tutorialgroupdesc": "如何帮居民家装？",
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 86299036
+        "A558629AC86B2EC8": -1382517045
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_6",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCBirthday_1",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -3962,25 +3938,25 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 341,
+      "Pageid": 179,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1405715200
+        "A558629AC86B2EC8": -1407465181
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
       "Moduledesc": "58",
-      "Tutorialgroupid": 17,
-      "Sortid": 130,
+      "Tutorialgroupid": 11,
+      "Sortid": 70,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1130033907
+        "A558629AC86B2EC8": 1128283926
       },
       "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
       "Tutorialgroupdesc": "如何帮居民家装？",
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 88026914
+        "A558629AC86B2EC8": 86276933
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPC_Starsea_2",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_5",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4010,25 +3986,25 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 70,
+      "Pageid": 341,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1984891603
+        "A558629AC86B2EC8": -1405715200
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": null,
-      "Tutorialgroupid": 47,
-      "Sortid": 135,
+      "Moduledesc": "58",
+      "Tutorialgroupid": 17,
+      "Sortid": 130,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1006400730
+        "A558629AC86B2EC8": 1130033907
       },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
+      "Tutorialgroupdesc": "如何帮居民家装？",
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1382517045
+        "A558629AC86B2EC8": 88026914
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPCBirthday_1",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NPC_Starsea_2",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4226,30 +4202,6 @@
     },
     {
       "Moduleid": 4,
-      "Pageid": 273,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1406547426
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
-      "Moduledesc": "58",
-      "Tutorialgroupid": 15,
-      "Sortid": 110,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1129201681
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
-      "Tutorialgroupdesc": "如何帮居民家装？",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 87194688
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Npc_callUp_1",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 4,
       "Pageid": 183,
       "TextidModulename": {
         "A558629AC86B2EC8": -1407441156
@@ -4273,26 +4225,50 @@
       "Hardwareplatform": 1
     },
     {
-      "Moduleid": 5,
-      "Pageid": 1107,
+      "Moduleid": 4,
+      "Pageid": 181,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1055216474
+        "A558629AC86B2EC8": -1407443078
       },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
-      "Moduledesc": null,
-      "Tutorialgroupid": 35,
-      "Sortid": 24,
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
+      "Moduledesc": "58",
+      "Tutorialgroupid": 12,
+      "Sortid": 80,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1940939833
+        "A558629AC86B2EC8": 1128306029
       },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
+      "Tutorialgroupdesc": "如何帮居民家装？",
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 116581752
+        "A558629AC86B2EC8": 86299036
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Chat_Delivery_4",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_NpcHome_6",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 4,
+      "Pageid": 273,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1406547426
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Neighbor_s",
+      "Moduledesc": "58",
+      "Tutorialgroupid": 15,
+      "Sortid": 110,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1129201681
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Task_Small",
+      "Tutorialgroupdesc": "如何帮居民家装？",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 87194688
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Npc_callUp_1",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4346,25 +4322,25 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 319,
+      "Pageid": 325,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518293204
+        "A558629AC86B2EC8": -518267257
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 33,
-      "Sortid": 22,
+      "Tutorialgroupid": 32,
+      "Sortid": 21,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2017455903
+        "A558629AC86B2EC8": 2017481850
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 975448910
+        "A558629AC86B2EC8": 975474857
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Potion_1",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Chat_History_2",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4394,49 +4370,49 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 289,
+      "Pageid": 295,
       "TextidModulename": {
-        "A558629AC86B2EC8": -519008188
+        "A558629AC86B2EC8": -518982241
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 29,
-      "Sortid": 18,
+      "Tutorialgroupid": 31,
+      "Sortid": 20,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2016740919
+        "A558629AC86B2EC8": 2016766866
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 4,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 974733926
+        "A558629AC86B2EC8": 974759873
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Appraisal_4",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_SellSign",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
     {
       "Moduleid": 5,
-      "Pageid": 294,
+      "Pageid": 1120,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518983202
+        "A558629AC86B2EC8": 1055269329
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 30,
-      "Sortid": 19,
+      "Tutorialgroupid": 46,
+      "Sortid": 36,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2016765905
+        "A558629AC86B2EC8": -1940886978
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 3,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 974758912
+        "A558629AC86B2EC8": 116634607
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Bonfire_3",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_InterviewGuDuoMan",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4490,6 +4466,30 @@
     },
     {
       "Moduleid": 5,
+      "Pageid": 289,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -519008188
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
+      "Moduledesc": null,
+      "Tutorialgroupid": 29,
+      "Sortid": 18,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 2016740919
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 4,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 974733926
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Appraisal_4",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 5,
       "Pageid": 287,
       "TextidModulename": {
         "A558629AC86B2EC8": -519010110
@@ -4514,25 +4514,25 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 329,
+      "Pageid": 1107,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518263413
+        "A558629AC86B2EC8": 1055216474
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 36,
-      "Sortid": 25,
+      "Tutorialgroupid": 35,
+      "Sortid": 24,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2017485694
+        "A558629AC86B2EC8": -1940939833
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 975478701
+        "A558629AC86B2EC8": 116581752
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_1",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Chat_Delivery_4",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4562,73 +4562,97 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 295,
+      "Pageid": 294,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518982241
+        "A558629AC86B2EC8": -518983202
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 31,
-      "Sortid": 20,
+      "Tutorialgroupid": 30,
+      "Sortid": 19,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2016766866
+        "A558629AC86B2EC8": 2016765905
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 3,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 974759873
+        "A558629AC86B2EC8": 974758912
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_SellSign",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Bonfire_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
     {
       "Moduleid": 5,
-      "Pageid": 331,
+      "Pageid": 329,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518241310
+        "A558629AC86B2EC8": -518263413
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
       "Tutorialgroupid": 36,
       "Sortid": 25,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2017507797
+        "A558629AC86B2EC8": 2017485694
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 975500804
+        "A558629AC86B2EC8": 975478701
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_2",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_1",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
     {
       "Moduleid": 5,
-      "Pageid": 1115,
+      "Pageid": 1116,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1055244343
+        "A558629AC86B2EC8": 1055245304
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 43,
-      "Sortid": 33,
+      "Tutorialgroupid": 44,
+      "Sortid": 34,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1940911964
+        "A558629AC86B2EC8": -1940911003
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 116609621
+        "A558629AC86B2EC8": 116610582
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_FriendFollow_2",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetDesign_1",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 5,
+      "Pageid": 333,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -518239388
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
+      "Moduledesc": null,
+      "Tutorialgroupid": 37,
+      "Sortid": 26,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 2017509719
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 975502726
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4826,49 +4850,25 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 1120,
+      "Pageid": 1115,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1055269329
+        "A558629AC86B2EC8": 1055244343
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 46,
-      "Sortid": 36,
+      "Tutorialgroupid": 43,
+      "Sortid": 33,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1940886978
+        "A558629AC86B2EC8": -1940911964
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 116634607
+        "A558629AC86B2EC8": 116609621
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_InterviewGuDuoMan",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 5,
-      "Pageid": 1116,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 1055245304
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
-      "Moduledesc": null,
-      "Tutorialgroupid": 44,
-      "Sortid": 34,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1940911003
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 116610582
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetDesign_1",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_FriendFollow_2",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -4970,25 +4970,25 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 333,
+      "Pageid": 331,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518239388
+        "A558629AC86B2EC8": -518241310
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 37,
-      "Sortid": 26,
+      "Tutorialgroupid": 36,
+      "Sortid": 25,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2017509719
+        "A558629AC86B2EC8": 2017507797
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 975502726
+        "A558629AC86B2EC8": 975500804
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_3",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_VisitStation_2",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -5018,25 +5018,25 @@
     },
     {
       "Moduleid": 5,
-      "Pageid": 325,
+      "Pageid": 319,
       "TextidModulename": {
-        "A558629AC86B2EC8": -518267257
+        "A558629AC86B2EC8": -518293204
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Friends_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 32,
-      "Sortid": 21,
+      "Tutorialgroupid": 33,
+      "Sortid": 22,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 2017481850
+        "A558629AC86B2EC8": 2017455903
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 975474857
+        "A558629AC86B2EC8": 975448910
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Chat_History_2",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Potion_1",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -5858,25 +5858,25 @@
     },
     {
       "Moduleid": 6,
-      "Pageid": 305,
+      "Pageid": 303,
       "TextidModulename": {
-        "A558629AC86B2EC8": 369176842
+        "A558629AC86B2EC8": 369174920
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 13,
-      "Sortid": 53,
+      "Tutorialgroupid": 12,
+      "Sortid": 52,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390041347
+        "A558629AC86B2EC8": -1390043269
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862918956
+        "A558629AC86B2EC8": 1862917034
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_12",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_11",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -6026,25 +6026,25 @@
     },
     {
       "Moduleid": 6,
-      "Pageid": 303,
+      "Pageid": 305,
       "TextidModulename": {
-        "A558629AC86B2EC8": 369174920
+        "A558629AC86B2EC8": 369176842
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
       "Moduledesc": null,
-      "Tutorialgroupid": 12,
-      "Sortid": 52,
+      "Tutorialgroupid": 13,
+      "Sortid": 53,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390043269
+        "A558629AC86B2EC8": -1390041347
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862917034
+        "A558629AC86B2EC8": 1862918956
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_11",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_12",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -6074,169 +6074,25 @@
     },
     {
       "Moduleid": 6,
-      "Pageid": 237,
+      "Pageid": 233,
       "TextidModulename": {
-        "A558629AC86B2EC8": 368344616
+        "A558629AC86B2EC8": 368340772
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
       "Moduledesc": "63",
-      "Tutorialgroupid": 5,
-      "Sortid": 16,
+      "Tutorialgroupid": 3,
+      "Sortid": 14,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390873573
+        "A558629AC86B2EC8": -1390877417
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862086730
+        "A558629AC86B2EC8": 1862082886
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_8",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 230,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 368337890
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 1,
-      "Sortid": 1,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390880299
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 0
-      },
-      "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/Plant_Crop_phone_enc.usm",
-      "Hardwareplatform": 2
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 43,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1927719791
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "9",
-      "Tutorialgroupid": 17,
-      "Sortid": 2,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1063572542
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "铲子",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1325345233
-      },
-      "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/Shovel_Easy_enc.usm",
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 44,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1927718829
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "9",
-      "Tutorialgroupid": 17,
-      "Sortid": 2,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1063573504
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "铲子",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 0
-      },
-      "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/Shovel_Easy_phone_enc.usm",
-      "Hardwareplatform": 2
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 229,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 368316747
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 1,
-      "Sortid": 1,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390901442
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862058861
-      },
-      "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/Plant_Crop_enc.usm",
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 46,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1927716907
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "9",
-      "Tutorialgroupid": 18,
-      "Sortid": 3,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1063575426
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "复杂模式",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 0
-      },
-      "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/Shovel_Hard_phone_enc.usm",
-      "Hardwareplatform": 2
-    },
-    {
-      "Moduleid": 6,
-      "Pageid": 231,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 368338850
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 2,
-      "Sortid": 4,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390879339
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862080964
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_5",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -6266,27 +6122,51 @@
     },
     {
       "Moduleid": 6,
-      "Pageid": 233,
+      "Pageid": 231,
       "TextidModulename": {
-        "A558629AC86B2EC8": 368340772
+        "A558629AC86B2EC8": 368338850
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
       "Moduledesc": "63",
-      "Tutorialgroupid": 3,
-      "Sortid": 14,
+      "Tutorialgroupid": 2,
+      "Sortid": 4,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -1390877417
+        "A558629AC86B2EC8": -1390879339
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": 1862082886
+        "A558629AC86B2EC8": 1862080964
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_3",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_5",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 6,
+      "Pageid": 46,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1927716907
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "9",
+      "Tutorialgroupid": 18,
+      "Sortid": 3,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1063575426
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "复杂模式",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tutorialimage": null,
+      "Tutorialvideo": "Tutorial/Shovel_Hard_phone_enc.usm",
+      "Hardwareplatform": 2
     },
     {
       "Moduleid": 6,
@@ -6313,52 +6193,220 @@
       "Hardwareplatform": 1
     },
     {
-      "Moduleid": 7,
-      "Pageid": 125,
+      "Moduleid": 6,
+      "Pageid": 44,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1254893063
+        "A558629AC86B2EC8": -1927718829
       },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "52",
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "9",
       "Tutorialgroupid": 17,
-      "Sortid": 17,
+      "Sortid": 2,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504325126
+        "A558629AC86B2EC8": 1063573504
       },
       "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "伸缩木板",
-      "Tutorialid": 2,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546332119
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_BuildPass_2",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 7,
-      "Pageid": 117,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 1254865195
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "52",
-      "Tutorialgroupid": 15,
-      "Sortid": 15,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504352994
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialgroupdesc": "铲子",
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
         "A558629AC86B2EC8": 0
       },
       "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/RollerBrush_phone_enc.usm",
+      "Tutorialvideo": "Tutorial/Shovel_Easy_phone_enc.usm",
       "Hardwareplatform": 2
+    },
+    {
+      "Moduleid": 6,
+      "Pageid": 43,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1927719791
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "9",
+      "Tutorialgroupid": 17,
+      "Sortid": 2,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1063572542
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "铲子",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1325345233
+      },
+      "Tutorialimage": null,
+      "Tutorialvideo": "Tutorial/Shovel_Easy_enc.usm",
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 6,
+      "Pageid": 230,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 368337890
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 1,
+      "Sortid": 1,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -1390880299
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 0
+      },
+      "Tutorialimage": null,
+      "Tutorialvideo": "Tutorial/Plant_Crop_phone_enc.usm",
+      "Hardwareplatform": 2
+    },
+    {
+      "Moduleid": 6,
+      "Pageid": 229,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 368316747
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 1,
+      "Sortid": 1,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -1390901442
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 1862058861
+      },
+      "Tutorialimage": null,
+      "Tutorialvideo": "Tutorial/Plant_Crop_enc.usm",
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 6,
+      "Pageid": 237,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 368344616
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Farming_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 5,
+      "Sortid": 16,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -1390873573
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": 1862086730
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Plant_8",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 124,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254892102
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "52",
+      "Tutorialgroupid": 17,
+      "Sortid": 17,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504326087
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546333080
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_BuildPass_1",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 123,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254891141
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "52",
+      "Tutorialgroupid": 16,
+      "Sortid": 16,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504327048
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 2,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546334041
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Burden02",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 122,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254890180
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "52",
+      "Tutorialgroupid": 16,
+      "Sortid": 16,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504328009
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546335002
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Burden01",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 121,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254889219
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "52",
+      "Tutorialgroupid": 15,
+      "Sortid": 15,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504328970
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 4,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546335963
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement06",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
     },
     {
       "Moduleid": 7,
@@ -6410,99 +6458,75 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 121,
+      "Pageid": 130,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1254889219
+        "A558629AC86B2EC8": 1254918050
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "52",
       "Tutorialgroupid": 15,
       "Sortid": 15,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504328970
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "伸缩木板",
-      "Tutorialid": 4,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546335963
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement06",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 7,
-      "Pageid": 122,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 1254890180
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "52",
-      "Tutorialgroupid": 16,
-      "Sortid": 16,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504328009
-      },
-      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
-      "Tutorialgroupdesc": "伸缩木板",
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546335002
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Burden01",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 7,
-      "Pageid": 123,
-      "TextidModulename": {
-        "A558629AC86B2EC8": 1254891141
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "52",
-      "Tutorialgroupid": 16,
-      "Sortid": 16,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504327048
+        "A558629AC86B2EC8": -504300139
       },
       "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
       "Tutorialgroupdesc": "伸缩木板",
       "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546334041
+        "A558629AC86B2EC8": -1546307132
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Burden02",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement04",
       "Tutorialvideo": null,
-      "Hardwareplatform": 1
+      "Hardwareplatform": 2
     },
     {
       "Moduleid": 7,
-      "Pageid": 124,
+      "Pageid": 125,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1254892102
+        "A558629AC86B2EC8": 1254893063
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "52",
       "Tutorialgroupid": 17,
       "Sortid": 17,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504326087
+        "A558629AC86B2EC8": -504325126
       },
       "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
       "Tutorialgroupdesc": "伸缩木板",
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546333080
+        "A558629AC86B2EC8": -1546332119
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_BuildPass_1",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_BuildPass_2",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 126,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254894025
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "52",
+      "Tutorialgroupid": 15,
+      "Sortid": 15,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504324164
+      },
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 3,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546331157
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement05",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 2
     },
     {
       "Moduleid": 7,
@@ -6626,27 +6650,27 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 116,
+      "Pageid": 117,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1254864233
+        "A558629AC86B2EC8": 1254865195
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "52",
       "Tutorialgroupid": 15,
       "Sortid": 15,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504353956
+        "A558629AC86B2EC8": -504352994
       },
       "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
       "Tutorialgroupdesc": "伸缩木板",
       "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546360949
+        "A558629AC86B2EC8": 0
       },
       "Tutorialimage": null,
-      "Tutorialvideo": "Tutorial/RollerBrush_enc.usm",
-      "Hardwareplatform": 1
+      "Tutorialvideo": "Tutorial/RollerBrush_phone_enc.usm",
+      "Hardwareplatform": 2
     },
     {
       "Moduleid": 7,
@@ -6818,73 +6842,73 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 115,
+      "Pageid": 116,
       "TextidModulename": {
-        "A558629AC86B2EC8": 1254863272
+        "A558629AC86B2EC8": 1254864233
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 14,
-      "Sortid": 14,
+      "Moduledesc": "52",
+      "Tutorialgroupid": 15,
+      "Sortid": 15,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": -504354917
+        "A558629AC86B2EC8": -504353956
       },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialgroupicon": "UISprite/Load/Teaching/Pic_Teaching_Shovel_Small",
+      "Tutorialgroupdesc": "伸缩木板",
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1546361910
+        "A558629AC86B2EC8": -1546360949
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_WorldEditor_3",
-      "Tutorialvideo": null,
+      "Tutorialimage": null,
+      "Tutorialvideo": "Tutorial/RollerBrush_enc.usm",
       "Hardwareplatform": 1
     },
     {
       "Moduleid": 7,
-      "Pageid": 91,
+      "Pageid": 92,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1898943607
+        "A558629AC86B2EC8": -1898942646
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "63",
       "Tutorialgroupid": 12,
       "Sortid": 12,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1092348726
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1296569049
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetFurniturePlacement",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 7,
-      "Pageid": 94,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1898940724
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 13,
-      "Sortid": 13,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1092351609
+        "A558629AC86B2EC8": 1092349687
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
       "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1296566166
+        "A558629AC86B2EC8": -1296568088
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement02",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetFurnitureSelected",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 95,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1898939763
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 14,
+      "Sortid": 14,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1092352570
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1296565205
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement03",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -7106,30 +7130,6 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 95,
-      "TextidModulename": {
-        "A558629AC86B2EC8": -1898939763
-      },
-      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
-      "Moduledesc": "63",
-      "Tutorialgroupid": 14,
-      "Sortid": 14,
-      "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1092352570
-      },
-      "Tutorialgroupicon": null,
-      "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
-      "Tutorialtitle": null,
-      "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1296565205
-      },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement03",
-      "Tutorialvideo": null,
-      "Hardwareplatform": 1
-    },
-    {
-      "Moduleid": 7,
       "Pageid": 82,
       "TextidModulename": {
         "A558629AC86B2EC8": -1898972437
@@ -7149,6 +7149,30 @@
         "A558629AC86B2EC8": -1296597879
       },
       "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_HomeTop",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 83,
+      "TextidModulename": {
+        "A558629AC86B2EC8": -1898971476
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 6,
+      "Sortid": 6,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": 1092320857
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 1,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1296596918
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_IndoorLighting",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -7322,25 +7346,25 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 92,
+      "Pageid": 91,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1898942646
+        "A558629AC86B2EC8": -1898943607
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "63",
       "Tutorialgroupid": 12,
       "Sortid": 12,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1092349687
+        "A558629AC86B2EC8": 1092348726
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 2,
+      "Tutorialid": 1,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1296568088
+        "A558629AC86B2EC8": -1296569049
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetFurnitureSelected",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_PlanetFurniturePlacement",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
@@ -7370,25 +7394,49 @@
     },
     {
       "Moduleid": 7,
-      "Pageid": 83,
+      "Pageid": 94,
       "TextidModulename": {
-        "A558629AC86B2EC8": -1898971476
+        "A558629AC86B2EC8": -1898940724
       },
       "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
       "Moduledesc": "63",
-      "Tutorialgroupid": 6,
-      "Sortid": 6,
+      "Tutorialgroupid": 13,
+      "Sortid": 13,
       "TextidTutorialgroupname": {
-        "A558629AC86B2EC8": 1092320857
+        "A558629AC86B2EC8": 1092351609
       },
       "Tutorialgroupicon": null,
       "Tutorialgroupdesc": null,
-      "Tutorialid": 1,
+      "Tutorialid": 2,
       "Tutorialtitle": null,
       "TextidTutorialcontent": {
-        "A558629AC86B2EC8": -1296596918
+        "A558629AC86B2EC8": -1296566166
       },
-      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_IndoorLighting",
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_Pavement02",
+      "Tutorialvideo": null,
+      "Hardwareplatform": 1
+    },
+    {
+      "Moduleid": 7,
+      "Pageid": 115,
+      "TextidModulename": {
+        "A558629AC86B2EC8": 1254863272
+      },
+      "Moduleicon": "UISprite/Load/Tutorial_Icon/Icon_LifeGuide_Ugc_s",
+      "Moduledesc": "63",
+      "Tutorialgroupid": 14,
+      "Sortid": 14,
+      "TextidTutorialgroupname": {
+        "A558629AC86B2EC8": -504354917
+      },
+      "Tutorialgroupicon": null,
+      "Tutorialgroupdesc": null,
+      "Tutorialid": 2,
+      "Tutorialtitle": null,
+      "TextidTutorialcontent": {
+        "A558629AC86B2EC8": -1546361910
+      },
+      "Tutorialimage": "UISprite/Load/Teaching/Img_Teaching_WorldEditor_3",
       "Tutorialvideo": null,
       "Hardwareplatform": 1
     },
